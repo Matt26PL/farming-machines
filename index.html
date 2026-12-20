@@ -12,6 +12,10 @@
   <header>
     <h1>Katalog Maszyn <span>Farming Simulator</span></h1>
     <p>Baza oryginalnych maszyn, DLC i modów ze wszystkich odsłon serii</p>
+    <div class="gs-wrap">
+      <input type="search" id="globalSearch" placeholder="Szukaj marki lub maszyny…   (skrót: /)" autocomplete="off" aria-label="Szukaj w całym katalogu" />
+      <div class="gs-results hidden" id="gsResults" role="listbox"></div>
+    </div>
     <nav class="main-nav">
       <button class="nav-tab active" id="navBrands">Marki maszyn</button>
       <button class="nav-tab" id="navMachines">Wszystkie maszyny</button>
@@ -28,13 +32,15 @@
     <div class="unsaved-banner" id="unsavedBanner">
       <span>Masz lokalne zmiany zapisane w przeglądarce (scalenia / edycje / kategorie). Aby zapisać je trwale na dysku, pobierz nowy plik i podmień <code>machines.js</code> w folderze.</span>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <button class="btn-amber" id="bannerDownloadBtn">💾 Pobierz nowy machines.js</button>
+        <button class="btn-primary" id="bannerSaveBtn">💾 Zapisz do pliku machines.js</button>
+        <button class="btn-amber" id="bannerDownloadBtn">⬇ Pobierz nowy machines.js</button>
         <button class="btn-secondary" id="bannerRevertBtn">Cofnij zmiany do pliku z dysku</button>
       </div>
     </div>
 
     <!-- WIDOK 1: MARKI -->
     <section id="brandsView">
+      <div class="recent-wrap hidden" id="recentWrap"></div>
       <section class="filters-bar">
         <div class="filter-group">
           <label for="brandSearchInput">Szukaj marki</label>
@@ -59,6 +65,7 @@
         <div class="brand-hero" id="brandHero"></div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button class="btn-amber hidden" id="findDupesBtn">🔍 Znajdź podobne / duble</button>
+          <button class="btn-amber hidden" id="renameBrandBtn">✏ Zmień nazwę / scal markę</button>
           <button class="btn-back" id="backToBrandsBtn">&larr; Wróć do marek</button>
         </div>
       </div>
@@ -110,10 +117,20 @@
         <button class="btn-reset" id="resetBtn">Wyczyść filtry</button>
       </section>
 
+      <section class="range-filters hidden" id="rangeFilters" aria-label="Zakresy wartości"></section>
+
       <div class="results-info">
         <span id="resultsCount">Znaleziono: 0 maszyn</span>
+        <div class="results-tools">
+          <div class="view-toggle" role="group" aria-label="Widok listy">
+            <button type="button" id="viewCardsBtn" class="active">▦ Kafelki</button>
+            <button type="button" id="viewTableBtn">☰ Tabela</button>
+          </div>
+          <button type="button" class="btn-reset" id="copyLinkBtn" title="Kopiuje adres z aktualnymi filtrami">🔗 Kopiuj link do widoku</button>
+        </div>
       </div>
       <section class="machines-grid" id="machinesGrid"></section>
+      <div class="table-wrap hidden" id="machinesTableWrap"></div>
       <div class="load-more-wrap hidden" id="loadMoreWrap">
         <button class="btn-load-more" id="loadMoreBtn">Pokaż więcej maszyn</button>
       </div>
@@ -130,25 +147,45 @@
   </main>
 
   <div class="manage-dock" id="manageDock">
-    <span class="manage-dock-info" id="dockSelectedCount">Zaznaczono: 0</span>
-    <button class="btn-primary" id="dockCategoryBtn" disabled>🏷 Zmień / Dodaj kategorię</button>
-    <button class="btn-primary" id="dockMergeBtn" disabled>🔗 Scal zaznaczone</button>
-    <button class="btn-secondary" id="dockClearSelBtn">Odznacz</button>
-    <button class="btn-amber" id="dockFindDupesBtn">🔍 Znajdź duble</button>
-    <button class="btn-danger" id="dockDeleteBtn" disabled>🗑 Usuń</button>
-    <button class="btn-primary" id="dockDownloadBtn">💾 Pobierz machines.js</button>
+    <div class="dock-row">
+      <span class="manage-dock-info" id="dockSelectedCount">Zaznaczono: 0</span>
+      <button class="btn-secondary" id="dockSelectAllBtn" title="Zaznacza wszystkie maszyny z aktualnego filtra (lub zakres: kliknij z Shift)">☑ Zaznacz wszystkie z filtra</button>
+      <button class="btn-secondary" id="dockClearSelBtn">Odznacz</button>
+      <button class="btn-primary" id="dockCategoryBtn" disabled>🏷 Zmień / Dodaj kategorię</button>
+      <button class="btn-primary" id="dockMergeBtn" disabled>🔗 Scal zaznaczone</button>
+      <button class="btn-danger" id="dockDeleteBtn" disabled>🗑 Usuń</button>
+    </div>
+    <div class="dock-row">
+      <button class="btn-secondary" id="dockUndoBtn" disabled>↶ Cofnij</button>
+      <button class="btn-secondary" id="dockRedoBtn" disabled>↷ Ponów</button>
+      <button class="btn-secondary" id="dockHistoryBtn">📝 Dziennik zmian (<span id="dockChangeCount">0</span>)</button>
+      <button class="btn-amber" id="dockFindDupesBtn">🔍 Duble</button>
+      <button class="btn-amber" id="dockQualityBtn">🩺 Jakość danych</button>
+      <button class="btn-amber" id="dockBrandsBtn">🏭 Marki</button>
+      <button class="btn-primary" id="dockSaveBtn">💾 Zapisz do pliku</button>
+      <button class="btn-secondary" id="dockDownloadBtn">⬇ Pobierz machines.js</button>
+    </div>
   </div>
 
   <!-- Modal szczegółów -->
   <div class="modal-overlay" id="modalOverlay">
     <div class="modal">
       <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-nav hidden" id="modalNav">
+        <button type="button" id="modalPrev" aria-label="Poprzednia maszyna">‹</button>
+        <span id="modalPos"></span>
+        <button type="button" id="modalNext" aria-label="Następna maszyna">›</button>
+      </div>
       <div class="modal-img-box" id="modalImgBox"></div>
+      <div class="img-tabs hidden" id="modalImgTabs"></div>
       <div class="modal-meta" id="modalMeta"></div>
       <h2 id="modalTitle"></h2>
       <div class="specs-row" id="modalSpecs"></div>
       <div class="games-tags" id="modalGames"></div>
       <div class="modal-notes" id="modalNotes"></div>
+      <div class="modal-visitor-actions">
+        <button type="button" class="btn-secondary" id="modalCompareBtn">⚖ Dodaj do porównania</button>
+      </div>
       <div class="modal-actions">
         <button class="btn-secondary" id="modalEditBtn">✏ Edytuj maszynę i tagi</button>
         <button class="btn-danger" id="modalDeleteBtn">🗑 Usuń z bazy</button>
@@ -290,6 +327,65 @@
     </div>
   </div>
 
+  <!-- Pasek porównania -->
+  <div class="compare-tray hidden" id="compareTray"></div>
+
+  <!-- Modal porównania -->
+  <div class="modal-overlay" id="compareModalOverlay">
+    <div class="modal modal-wide">
+      <button class="modal-close" id="compareModalClose">&times;</button>
+      <h2>⚖ Porównanie maszyn</h2>
+      <div class="table-scroll" id="compareBody"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="compareCopyBtn">🔗 Kopiuj link do porównania</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal dziennika zmian -->
+  <div class="modal-overlay" id="historyModalOverlay">
+    <div class="modal">
+      <button class="modal-close" id="historyModalClose">&times;</button>
+      <h2>📝 Dziennik zmian (<span id="historyCount">0</span>)</h2>
+      <p class="muted">Zmiany od ostatniego zapisu do pliku. Cofanie: przycisk „Cofnij” lub Ctrl+Z.</p>
+      <div id="historyList" class="log-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="historySaveBtn">💾 Zapisz do pliku</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal jakości danych -->
+  <div class="modal-overlay" id="qualityModalOverlay">
+    <div class="modal modal-wide">
+      <button class="modal-close" id="qualityModalClose">&times;</button>
+      <h2>🩺 Jakość danych</h2>
+      <p class="muted">Kliknij wiersz, aby zobaczyć listę. Liczby odświeżają się po każdej zmianie.</p>
+      <div id="qualityList"></div>
+    </div>
+  </div>
+
+  <!-- Modal marek -->
+  <div class="modal-overlay" id="brandModalOverlay">
+    <div class="modal modal-wide">
+      <button class="modal-close" id="brandModalClose">&times;</button>
+      <h2>🏭 Marki: zmiana nazwy i scalanie</h2>
+      <p class="muted">Zmiana nazwy obejmuje wszystkie maszyny marki. Wpisz nazwę istniejącej marki, aby je scalić (np. Deutz → Deutz-Fahr).</p>
+      <div class="form-grid">
+        <div class="filter-group"><label for="brandFromInput">Marka źródłowa</label>
+          <input id="brandFromInput" list="brandDatalist" autocomplete="off" /></div>
+        <div class="filter-group"><label for="brandToInput">Nowa nazwa / marka docelowa</label>
+          <input id="brandToInput" list="brandDatalist" autocomplete="off" /></div>
+        <div class="full brand-preview" id="brandPreview"></div>
+      </div>
+      <datalist id="brandDatalist"></datalist>
+      <div class="modal-actions"><button type="button" class="btn-primary" id="brandApplyBtn" disabled>Zastosuj</button></div>
+      <div class="filter-group" style="margin-top:14px"><label for="brandListSearch">Lista marek</label>
+        <input id="brandListSearch" type="search" placeholder="Filtruj marki…" autocomplete="off" /></div>
+      <div class="brand-list-box" id="brandListBox"></div>
+    </div>
+  </div>
+
   <script src="machines.js"></script>
   <script src="js/categories.js"></script>
   <script src="js/data-store.js"></script>
@@ -297,6 +393,8 @@
   <script src="js/view-machines.js"></script>
   <script src="js/view-stats.js"></script>
   <script src="js/manager.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/admin.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
