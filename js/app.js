@@ -1,10 +1,55 @@
 let currentViewState = { view: null, brand: null };
 let modalOpenedFromHash = false;
 
+// ---------- Zapamiętywanie pozycji przewijania ----------
+// Przy powrocie (przycisk Wstecz przeglądarki lub „Wróć do marek”) wracamy w to samo miejsce listy,
+// a nie na samą górę. Przejście "do przodu" (klik w markę, zakładkę) dalej zaczyna od góry.
+try { history.scrollRestoration = "manual"; } catch (e) {}
+const scrollMemory = {};   // klucz widoku -> { y, limit }
+let uiNavTop = false;      // true = nawigacja wywołana kliknięciem w UI (zaczynamy od góry)
+
+function markUiNav() {
+  uiNavTop = true;
+  setTimeout(() => { uiNavTop = false; }, 150);   // zabezpieczenie, gdy adres się nie zmieni
+}
+function viewKey(view, brand) { return view === "machines" ? "machines|" + (brand || "") : view; }
+
+let scrollTick = false;
+window.addEventListener("scroll", () => {
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => {
+    scrollTick = false;
+    if (!currentViewState.view) return;
+    if (document.getElementById("modalOverlay").classList.contains("active")) return;
+    scrollMemory[viewKey(currentViewState.view, currentViewState.brand)] = {
+      y: window.scrollY,
+      limit: currentViewState.view === "machines" ? currentLimit : 0
+    };
+  });
+}, { passive: true });
+
+function applyScrollForView(view, brand, goTop) {
+  const key = viewKey(view, brand);
+  const saved = scrollMemory[key];
+  if (goTop || !saved) {
+    delete scrollMemory[key];
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return;
+  }
+  // użytkownik mógł wcześniej kliknąć „Pokaż kolejne” – dociągnij tyle samo kart, żeby było gdzie przewinąć
+  if (view === "machines" && saved.limit > currentLimit) {
+    currentLimit = saved.limit;
+    renderMachines();
+  }
+  window.scrollTo({ top: saved.y, behavior: "instant" });
+}
+
 function initGlobalGameFilters() {
   const brandGameFilter = document.getElementById("brandGameFilter");
   const missingInFilter = document.getElementById("missingInFilter");
   const sourceFilter = document.getElementById("sourceFilter");
+  const prev = { bg: brandGameFilter.value, mi: missingInFilter.value, sf: sourceFilter.value };
 
   brandGameFilter.innerHTML = `<option value="all">Wszystkie części</option>`;
   missingInFilter.innerHTML = `<option value="none">Nie filtruj</option>`;
@@ -24,6 +69,11 @@ function initGlobalGameFilters() {
   sortGamesList([...dlcSet]).forEach(tag => {
     sourceFilter.innerHTML += `<option value="${esc(tag)}">${esc(tag)}</option>`;
   });
+
+  // przywróć poprzedni wybór, jeśli opcja nadal istnieje
+  [[brandGameFilter, prev.bg], [missingInFilter, prev.mi], [sourceFilter, prev.sf]].forEach(([el, val]) => {
+    if (val) { el.value = val; if (el.value !== val) el.selectedIndex = 0; }
+  });
 }
 
 function updateNavTabs(view, brand) {
@@ -35,21 +85,30 @@ function updateNavTabs(view, brand) {
 function refreshAllAfterMutation() {
   initGlobalGameFilters();
   renderBrands();
+  if (typeof renderRecent === "function") renderRecent();
+  if (typeof renderCompareTray === "function") renderCompareTray();
   if (currentViewState.view === "machines") {
     renderGamePills();
     renderCategoryTiles();
     populateMachineFiltersForContext();
+    computeRangeBounds("keep");
+    renderRangeFilters();
     renderMachines();
   } else if (currentViewState.view === "stats") {
     renderStats();
   }
   updateManageDock();
+  if (typeof refreshAdminPanels === "function") refreshAdminPanels();
 }
 
-function navigateToBrands() { window.location.hash = ""; }
-function navigateToStats() { window.location.hash = "view=stats"; }
+function navigateToBrands(restoreScroll) {
+  if (restoreScroll !== true) markUiNav();
+  window.location.hash = "";
+}
+function navigateToStats() { markUiNav(); window.location.hash = "view=stats"; }
 
 function navigateToMachines(brandName, initialGame = "all", initialMainCat = "all", initialSource = "all") {
+  markUiNav();
   const params = new URLSearchParams();
   params.set("view", "machines");
   if (brandName) params.set("brand", brandName);
@@ -93,10 +152,21 @@ function syncFromHash() {
   const catgroup = params.get("catgroup") || "all";
   const source = params.get("source") || "all";
   const machineId = params.get("machine") ? parseInt(params.get("machine"), 10) : null;
+  const extra = {
+    q: params.get("q") || "", cat: params.get("cat"), sort: params.get("sort"),
+    miss: params.get("miss"), v: params.get("v"), b: params.get("b")
+  };
+  ["price", "power", "width"].forEach(k => {
+    extra[k + "Min"] = params.get(k + "Min");
+    extra[k + "Max"] = params.get(k + "Max");
+  });
+  if (params.has("cmp") && typeof loadCompareFromHash === "function") loadCompareFromHash(params.get("cmp"));
   // jeśli w adresie nie ma już ?machine=, znacznik "otwarte z hasha" jest nieaktualny (np. po użyciu przycisku Wstecz)
   if (!machineId) modalOpenedFromHash = false;
 
   updateNavTabs(view, brand);
+  const goTop = uiNavTop;
+  uiNavTop = false;
 
   const brandsView = document.getElementById("brandsView");
   const machinesView = document.getElementById("machinesView");
@@ -109,7 +179,7 @@ function syncFromHash() {
     brandsView.classList.remove("hidden");
     if (currentViewState.view !== "brands") {
       currentViewState = { view: "brands", brand: null };
-      window.scrollTo({ top: 0, behavior: "instant" });
+      applyScrollForView("brands", null, goTop);
     }
     return;
   }
@@ -121,7 +191,7 @@ function syncFromHash() {
     if (currentViewState.view !== "stats") {
       renderStats();
       currentViewState = { view: "stats", brand: null };
-      window.scrollTo({ top: 0, behavior: "instant" });
+      applyScrollForView("stats", null, goTop);
     }
     if (machineId) {
       const found = machineData.find(x => x.id === machineId);
@@ -138,9 +208,9 @@ function syncFromHash() {
   machinesView.classList.remove("hidden");
 
   if (currentViewState.view !== "machines" || currentViewState.brand !== brand) {
-    openBrandViewUI(brand, game, catgroup, source);
+    openBrandViewUI(brand, game, catgroup, source, extra);
     currentViewState = { view: "machines", brand };
-    window.scrollTo({ top: 0, behavior: "instant" });
+    applyScrollForView("machines", brand, goTop);
   }
 
   if (machineId) {
@@ -154,19 +224,24 @@ function syncFromHash() {
 
 window.addEventListener("hashchange", syncFromHash);
 
-document.getElementById("navBrands").onclick = navigateToBrands;
+document.getElementById("navBrands").onclick = () => navigateToBrands();
 document.getElementById("navMachines").onclick = () => navigateToMachines(null, "all");
-document.getElementById("navStats").onclick = navigateToStats;
+document.getElementById("navStats").onclick = () => navigateToStats();
 document.getElementById("toggleManageBtn").onclick = toggleManageMode;
-document.getElementById("backToBrandsBtn").onclick = navigateToBrands;
+document.getElementById("backToBrandsBtn").onclick = () => navigateToBrands(true);   // wracamy w to samo miejsce listy
 
 document.getElementById("brandSearchInput").addEventListener("input", renderBrands);
 document.getElementById("brandGameFilter").addEventListener("change", renderBrands);
 
 ["searchInput", "brandFilter", "categoryFilter", "missingInFilter", "sourceFilter", "sortSelect"].forEach(id => {
   const el = document.getElementById(id);
-  el.addEventListener("input", () => { currentLimit = PAGE_SIZE; renderMachines(); });
-  el.addEventListener("change", () => { currentLimit = PAGE_SIZE; renderMachines(); });
+  const onChange = () => {
+    if (id === "sortSelect") customSort = null;   // wybór z listy wyłącza sortowanie po nagłówku tabeli
+    currentLimit = PAGE_SIZE;
+    renderMachines();
+  };
+  el.addEventListener("input", onChange);
+  el.addEventListener("change", onChange);
 });
 
 document.getElementById("resetBtn").onclick = () => {
@@ -179,9 +254,11 @@ document.getElementById("resetBtn").onclick = () => {
   document.getElementById("missingInFilter").value = "none";
   document.getElementById("sourceFilter").value = "all";
   document.getElementById("sortSelect").value = "name-asc";
+  customSort = null;
   renderGamePills();
   renderCategoryTiles();
   populateMachineFiltersForContext();
+  resetRanges();
   renderMachines();
 };
 
@@ -192,7 +269,7 @@ document.getElementById("loadMoreBtn").onclick = () => {
 
 document.getElementById("dockClearSelBtn").onclick = () => {
   selectedIds.clear();
-  renderMachines();
+  syncSelectionUI();
   updateManageDock();
 };
 document.getElementById("dockCategoryBtn").onclick = openBulkCategoryModal;
@@ -251,6 +328,7 @@ function applyBulkCategory(appendMode) {
   if (!IS_LOCAL_ADMIN) return;
   const targetCat = document.getElementById("bulkCatSelect").value;
   if (!targetCat) return;
+  const affected = selectedIds.size;
   machineData.forEach(m => {
     if (!selectedIds.has(m.id)) return;
     if (appendMode) {
@@ -262,7 +340,7 @@ function applyBulkCategory(appendMode) {
     }
   });
   selectedIds.clear();
-  persistLocalChanges();
+  persistLocalChanges(`${appendMode ? "Dodano kategorię" : "Zmieniono kategorię"} „${translateCategory(targetCat)}” (${affected} maszyn)`);
   closeBulkCategoryModal();
   refreshAllAfterMutation();
 }
@@ -306,9 +384,10 @@ document.getElementById("editSaveBtn").onclick = () => {
   currentModalMachine.games = sortGamesList([...new Set(editGamesDraft)]);
   currentModalMachine.dlcTags = sortGamesList([...new Set(editDlcsDraft)]);
 
-  persistLocalChanges();
+  persistLocalChanges(`Edycja: ${currentModalMachine.brand} ${currentModalMachine.model}`);
   closeEditModal();
-  showModalUI(currentModalMachine);
+  // okno szczegółów otwieramy tylko jeśli edycja zaczęła się z niego (nie z panelu jakości danych)
+  if (document.getElementById("modalOverlay").classList.contains("active")) showModalUI(currentModalMachine);
   refreshAllAfterMutation();
 };
 
@@ -353,9 +432,13 @@ document.addEventListener("error", (e) => {
     img.closest(".modal-img-box").style.display = "none";
   } else if (img.classList.contains("brand-hero-logo")) {
     img.remove();
+  } else if (img.closest(".gs-thumb, .col-img, .recent-chip, .cmp-img")) {
+    img.remove();
   }
 }, true);
 
 initGlobalGameFilters();
 renderBrands();
+if (typeof initFeatures === "function") initFeatures();
+if (typeof initAdmin === "function") initAdmin();
 syncFromHash();

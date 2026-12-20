@@ -13,6 +13,7 @@ function updateManageDock() {
   document.getElementById("dockCategoryBtn").disabled = count < 1;
   document.getElementById("dockMergeBtn").disabled = count < 2;
   document.getElementById("dockDeleteBtn").disabled = count < 1;
+  if (typeof updateAdminUI === "function") updateAdminUI();
 }
 
 function toggleManageMode() {
@@ -22,6 +23,7 @@ function toggleManageMode() {
   document.getElementById("toggleManageBtn").classList.toggle("on", manageMode);
   document.getElementById("manageDock").classList.toggle("visible", manageMode);
   document.getElementById("findDupesBtn").classList.toggle("hidden", !manageMode);
+  if (typeof updateAdminHeroButtons === "function") updateAdminHeroButtons();
   updateManageDock();
 }
 
@@ -79,7 +81,7 @@ function showModalUI(m) {
           if (!confirm(`To jedyna przypisana część gry (${g}) dla tej maszyny. Usunąć mimo to?`)) return;
         }
         m.games = (m.games || []).filter(x => x !== g);
-        persistLocalChanges();
+        persistLocalChanges(`Usunięto grę ${g}: ${m.brand} ${m.model}`);
         showModalUI(m);
         refreshAllAfterMutation();
       };
@@ -96,7 +98,7 @@ function showModalUI(m) {
       tag.innerHTML = `${esc(t)} <button type="button" class="tag-x" title="Usuń tag DLC">&times;</button>`;
       tag.querySelector("button").onclick = () => {
         m.dlcTags = (m.dlcTags || []).filter(x => x !== t);
-        persistLocalChanges();
+        persistLocalChanges(`Usunięto tag DLC: ${m.brand} ${m.model}`);
         showModalUI(m);
         refreshAllAfterMutation();
       };
@@ -108,6 +110,7 @@ function showModalUI(m) {
 
   document.getElementById("modalNotes").textContent = m.notes || "Brak dodatkowych notatek.";
   document.getElementById("modalOverlay").classList.add("active");
+  if (typeof onModalShown === "function") onModalShown(m);
 }
 
 function hideModalUI() {
@@ -242,7 +245,7 @@ function deleteMachinesByIds(idsSet) {
   if (!confirm(`Usunąć trwale z bazy wybrane maszyny (${idsSet.size})?`)) return false;
   machineData = machineData.filter(m => !idsSet.has(m.id));
   idsSet.forEach(id => selectedIds.delete(id));
-  persistLocalChanges();
+  persistLocalChanges(`Usunięto maszyny (${idsSet.size})`);
   refreshAllAfterMutation();
   return true;
 }
@@ -335,7 +338,7 @@ function openMergeModal(itemsToMerge) {
     machineData.push(base);
 
     removeSet.forEach(id => selectedIds.delete(id));
-    persistLocalChanges();
+    persistLocalChanges(`Scalono ${itemsToMerge.length} maszyn → ${targetBrand} ${targetModel}`);
     closeMergeModal();
     refreshAllAfterMutation();
   };

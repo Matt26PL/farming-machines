@@ -153,6 +153,6 @@ function createOrUpdateCustomCategory(label, groupId) {
     .replace(/^_+|_+$/g, "");
   const key = "custom_" + (slug || Date.now());
   customCategoriesMap[key] = { label: cleanLabel, group: groupId || "other" };
-  persistLocalChanges();
+  persistLocalChanges("Nowa kategoria: " + cleanLabel);
   return key;
 }
