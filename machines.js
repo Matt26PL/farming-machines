@@ -19,12 +19,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Huerlimann H488"
     ],
-    "image": "img/Hürlimann_H_488_FS_19.png",
+    "image": "img/Hürlimann_H_488_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/huerlimann/huerlimannH488.xml",
     "images": {
-      "FS 19": "img/Hürlimann_H_488_FS_19.png",
-      "FS 15": "img/Hürlimann_H_488_FS_15.png",
-      "FS 17": "img/Hürlimann_H_488_FS_17.png"
+      "FS 19": "img/Hürlimann_H_488_FS_19.webp",
+      "FS 15": "img/Hürlimann_H_488_FS_15.webp",
+      "FS 17": "img/Hürlimann_H_488_FS_17.webp"
     }
   },
   {
@@ -48,12 +48,12 @@ const machines = [
       "FS 17: Sample Mod",
       "FS 19: Deutz AgroStar 661"
     ],
-    "image": "img/Deutz-Fahr_AgroStar_661_FS_19.png",
+    "image": "img/Deutz-Fahr_AgroStar_661_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/deutz/deutzAgroStar661.xml",
     "images": {
-      "FS 19": "img/Deutz-Fahr_AgroStar_661_FS_19.png",
-      "FS 15": "img/Deutz-Fahr_AgroStar_661_FS_15.png",
-      "FS 17": "img/Deutz-Fahr_AgroStar_661_FS_17.png"
+      "FS 19": "img/Deutz-Fahr_AgroStar_661_FS_19.webp",
+      "FS 15": "img/Deutz-Fahr_AgroStar_661_FS_15.webp",
+      "FS 17": "img/Deutz-Fahr_AgroStar_661_FS_17.webp"
     }
   },
   {
@@ -72,10 +72,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Bührer_6135_A_FS_15.png",
+    "image": "img/Bührer_6135_A_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/buehrer/buehrer6135A.xml",
     "images": {
-      "FS 15": "img/Bührer_6135_A_FS_15.png"
+      "FS 15": "img/Bührer_6135_A_FS_15.webp"
     }
   },
   {
@@ -94,10 +94,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T475_PowerStar_FS_15.png",
+    "image": "img/New_Holland_T475_PowerStar_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT475.xml",
     "images": {
-      "FS 15": "img/New_Holland_T475_PowerStar_FS_15.png"
+      "FS 15": "img/New_Holland_T475_PowerStar_FS_15.webp"
     }
   },
   {
@@ -116,10 +116,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Ursus_15014_FS_15.png",
+    "image": "img/Ursus_15014_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/ursus/ursus15014.xml",
     "images": {
-      "FS 15": "img/Ursus_15014_FS_15.png"
+      "FS 15": "img/Ursus_15014_FS_15.webp"
     }
   },
   {
@@ -138,10 +138,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lindner_Geotrac_94_FS_15.png",
+    "image": "img/Lindner_Geotrac_94_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lindner/lindnerGeotrac94.xml",
     "images": {
-      "FS 15": "img/Lindner_Geotrac_94_FS_15.png"
+      "FS 15": "img/Lindner_Geotrac_94_FS_15.webp"
     }
   },
   {
@@ -160,10 +160,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_Multi_4115_FS_15.png",
+    "image": "img/Steyr_Multi_4115_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/steyr/steyrMulti4115.xml",
     "images": {
-      "FS 15": "img/Steyr_Multi_4115_FS_15.png"
+      "FS 15": "img/Steyr_Multi_4115_FS_15.webp"
     }
   },
   {
@@ -182,10 +182,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Hürlimann_XM_130_T4i_FS_15.png",
+    "image": "img/Hürlimann_XM_130_T4i_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/huerlimann/huerlimannXM4Ti.xml",
     "images": {
-      "FS 15": "img/Hürlimann_XM_130_T4i_FS_15.png"
+      "FS 15": "img/Hürlimann_XM_130_T4i_FS_15.webp"
     }
   },
   {
@@ -204,10 +204,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/SAME_Fortis_190_FS_15.png",
+    "image": "img/SAME_Fortis_190_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/same/sameFortis190.xml",
     "images": {
-      "FS 15": "img/SAME_Fortis_190_FS_15.png"
+      "FS 15": "img/SAME_Fortis_190_FS_15.webp"
     }
   },
   {
@@ -226,10 +226,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T6160_FS_15.png",
+    "image": "img/New_Holland_T6160_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT6160.xml",
     "images": {
-      "FS 15": "img/New_Holland_T6160_FS_15.png"
+      "FS 15": "img/New_Holland_T6160_FS_15.webp"
     }
   },
   {
@@ -248,10 +248,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Puma_160_FS_15.png",
+    "image": "img/Case_IH_Puma_160_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHPuma160.xml",
     "images": {
-      "FS 15": "img/Case_IH_Puma_160_FS_15.png"
+      "FS 15": "img/Case_IH_Puma_160_FS_15.webp"
     }
   },
   {
@@ -270,10 +270,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lamborghini_Mach_230_VRT_FS_15.png",
+    "image": "img/Lamborghini_Mach_230_VRT_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lamborghini/Mach230VRT.xml",
     "images": {
-      "FS 15": "img/Lamborghini_Mach_230_VRT_FS_15.png"
+      "FS 15": "img/Lamborghini_Mach_230_VRT_FS_15.webp"
     }
   },
   {
@@ -292,10 +292,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_7250_TTV_FS_15.png",
+    "image": "img/Deutz-Fahr_7250_TTV_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/deutz/deutzFahr7250.xml",
     "images": {
-      "FS 15": "img/Deutz-Fahr_7250_TTV_FS_15.png"
+      "FS 15": "img/Deutz-Fahr_7250_TTV_FS_15.webp"
     }
   },
   {
@@ -314,10 +314,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T8320_FS_15.png",
+    "image": "img/New_Holland_T8320_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT8320.xml",
     "images": {
-      "FS 15": "img/New_Holland_T8320_FS_15.png"
+      "FS 15": "img/New_Holland_T8320_FS_15.webp"
     }
   },
   {
@@ -336,10 +336,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Magnum_380_FS_15.png",
+    "image": "img/Case_IH_Magnum_380_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHMagnum380.xml",
     "images": {
-      "FS 15": "img/Case_IH_Magnum_380_FS_15.png"
+      "FS 15": "img/Case_IH_Magnum_380_FS_15.webp"
     }
   },
   {
@@ -358,10 +358,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T8435_SmartTrax_FS_15.png",
+    "image": "img/New_Holland_T8435_SmartTrax_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT8435.xml",
     "images": {
-      "FS 15": "img/New_Holland_T8435_SmartTrax_FS_15.png"
+      "FS 15": "img/New_Holland_T8435_SmartTrax_FS_15.webp"
     }
   },
   {
@@ -380,10 +380,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T9565_FS_15.png",
+    "image": "img/New_Holland_T9565_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT9560.xml",
     "images": {
-      "FS 15": "img/New_Holland_T9565_FS_15.png"
+      "FS 15": "img/New_Holland_T9565_FS_15.webp"
     }
   },
   {
@@ -402,10 +402,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Quadtrac_620_FS_15.png",
+    "image": "img/Case_IH_Quadtrac_620_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHQuadtrac620.xml",
     "images": {
-      "FS 15": "img/Case_IH_Quadtrac_620_FS_15.png"
+      "FS 15": "img/Case_IH_Quadtrac_620_FS_15.webp"
     }
   },
   {
@@ -429,12 +429,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_FZ_30_FS_19.png",
+    "image": "img/Stoll_FZ_30_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollFrontLoaderFZ.xml",
     "images": {
-      "FS 19": "img/Stoll_FZ_30_FS_19.png",
-      "FS 15": "img/Stoll_FZ_30_FS_15.png",
-      "FS 17": "img/Stoll_FZ_30_FS_17.png"
+      "FS 19": "img/Stoll_FZ_30_FS_19.webp",
+      "FS 15": "img/Stoll_FZ_30_FS_15.webp",
+      "FS 17": "img/Stoll_FZ_30_FS_17.webp"
     }
   },
   {
@@ -456,10 +456,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_750TL_FS_15.png",
+    "image": "img/New_Holland_750TL_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollFrontLoaderFZNH.xml",
     "images": {
-      "FS 15": "img/New_Holland_750TL_FS_15.png"
+      "FS 15": "img/New_Holland_750TL_FS_15.webp"
     }
   },
   {
@@ -480,12 +480,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolBaleFork_FS_19.png",
+    "image": "img/Stoll_stollToolBaleFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolBaleFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolBaleFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolBaleFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolBaleFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolBaleFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolBaleFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolBaleFork_FS_17.webp"
     }
   },
   {
@@ -506,12 +506,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolBaleGrab_FS_19.png",
+    "image": "img/Stoll_stollToolBaleGrab_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolBaleGrab.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolBaleGrab_FS_19.png",
-      "FS 15": "img/Stoll_stollToolBaleGrab_FS_15.png",
-      "FS 17": "img/Stoll_stollToolBaleGrab_FS_17.png"
+      "FS 19": "img/Stoll_stollToolBaleGrab_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolBaleGrab_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolBaleGrab_FS_17.webp"
     }
   },
   {
@@ -532,12 +532,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolLogFork_FS_19.png",
+    "image": "img/Stoll_stollToolLogFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolLogFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolLogFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolLogFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolLogFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolLogFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolLogFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolLogFork_FS_17.webp"
     }
   },
   {
@@ -558,12 +558,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolManureFork_FS_19.png",
+    "image": "img/Stoll_stollToolManureFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolManureFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolManureFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolManureFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolManureFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolManureFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolManureFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolManureFork_FS_17.webp"
     }
   },
   {
@@ -584,12 +584,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolManureGrabFork_FS_19.png",
+    "image": "img/Stoll_stollToolManureGrabFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolManureGrabFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolManureGrabFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolManureGrabFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolManureGrabFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolManureGrabFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolManureGrabFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolManureGrabFork_FS_17.webp"
     }
   },
   {
@@ -610,12 +610,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolPalletFork_FS_19.png",
+    "image": "img/Stoll_stollToolPalletFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolPalletFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolPalletFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolPalletFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolPalletFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolPalletFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolPalletFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolPalletFork_FS_17.webp"
     }
   },
   {
@@ -636,12 +636,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolRoundBaleFork_FS_19.png",
+    "image": "img/Stoll_stollToolRoundBaleFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolRoundBaleFork.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolRoundBaleFork_FS_19.png",
-      "FS 15": "img/Stoll_stollToolRoundBaleFork_FS_15.png",
-      "FS 17": "img/Stoll_stollToolRoundBaleFork_FS_17.png"
+      "FS 19": "img/Stoll_stollToolRoundBaleFork_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolRoundBaleFork_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolRoundBaleFork_FS_17.webp"
     }
   },
   {
@@ -662,12 +662,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolShovel_FS_19.png",
+    "image": "img/Stoll_stollToolShovel_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolShovel.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolShovel_FS_19.png",
-      "FS 15": "img/Stoll_stollToolShovel_FS_15.png",
-      "FS 17": "img/Stoll_stollToolShovel_FS_17.png"
+      "FS 19": "img/Stoll_stollToolShovel_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolShovel_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolShovel_FS_17.webp"
     }
   },
   {
@@ -688,12 +688,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_stollToolSilageCutter_FS_19.png",
+    "image": "img/Stoll_stollToolSilageCutter_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/frontLoaders/stoll/stollToolSilageCutter.xml",
     "images": {
-      "FS 19": "img/Stoll_stollToolSilageCutter_FS_19.png",
-      "FS 15": "img/Stoll_stollToolSilageCutter_FS_15.png",
-      "FS 17": "img/Stoll_stollToolSilageCutter_FS_17.png"
+      "FS 19": "img/Stoll_stollToolSilageCutter_FS_19.webp",
+      "FS 15": "img/Stoll_stollToolSilageCutter_FS_15.webp",
+      "FS 17": "img/Stoll_stollToolSilageCutter_FS_17.webp"
     }
   },
   {
@@ -712,10 +712,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/MAN_TGS_18440_FS_15.png",
+    "image": "img/MAN_TGS_18440_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/man/man22S.xml",
     "images": {
-      "FS 15": "img/MAN_TGS_18440_FS_15.png"
+      "FS 15": "img/MAN_TGS_18440_FS_15.webp"
     }
   },
   {
@@ -735,11 +735,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Sampo_Rosenlew_Comia_C6_FS_17.png",
+    "image": "img/Sampo_Rosenlew_Comia_C6_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/sampoRosenlew/sampoRosenlewC6.xml",
     "images": {
-      "FS 17": "img/Sampo_Rosenlew_Comia_C6_FS_17.png",
-      "FS 15": "img/Sampo_Rosenlew_Comia_C6_FS_15.png"
+      "FS 17": "img/Sampo_Rosenlew_Comia_C6_FS_17.webp",
+      "FS 15": "img/Sampo_Rosenlew_Comia_C6_FS_15.webp"
     }
   },
   {
@@ -762,12 +762,12 @@ const machines = [
     "dlcTags": [
       "FS 19: New Holland TC5.90"
     ],
-    "image": "img/New_Holland_TC590_FS_19.png",
+    "image": "img/New_Holland_TC590_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandTC590.xml",
     "images": {
-      "FS 19": "img/New_Holland_TC590_FS_19.png",
-      "FS 15": "img/New_Holland_TC590_FS_15.png",
-      "FS 17": "img/New_Holland_TC590_FS_17.png"
+      "FS 19": "img/New_Holland_TC590_FS_19.webp",
+      "FS 15": "img/New_Holland_TC590_FS_15.webp",
+      "FS 17": "img/New_Holland_TC590_FS_17.webp"
     }
   },
   {
@@ -787,11 +787,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_7130_FS_17.png",
+    "image": "img/Case_IH_Axial-Flow_7130_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIH7130.xml",
     "images": {
-      "FS 17": "img/Case_IH_Axial-Flow_7130_FS_17.png",
-      "FS 15": "img/Case_IH_Axial-Flow_7130_FS_15.png"
+      "FS 17": "img/Case_IH_Axial-Flow_7130_FS_17.webp",
+      "FS 15": "img/Case_IH_Axial-Flow_7130_FS_15.webp"
     }
   },
   {
@@ -811,11 +811,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_9230_FS_17.png",
+    "image": "img/Case_IH_Axial-Flow_9230_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIH9230Crawler.xml",
     "images": {
-      "FS 17": "img/Case_IH_Axial-Flow_9230_FS_17.png",
-      "FS 15": "img/Case_IH_Axial-Flow_9230_FS_15.png"
+      "FS 17": "img/Case_IH_Axial-Flow_9230_FS_17.webp",
+      "FS 15": "img/Case_IH_Axial-Flow_9230_FS_15.webp"
     }
   },
   {
@@ -835,11 +835,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_CR1090_FS_17.png",
+    "image": "img/New_Holland_CR1090_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandCR1090.xml",
     "images": {
-      "FS 17": "img/New_Holland_CR1090_FS_17.png",
-      "FS 15": "img/New_Holland_CR1090_FS_15.png"
+      "FS 17": "img/New_Holland_CR1090_FS_17.webp",
+      "FS 15": "img/New_Holland_CR1090_FS_15.webp"
     }
   },
   {
@@ -860,12 +860,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_MEX_5_FS_19.png",
+    "image": "img/Pöttinger_MEX_5_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/poettinger/poettingerMex5.xml",
     "images": {
-      "FS 19": "img/Pöttinger_MEX_5_FS_19.png",
-      "FS 15": "img/Pöttinger_Mex_5_FS_15.png",
-      "FS 17": "img/Pöttinger_MEX_5_FS_17.png"
+      "FS 19": "img/Pöttinger_MEX_5_FS_19.webp",
+      "FS 15": "img/Pöttinger_Mex_5_FS_15.webp",
+      "FS 17": "img/Pöttinger_MEX_5_FS_17.webp"
     }
   },
   {
@@ -887,11 +887,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Krone BiG X 1100 Pack"
     ],
-    "image": "img/Krone_BiG_X_1100_FS_17.png",
+    "image": "img/Krone_BiG_X_1100_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/krone/kroneBigX1100.xml",
     "images": {
-      "FS 17": "img/Krone_BiG_X_1100_FS_17.png",
-      "FS 15": "img/Krone_Big_X_1100_FS_15.png"
+      "FS 17": "img/Krone_BiG_X_1100_FS_17.webp",
+      "FS 15": "img/Krone_Big_X_1100_FS_15.webp"
     }
   },
   {
@@ -911,11 +911,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Sampo_Rosenlew_C6_14FT_FS_17.png",
+    "image": "img/Sampo_Rosenlew_C6_14FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/sampoRosenlew/sampoRosenlewC6.xml",
     "images": {
-      "FS 17": "img/Sampo_Rosenlew_C6_14FT_FS_17.png",
-      "FS 15": "img/Sampo_Rosenlew_C6_14FT_FS_15.png"
+      "FS 17": "img/Sampo_Rosenlew_C6_14FT_FS_17.webp",
+      "FS 15": "img/Sampo_Rosenlew_C6_14FT_FS_15.webp"
     }
   },
   {
@@ -938,12 +938,12 @@ const machines = [
     "dlcTags": [
       "FS 19: New Holland Varifeed 18"
     ],
-    "image": "img/New_Holland_Varifeed_18FT_FS_19.png",
+    "image": "img/New_Holland_Varifeed_18FT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandHeader18.xml",
     "images": {
-      "FS 19": "img/New_Holland_Varifeed_18FT_FS_19.png",
-      "FS 15": "img/New_Holland_Varifeed_18ft_FS_15.png",
-      "FS 17": "img/New_Holland_Varifeed_18FT_FS_17.png"
+      "FS 19": "img/New_Holland_Varifeed_18FT_FS_19.webp",
+      "FS 15": "img/New_Holland_Varifeed_18ft_FS_15.webp",
+      "FS 17": "img/New_Holland_Varifeed_18FT_FS_17.webp"
     }
   },
   {
@@ -963,11 +963,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_3020_35FT_FS_17.png",
+    "image": "img/Case_IH_3020_35FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/caseIH/caseIH3020Cutter.xml",
     "images": {
-      "FS 17": "img/Case_IH_3020_35FT_FS_17.png",
-      "FS 15": "img/Case_IH_3020_35FT_FS_15.png"
+      "FS 17": "img/Case_IH_3020_35FT_FS_17.webp",
+      "FS 15": "img/Case_IH_3020_35FT_FS_15.webp"
     }
   },
   {
@@ -992,7 +992,7 @@ const machines = [
     "dlcTags": [
       "FS 25: New Holland CR10.90 Pack"
     ],
-    "image": "img/New_Holland_Varifeed_41FT_FS_25.png",
+    "image": "img/New_Holland_Varifeed_41FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandHeader40.xml",
     "mass": 3900,
     "fillTypes": [
@@ -1002,11 +1002,11 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/New_Holland_Varifeed_41FT_FS_25.png",
-      "FS 15": "img/New_Holland_Varifeed_41ft_FS_15.png",
-      "FS 17": "img/New_Holland_Varifeed_41FT_FS_17.png",
-      "FS 19": "img/New_Holland_Varifeed_41FT_FS_19.png",
-      "FS 22": "img/New_Holland_Varifeed_41FT_FS_22.png"
+      "FS 25": "img/New_Holland_Varifeed_41FT_FS_25.webp",
+      "FS 15": "img/New_Holland_Varifeed_41ft_FS_15.webp",
+      "FS 17": "img/New_Holland_Varifeed_41FT_FS_17.webp",
+      "FS 19": "img/New_Holland_Varifeed_41FT_FS_19.webp",
+      "FS 22": "img/New_Holland_Varifeed_41FT_FS_22.webp"
     }
   },
   {
@@ -1026,11 +1026,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_3162_Draper_45FT_FS_17.png",
+    "image": "img/Case_IH_3162_Draper_45FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/caseIH/caseIH3162Cutter.xml",
     "images": {
-      "FS 17": "img/Case_IH_3162_Draper_45FT_FS_17.png",
-      "FS 15": "img/Case_IH_3162_Draper_45FT_FS_15.png"
+      "FS 17": "img/Case_IH_3162_Draper_45FT_FS_17.webp",
+      "FS 15": "img/Case_IH_3162_Draper_45FT_FS_15.webp"
     }
   },
   {
@@ -1050,11 +1050,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_SuperFlex_Draper_45FT_FS_17.png",
+    "image": "img/New_Holland_SuperFlex_Draper_45FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandDraper45.xml",
     "images": {
-      "FS 17": "img/New_Holland_SuperFlex_Draper_45FT_FS_17.png",
-      "FS 15": "img/New_Holland_SuperFlex_Draper_45FT_FS_15.png"
+      "FS 17": "img/New_Holland_SuperFlex_Draper_45FT_FS_17.webp",
+      "FS 15": "img/New_Holland_SuperFlex_Draper_45FT_FS_15.webp"
     }
   },
   {
@@ -1075,12 +1075,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Quasar_F4_FS_19.png",
+    "image": "img/Capello_Quasar_F4_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloQuasarF4.xml",
     "images": {
-      "FS 19": "img/Capello_Quasar_F4_FS_19.png",
-      "FS 15": "img/Capello_Quasar_F4_FS_15.png",
-      "FS 17": "img/Capello_Quasar_F4_FS_17.png"
+      "FS 19": "img/Capello_Quasar_F4_FS_19.webp",
+      "FS 15": "img/Capello_Quasar_F4_FS_15.webp",
+      "FS 17": "img/Capello_Quasar_F4_FS_17.webp"
     }
   },
   {
@@ -1100,11 +1100,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_980CF_6R_FS_17.png",
+    "image": "img/New_Holland_980CF_6R_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandHeader980CF6.xml",
     "images": {
-      "FS 17": "img/New_Holland_980CF_6R_FS_17.png",
-      "FS 15": "img/New_Holland_980CF_6R_FS_15.png"
+      "FS 17": "img/New_Holland_980CF_6R_FS_17.webp",
+      "FS 15": "img/New_Holland_980CF_6R_FS_15.webp"
     }
   },
   {
@@ -1124,11 +1124,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_3412_12R_FS_17.png",
+    "image": "img/Case_IH_3412_12R_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/caseIH/caseIH3412Corn.xml",
     "images": {
-      "FS 17": "img/Case_IH_3412_12R_FS_17.png",
-      "FS 15": "img/Case_IH_3412_12R_FS_15.png"
+      "FS 17": "img/Case_IH_3412_12R_FS_17.webp",
+      "FS 15": "img/Case_IH_3412_12R_FS_15.webp"
     }
   },
   {
@@ -1149,12 +1149,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_980CF_12R_FS_19.png",
+    "image": "img/New_Holland_980CF_12R_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandHeader980CF12.xml",
     "images": {
-      "FS 19": "img/New_Holland_980CF_12R_FS_19.png",
-      "FS 15": "img/New_Holland_980CF_12R_FS_15.png",
-      "FS 17": "img/New_Holland_980CF_12R_FS_17.png"
+      "FS 19": "img/New_Holland_980CF_12R_FS_19.webp",
+      "FS 15": "img/New_Holland_980CF_12R_FS_15.webp",
+      "FS 17": "img/New_Holland_980CF_12R_FS_17.webp"
     }
   },
   {
@@ -1173,10 +1173,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Quasar_HS_16R_FS_15.png",
+    "image": "img/Capello_Quasar_HS_16R_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloQuasarHS16.xml",
     "images": {
-      "FS 15": "img/Capello_Quasar_HS_16R_FS_15.png"
+      "FS 15": "img/Capello_Quasar_HS_16R_FS_15.webp"
     }
   },
   {
@@ -1198,11 +1198,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Krone BiG X 1100 Pack"
     ],
-    "image": "img/Krone_EasyCollect_1053_FS_17.png",
+    "image": "img/Krone_EasyCollect_1053_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneEasyCollect1053.xml",
     "images": {
-      "FS 17": "img/Krone_EasyCollect_1053_FS_17.png",
-      "FS 15": "img/Krone_EasyCollect_1053_FS_15.png"
+      "FS 17": "img/Krone_EasyCollect_1053_FS_17.webp",
+      "FS 15": "img/Krone_EasyCollect_1053_FS_15.webp"
     }
   },
   {
@@ -1221,10 +1221,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krone_EasyFlow_300_FS_15.png",
+    "image": "img/Krone_EasyFlow_300_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneEasyFlow300.xml",
     "images": {
-      "FS 15": "img/Krone_EasyFlow_300_FS_15.png"
+      "FS 15": "img/Krone_EasyFlow_300_FS_15.webp"
     }
   },
   {
@@ -1243,10 +1243,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krone_X_Disc_6200_FS_15.png",
+    "image": "img/Krone_X_Disc_6200_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneXDisc6200.xml",
     "images": {
-      "FS 15": "img/Krone_X_Disc_6200_FS_15.png"
+      "FS 15": "img/Krone_X_Disc_6200_FS_15.webp"
     }
   },
   {
@@ -1265,10 +1265,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krone_kroneCutterTrailer_FS_15.png",
+    "image": "img/Krone_kroneCutterTrailer_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneCutterTrailer.xml",
     "images": {
-      "FS 15": "img/Krone_kroneCutterTrailer_FS_15.png"
+      "FS 15": "img/Krone_kroneCutterTrailer_FS_15.webp"
     }
   },
   {
@@ -1289,12 +1289,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Thüringer_Agrar_LEGUAN_24_FS_19.png",
+    "image": "img/Thüringer_Agrar_LEGUAN_24_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/thueringerAgrar/thueringerAgrarLeguan.xml",
     "images": {
-      "FS 19": "img/Thüringer_Agrar_LEGUAN_24_FS_19.png",
-      "FS 15": "img/Thüringer_Agrar_Leguan_24_FS_15.png",
-      "FS 17": "img/Thüringer_Agrar_LEGUAN_24_FS_17.png"
+      "FS 19": "img/Thüringer_Agrar_LEGUAN_24_FS_19.webp",
+      "FS 15": "img/Thüringer_Agrar_Leguan_24_FS_15.webp",
+      "FS 17": "img/Thüringer_Agrar_LEGUAN_24_FS_17.webp"
     }
   },
   {
@@ -1315,12 +1315,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_19.png",
+    "image": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/thueringerAgrar/thueringerAgrarLeguan40.xml",
     "images": {
-      "FS 19": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_19.png",
-      "FS 15": "img/Thüringer_Agrar_Leguan_quattro_40_FS_15.png",
-      "FS 17": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_17.png"
+      "FS 19": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_19.webp",
+      "FS 15": "img/Thüringer_Agrar_Leguan_quattro_40_FS_15.webp",
+      "FS 17": "img/Thüringer_Agrar_LEGUAN_quattro_40_FS_17.webp"
     }
   },
   {
@@ -1342,17 +1342,17 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_KS_75-4_FS_22.png",
+    "image": "img/Grimme_KS_75-4_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeKS75-4.xml",
     "mass": 922,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Grimme_KS_75-4_FS_22.png",
-      "FS 15": "img/Grimme_KS_75-4_FS_15.png",
-      "FS 17": "img/Grimme_KS_75-4_FS_17.png",
-      "FS 19": "img/Grimme_KS_75-4_FS_19.png"
+      "FS 22": "img/Grimme_KS_75-4_FS_22.webp",
+      "FS 15": "img/Grimme_KS_75-4_FS_15.webp",
+      "FS 17": "img/Grimme_KS_75-4_FS_17.webp",
+      "FS 19": "img/Grimme_KS_75-4_FS_19.webp"
     }
   },
   {
@@ -1373,12 +1373,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_SE_260_FS_19.png",
+    "image": "img/Grimme_SE_260_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeSE260.xml",
     "images": {
-      "FS 19": "img/Grimme_SE_260_FS_19.png",
-      "FS 15": "img/Grimme_SE_260_FS_15.png",
-      "FS 17": "img/Grimme_SE_260_FS_17.png"
+      "FS 19": "img/Grimme_SE_260_FS_19.webp",
+      "FS 15": "img/Grimme_SE_260_FS_15.webp",
+      "FS 17": "img/Grimme_SE_260_FS_17.webp"
     }
   },
   {
@@ -1398,11 +1398,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_Tectron_415_FS_17.png",
+    "image": "img/Grimme_Tectron_415_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/grimme/grimmeTectron415.xml",
     "images": {
-      "FS 17": "img/Grimme_Tectron_415_FS_17.png",
-      "FS 15": "img/Grimme_Tectron_415_FS_15.png"
+      "FS 17": "img/Grimme_Tectron_415_FS_17.webp",
+      "FS 15": "img/Grimme_Tectron_415_FS_15.webp"
     }
   },
   {
@@ -1424,17 +1424,17 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_FT_300_FS_22.png",
+    "image": "img/Grimme_FT_300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeFT300.xml",
     "mass": 1000,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Grimme_FT_300_FS_22.png",
-      "FS 15": "img/Grimme_FT_300_FS_15.png",
-      "FS 17": "img/Grimme_FT_300_FS_17.png",
-      "FS 19": "img/Grimme_FT_300_FS_19.png"
+      "FS 22": "img/Grimme_FT_300_FS_22.webp",
+      "FS 15": "img/Grimme_FT_300_FS_15.webp",
+      "FS 17": "img/Grimme_FT_300_FS_17.webp",
+      "FS 19": "img/Grimme_FT_300_FS_19.webp"
     }
   },
   {
@@ -1456,7 +1456,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_ROOTSTER_604_FS_22.png",
+    "image": "img/Grimme_ROOTSTER_604_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeRootster604.xml",
     "mass": 8750,
     "fillTypes": [
@@ -1466,10 +1466,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Grimme_ROOTSTER_604_FS_22.png",
-      "FS 15": "img/Grimme_Rootster_604_FS_15.png",
-      "FS 17": "img/Grimme_ROOTSTER_604_FS_17.png",
-      "FS 19": "img/Grimme_ROOTSTER_604_FS_19.png"
+      "FS 22": "img/Grimme_ROOTSTER_604_FS_22.webp",
+      "FS 15": "img/Grimme_Rootster_604_FS_15.webp",
+      "FS 17": "img/Grimme_ROOTSTER_604_FS_17.webp",
+      "FS 19": "img/Grimme_ROOTSTER_604_FS_19.webp"
     }
   },
   {
@@ -1488,10 +1488,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_Maxtron_620_FS_15.png",
+    "image": "img/Grimme_Maxtron_620_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/grimme/grimmeMaxtron620.xml",
     "images": {
-      "FS 15": "img/Grimme_Maxtron_620_FS_15.png"
+      "FS 15": "img/Grimme_Maxtron_620_FS_15.webp"
     }
   },
   {
@@ -1511,11 +1511,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_E_8041_FS_17.png",
+    "image": "img/Brantner_E_8041_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/brantner/brantnerE8041.xml",
     "images": {
-      "FS 17": "img/Brantner_E_8041_FS_17.png",
-      "FS 15": "img/Brantner_E_8041_FS_15.png"
+      "FS 17": "img/Brantner_E_8041_FS_17.webp",
+      "FS 15": "img/Brantner_E_8041_FS_15.webp"
     }
   },
   {
@@ -1536,12 +1536,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kröger_HKD_302_FS_19.png",
+    "image": "img/Kröger_HKD_302_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kroeger/kroegerHKD302.xml",
     "images": {
-      "FS 19": "img/Kröger_HKD_302_FS_19.png",
-      "FS 15": "img/Kröger_HKD_302_FS_15.png",
-      "FS 17": "img/Kröger_HKD_302_FS_17.png"
+      "FS 19": "img/Kröger_HKD_302_FS_19.webp",
+      "FS 15": "img/Kröger_HKD_302_FS_15.webp",
+      "FS 17": "img/Kröger_HKD_302_FS_17.webp"
     }
   },
   {
@@ -1563,11 +1563,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Fliegl TMK 266 Bull"
     ],
-    "image": "img/Fliegl_TMK_266_Bull_FS_17.png",
+    "image": "img/Fliegl_TMK_266_Bull_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglTMK266Bull.xml",
     "images": {
-      "FS 17": "img/Fliegl_TMK_266_Bull_FS_17.png",
-      "FS 15": "img/Fliegl_TMK_266_Bull_FS_15.png"
+      "FS 17": "img/Fliegl_TMK_266_Bull_FS_17.webp",
+      "FS 15": "img/Fliegl_TMK_266_Bull_FS_15.webp"
     }
   },
   {
@@ -1588,12 +1588,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_Bandit_750_FS_19.png",
+    "image": "img/Krampe_Bandit_750_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krampe/krampeBandit750.xml",
     "images": {
-      "FS 19": "img/Krampe_Bandit_750_FS_19.png",
-      "FS 15": "img/Krampe_Bandit_750_FS_15.png",
-      "FS 17": "img/Krampe_Bandit_750_FS_17.png"
+      "FS 19": "img/Krampe_Bandit_750_FS_19.webp",
+      "FS 15": "img/Krampe_Bandit_750_FS_15.webp",
+      "FS 17": "img/Krampe_Bandit_750_FS_17.webp"
     }
   },
   {
@@ -1617,13 +1617,13 @@ const machines = [
     "dlcTags": [
       "FS 22: Kröger TAW 30"
     ],
-    "image": "img/Kröger_TAW_30_FS_22.png",
+    "image": "img/Kröger_TAW_30_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kroeger/kroegerTAW30.xml",
     "images": {
-      "FS 22": "img/Kröger_TAW_30_FS_22.png",
-      "FS 15": "img/Kröger_TAW_30_FS_15.png",
-      "FS 17": "img/Kröger_TAW_30_FS_17.png",
-      "FS 19": "img/Kröger_TAW_30_FS_19.png"
+      "FS 22": "img/Kröger_TAW_30_FS_22.webp",
+      "FS 15": "img/Kröger_TAW_30_FS_15.webp",
+      "FS 17": "img/Kröger_TAW_30_FS_17.webp",
+      "FS 19": "img/Kröger_TAW_30_FS_19.webp"
     }
   },
   {
@@ -1642,10 +1642,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_Big_Body_900_S_FS_15.png",
+    "image": "img/Krampe_Big_Body_900_S_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krampe/krampeBBS900.xml",
     "images": {
-      "FS 15": "img/Krampe_Big_Body_900_S_FS_15.png"
+      "FS 15": "img/Krampe_Big_Body_900_S_FS_15.webp"
     }
   },
   {
@@ -1668,12 +1668,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Fliegl ASS 298"
     ],
-    "image": "img/Fliegl_ASS_298_FS_19.png",
+    "image": "img/Fliegl_ASS_298_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglASS2101.xml",
     "images": {
-      "FS 19": "img/Fliegl_ASS_298_FS_19.png",
-      "FS 15": "img/Fliegl_ASS_298_FS_15.png",
-      "FS 17": "img/Fliegl_ASS_298_FS_17.png"
+      "FS 19": "img/Fliegl_ASS_298_FS_19.webp",
+      "FS 15": "img/Fliegl_ASS_298_FS_15.webp",
+      "FS 17": "img/Fliegl_ASS_298_FS_17.webp"
     }
   },
   {
@@ -1694,7 +1694,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_HTW_65_FS_25.png",
+    "image": "img/Bergmann_HTW_65_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bergmann/bergmannHTW65.xml",
     "mass": 9300,
     "fillTypes": [
@@ -1704,9 +1704,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bergmann_HTW_65_FS_25.png",
-      "FS 15": "img/Bergmann_HTW_65_FS_15.png",
-      "FS 22": "img/Bergmann_HTW_65_FS_22.png"
+      "FS 25": "img/Bergmann_HTW_65_FS_25.webp",
+      "FS 15": "img/Bergmann_HTW_65_FS_15.webp",
+      "FS 22": "img/Bergmann_HTW_65_FS_22.webp"
     }
   },
   {
@@ -1725,10 +1725,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_SB_30_-_60_FS_15.png",
+    "image": "img/Krampe_SB_30_-_60_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krampe/krampeSB3060.xml",
     "images": {
-      "FS 15": "img/Krampe_SB_30_-_60_FS_15.png"
+      "FS 15": "img/Krampe_SB_30_-_60_FS_15.webp"
     }
   },
   {
@@ -1748,11 +1748,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Dolly_EA_FS_17.png",
+    "image": "img/Fliegl_Dolly_EA_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglDolly.xml",
     "images": {
-      "FS 17": "img/Fliegl_Dolly_EA_FS_17.png",
-      "FS 15": "img/Fliegl_Dolly_EA_FS_15.png"
+      "FS 17": "img/Fliegl_Dolly_EA_FS_17.webp",
+      "FS 15": "img/Fliegl_Dolly_EA_FS_15.webp"
     }
   },
   {
@@ -1774,11 +1774,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Köckerling Trio 300 M"
     ],
-    "image": "img/Köckerling_Trio_300_M_FS_17.png",
+    "image": "img/Köckerling_Trio_300_M_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/koeckerling/koeckerlingTrio300M.xml",
     "images": {
-      "FS 17": "img/Köckerling_Trio_300_M_FS_17.png",
-      "FS 15": "img/Köckerling_Trio_300_M_FS_15.png"
+      "FS 17": "img/Köckerling_Trio_300_M_FS_17.webp",
+      "FS 15": "img/Köckerling_Trio_300_M_FS_15.webp"
     }
   },
   {
@@ -1798,11 +1798,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Terrano_5_FM_FS_17.png",
+    "image": "img/Horsch_Terrano_5_FM_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschTerrano5FM.xml",
     "images": {
-      "FS 17": "img/Horsch_Terrano_5_FM_FS_17.png",
-      "FS 15": "img/Horsch_Terrano_5_FM_FS_15.png"
+      "FS 17": "img/Horsch_Terrano_5_FM_FS_17.webp",
+      "FS 15": "img/Horsch_Terrano_5_FM_FS_15.webp"
     }
   },
   {
@@ -1822,11 +1822,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Vogel__Noot_Terra_Disc_600_FS_17.png",
+    "image": "img/Vogel__Noot_Terra_Disc_600_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/vogelNoot/vogelNootTerraDisc600.xml",
     "images": {
-      "FS 17": "img/Vogel__Noot_Terra_Disc_600_FS_17.png",
-      "FS 15": "img/Vogel__Noot_Terra_Disc_600_FS_15.png"
+      "FS 17": "img/Vogel__Noot_Terra_Disc_600_FS_17.webp",
+      "FS 15": "img/Vogel__Noot_Terra_Disc_600_FS_15.webp"
     }
   },
   {
@@ -1845,10 +1845,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Carrier_820_FS_15.png",
+    "image": "img/Väderstad_Carrier_820_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/vaederstad/vaederstadCarrier820.xml",
     "images": {
-      "FS 15": "img/Väderstad_Carrier_820_FS_15.png"
+      "FS 15": "img/Väderstad_Carrier_820_FS_15.webp"
     }
   },
   {
@@ -1871,12 +1871,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Tiger 10LT"
     ],
-    "image": "img/Horsch_Tiger_10_LT_FS_19.png",
+    "image": "img/Horsch_Tiger_10_LT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschTiger10LT.xml",
     "images": {
-      "FS 19": "img/Horsch_Tiger_10_LT_FS_19.png",
-      "FS 15": "img/Horsch_Tiger_10_LT_FS_15.png",
-      "FS 17": "img/Horsch_Tiger_10_LT_FS_17.png"
+      "FS 19": "img/Horsch_Tiger_10_LT_FS_19.webp",
+      "FS 15": "img/Horsch_Tiger_10_LT_FS_15.webp",
+      "FS 17": "img/Horsch_Tiger_10_LT_FS_17.webp"
     }
   },
   {
@@ -1895,10 +1895,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Heliodor_Gigant_10-1200_FS_15.png",
+    "image": "img/Lemken_Heliodor_Gigant_10-1200_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/lemken/lemkenHeliodorGigant101200.xml",
     "images": {
-      "FS 15": "img/Lemken_Heliodor_Gigant_10-1200_FS_15.png"
+      "FS 15": "img/Lemken_Heliodor_Gigant_10-1200_FS_15.webp"
     }
   },
   {
@@ -1917,10 +1917,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_VariMaster_153_FS_15.png",
+    "image": "img/Kuhn_VariMaster_153_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnVariMaster153.xml",
     "images": {
-      "FS 15": "img/Kuhn_VariMaster_153_FS_15.png"
+      "FS 15": "img/Kuhn_VariMaster_153_FS_15.webp"
     }
   },
   {
@@ -1940,11 +1940,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Cayron_200_FS_17.png",
+    "image": "img/Amazone_Cayron_200_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneCayron200.xml",
     "images": {
-      "FS 17": "img/Amazone_Cayron_200_FS_17.png",
-      "FS 15": "img/Amazone_Cayron_200_FS_15.png"
+      "FS 17": "img/Amazone_Cayron_200_FS_17.webp",
+      "FS 15": "img/Amazone_Cayron_200_FS_15.webp"
     }
   },
   {
@@ -1963,10 +1963,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Diamant_12_FS_15.png",
+    "image": "img/Lemken_Diamant_12_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/lemken/lemkenDiamant12.xml",
     "images": {
-      "FS 15": "img/Lemken_Diamant_12_FS_15.png"
+      "FS 15": "img/Lemken_Diamant_12_FS_15.webp"
     }
   },
   {
@@ -1985,10 +1985,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Vogel__Noot_Heros_1000_FS_15.png",
+    "image": "img/Vogel__Noot_Heros_1000_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/vogelNoot/vogelNootHeros1000.xml",
     "images": {
-      "FS 15": "img/Vogel__Noot_Heros_1000_FS_15.png"
+      "FS 15": "img/Vogel__Noot_Heros_1000_FS_15.webp"
     }
   },
   {
@@ -2007,10 +2007,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Vitasem_302_ADD_FS_15.png",
+    "image": "img/Pöttinger_Vitasem_302_ADD_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerVitasem302A.xml",
     "images": {
-      "FS 15": "img/Pöttinger_Vitasem_302_ADD_FS_15.png"
+      "FS 15": "img/Pöttinger_Vitasem_302_ADD_FS_15.webp"
     }
   },
   {
@@ -2033,7 +2033,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_GL_420_FS_25.png",
+    "image": "img/Grimme_GL_420_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeGL420.xml",
     "mass": 2300,
     "fillTypes": [
@@ -2044,11 +2044,11 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Grimme_GL_420_FS_25.png",
-      "FS 15": "img/Grimme_GL_420_FS_15.png",
-      "FS 17": "img/Grimme_GL_420_FS_17.png",
-      "FS 19": "img/Grimme_GL_420_FS_19.png",
-      "FS 22": "img/Grimme_GL_420_FS_22.png"
+      "FS 25": "img/Grimme_GL_420_FS_25.webp",
+      "FS 15": "img/Grimme_GL_420_FS_15.webp",
+      "FS 17": "img/Grimme_GL_420_FS_17.webp",
+      "FS 19": "img/Grimme_GL_420_FS_19.webp",
+      "FS 22": "img/Grimme_GL_420_FS_22.webp"
     }
   },
   {
@@ -2069,12 +2069,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Rapid_A_600S_FS_19.png",
+    "image": "img/Väderstad_Rapid_A_600S_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/vaederstad/vaederstadRapidA600S.xml",
     "images": {
-      "FS 19": "img/Väderstad_Rapid_A_600S_FS_19.png",
-      "FS 15": "img/Väderstad_Rapid_A_600S_FS_15.png",
-      "FS 17": "img/Väderstad_Rapid_A_600S_FS_17.png"
+      "FS 19": "img/Väderstad_Rapid_A_600S_FS_19.webp",
+      "FS 15": "img/Väderstad_Rapid_A_600S_FS_15.webp",
+      "FS 17": "img/Väderstad_Rapid_A_600S_FS_17.webp"
     }
   },
   {
@@ -2093,10 +2093,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_GL_660_FS_15.png",
+    "image": "img/Grimme_GL_660_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeGL660.xml",
     "images": {
-      "FS 15": "img/Grimme_GL_660_FS_15.png"
+      "FS 15": "img/Grimme_GL_660_FS_15.webp"
     }
   },
   {
@@ -2116,11 +2116,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Tempo_F8_FS_17.png",
+    "image": "img/Väderstad_Tempo_F8_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/vaederstad/vaederstadTempoF8.xml",
     "images": {
-      "FS 17": "img/Väderstad_Tempo_F8_FS_17.png",
-      "FS 15": "img/Väderstad_Tempo_F8_FS_15.png"
+      "FS 17": "img/Väderstad_Tempo_F8_FS_17.webp",
+      "FS 15": "img/Väderstad_Tempo_F8_FS_15.webp"
     }
   },
   {
@@ -2139,10 +2139,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Pronto_9_SW_FS_15.png",
+    "image": "img/Horsch_Pronto_9_SW_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschPronto9SW.xml",
     "images": {
-      "FS 15": "img/Horsch_Pronto_9_SW_FS_15.png"
+      "FS 15": "img/Horsch_Pronto_9_SW_FS_15.webp"
     }
   },
   {
@@ -2163,12 +2163,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Maestro_12_SW_FS_19.png",
+    "image": "img/Horsch_Maestro_12_SW_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschMaestro12SW.xml",
     "images": {
-      "FS 19": "img/Horsch_Maestro_12_SW_FS_19.png",
-      "FS 15": "img/Horsch_Maestro_12_SW_FS_15.png",
-      "FS 17": "img/Horsch_Maestro_12_SW_FS_17.png"
+      "FS 19": "img/Horsch_Maestro_12_SW_FS_19.webp",
+      "FS 15": "img/Horsch_Maestro_12_SW_FS_15.webp",
+      "FS 17": "img/Horsch_Maestro_12_SW_FS_17.webp"
     }
   },
   {
@@ -2188,11 +2188,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_NOVACAT_302_ED_FS_17.png",
+    "image": "img/Pöttinger_NOVACAT_302_ED_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerNovacat302ED.xml",
     "images": {
-      "FS 17": "img/Pöttinger_NOVACAT_302_ED_FS_17.png",
-      "FS 15": "img/Pöttinger_Novacat_302_ED_FS_15.png"
+      "FS 17": "img/Pöttinger_NOVACAT_302_ED_FS_17.webp",
+      "FS 15": "img/Pöttinger_Novacat_302_ED_FS_15.webp"
     }
   },
   {
@@ -2211,10 +2211,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_FC_3525_F_FS_15.png",
+    "image": "img/Kuhn_FC_3525_F_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnFC3525F.xml",
     "images": {
-      "FS 15": "img/Kuhn_FC_3525_F_FS_15.png"
+      "FS 15": "img/Kuhn_FC_3525_F_FS_15.webp"
     }
   },
   {
@@ -2233,10 +2233,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_FC_10030_FS_15.png",
+    "image": "img/Kuhn_FC_10030_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnFC10030.xml",
     "images": {
-      "FS 15": "img/Kuhn_FC_10030_FS_15.png"
+      "FS 15": "img/Kuhn_FC_10030_FS_15.webp"
     }
   },
   {
@@ -2255,10 +2255,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Euroboss_330T_FS_15.png",
+    "image": "img/Pöttinger_Euroboss_330T_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/poettinger/poettingerEuroboss330T.xml",
     "images": {
-      "FS 15": "img/Pöttinger_Euroboss_330T_FS_15.png"
+      "FS 15": "img/Pöttinger_Euroboss_330T_FS_15.webp"
     }
   },
   {
@@ -2277,10 +2277,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_Carex_38S_FS_15.png",
+    "image": "img/Bergmann_Carex_38S_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bergmann/bergmannCarex38S.xml",
     "images": {
-      "FS 15": "img/Bergmann_Carex_38S_FS_15.png"
+      "FS 15": "img/Bergmann_Carex_38S_FS_15.webp"
     }
   },
   {
@@ -2299,10 +2299,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_Tera_Vitesse_5201_FS_15.png",
+    "image": "img/Strautmann_Tera_Vitesse_5201_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/strautmann/strautmannTeraVitesse5201.xml",
     "images": {
-      "FS 15": "img/Strautmann_Tera_Vitesse_5201_FS_15.png"
+      "FS 15": "img/Strautmann_Tera_Vitesse_5201_FS_15.webp"
     }
   },
   {
@@ -2324,11 +2324,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn Primor 3570"
     ],
-    "image": "img/Kuhn_Primor_3570_FS_17.png",
+    "image": "img/Kuhn_Primor_3570_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kuhn/kuhnPrimor3570.xml",
     "images": {
-      "FS 17": "img/Kuhn_Primor_3570_FS_17.png",
-      "FS 15": "img/Kuhn_Primor_3570_FS_15.png"
+      "FS 17": "img/Kuhn_Primor_3570_FS_17.webp",
+      "FS 15": "img/Kuhn_Primor_3570_FS_15.webp"
     }
   },
   {
@@ -2350,10 +2350,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_Profile_1880_FS_15.png",
+    "image": "img/Kuhn_Profile_1880_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kuhn/kuhnProfile1880.xml",
     "images": {
-      "FS 15": "img/Kuhn_Profile_1880_FS_15.png"
+      "FS 15": "img/Kuhn_Profile_1880_FS_15.webp"
     }
   },
   {
@@ -2372,10 +2372,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_SPV_Confort_12_FS_15.png",
+    "image": "img/Kuhn_SPV_Confort_12_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/kuhn/kuhnSPVConfort12.xml",
     "images": {
-      "FS 15": "img/Kuhn_SPV_Confort_12_FS_15.png"
+      "FS 15": "img/Kuhn_SPV_Confort_12_FS_15.webp"
     }
   },
   {
@@ -2394,10 +2394,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GF_6502_FS_15.png",
+    "image": "img/Kuhn_GF_6502_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnGF6502.xml",
     "images": {
-      "FS 15": "img/Kuhn_GF_6502_FS_15.png"
+      "FS 15": "img/Kuhn_GF_6502_FS_15.webp"
     }
   },
   {
@@ -2418,12 +2418,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_HIT_1214_T_FS_19.png",
+    "image": "img/Pöttinger_HIT_1214_T_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerHit1214T.xml",
     "images": {
-      "FS 19": "img/Pöttinger_HIT_1214_T_FS_19.png",
-      "FS 15": "img/Pöttinger_Hit_1214_T_FS_15.png",
-      "FS 17": "img/Pöttinger_HIT_1214_T_FS_17.png"
+      "FS 19": "img/Pöttinger_HIT_1214_T_FS_19.webp",
+      "FS 15": "img/Pöttinger_Hit_1214_T_FS_15.webp",
+      "FS 17": "img/Pöttinger_HIT_1214_T_FS_17.webp"
     }
   },
   {
@@ -2442,10 +2442,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GA_8521_FS_15.png",
+    "image": "img/Kuhn_GA_8521_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnGA8521.xml",
     "images": {
-      "FS 15": "img/Kuhn_GA_8521_FS_15.png"
+      "FS 15": "img/Kuhn_GA_8521_FS_15.webp"
     }
   },
   {
@@ -2464,10 +2464,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Top_1252_FS_15.png",
+    "image": "img/Pöttinger_Top_1252_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerTop1252.xml",
     "images": {
-      "FS 15": "img/Pöttinger_Top_1252_FS_15.png"
+      "FS 15": "img/Pöttinger_Top_1252_FS_15.webp"
     }
   },
   {
@@ -2486,10 +2486,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Krone_Swadro_2000_FS_15.png",
+    "image": "img/Krone_Swadro_2000_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/krone/kroneSwadro2000.xml",
     "images": {
-      "FS 15": "img/Krone_Swadro_2000_FS_15.png"
+      "FS 15": "img/Krone_Swadro_2000_FS_15.webp"
     }
   },
   {
@@ -2509,11 +2509,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_FT_1001_FS_17.png",
+    "image": "img/Amazone_FT_1001_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneFT1001.xml",
     "images": {
-      "FS 17": "img/Amazone_FT_1001_FS_17.png",
-      "FS 15": "img/Amazone_FT_1001_FS_15.png"
+      "FS 17": "img/Amazone_FT_1001_FS_17.webp",
+      "FS 15": "img/Amazone_FT_1001_FS_15.webp"
     }
   },
   {
@@ -2532,10 +2532,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_UF_1801_FS_15.png",
+    "image": "img/Amazone_UF_1801_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneUF1801.xml",
     "images": {
-      "FS 15": "img/Amazone_UF_1801_FS_15.png"
+      "FS 15": "img/Amazone_UF_1801_FS_15.webp"
     }
   },
   {
@@ -2554,10 +2554,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_ZA-M_1501_FS_15.png",
+    "image": "img/Amazone_ZA-M_1501_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneZAM1501.xml",
     "images": {
-      "FS 15": "img/Amazone_ZA-M_1501_FS_15.png"
+      "FS 15": "img/Amazone_ZA-M_1501_FS_15.webp"
     }
   },
   {
@@ -2576,10 +2576,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_ZG-B_8200_FS_15.png",
+    "image": "img/Amazone_ZG-B_8200_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/amazone/amazoneZGB8200.xml",
     "images": {
-      "FS 15": "img/Amazone_ZG-B_8200_FS_15.png"
+      "FS 15": "img/Amazone_ZG-B_8200_FS_15.webp"
     }
   },
   {
@@ -2598,10 +2598,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_M_1080_FS_15.png",
+    "image": "img/Bergmann_M_1080_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bergmann/bergmannM1080.xml",
     "images": {
-      "FS 15": "img/Bergmann_M_1080_FS_15.png"
+      "FS 15": "img/Bergmann_M_1080_FS_15.webp"
     }
   },
   {
@@ -2620,10 +2620,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Ursus_N-270_FS_15.png",
+    "image": "img/Ursus_N-270_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/ursus/ursusN270.xml",
     "images": {
-      "FS 15": "img/Ursus_N-270_FS_15.png"
+      "FS 15": "img/Ursus_N-270_FS_15.webp"
     }
   },
   {
@@ -2645,7 +2645,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_PS_3401_FS_22.png",
+    "image": "img/Strautmann_PS_3401_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/strautmann/strautmannPS3401.xml",
     "mass": 12480,
     "fillTypes": [
@@ -2655,10 +2655,10 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Strautmann_PS_3401_FS_22.png",
-      "FS 15": "img/Strautmann_PS_3401_FS_15.png",
-      "FS 17": "img/Strautmann_PS_3401_FS_17.png",
-      "FS 19": "img/Strautmann_PS_3401_FS_19.png"
+      "FS 22": "img/Strautmann_PS_3401_FS_22.webp",
+      "FS 15": "img/Strautmann_PS_3401_FS_15.webp",
+      "FS 17": "img/Strautmann_PS_3401_FS_17.webp",
+      "FS 19": "img/Strautmann_PS_3401_FS_19.webp"
     }
   },
   {
@@ -2680,10 +2680,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Marshall_ST_1800_FS_15.png",
+    "image": "img/Marshall_ST_1800_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/marshall/marshallST1800.xml",
     "images": {
-      "FS 15": "img/Marshall_ST_1800_FS_15.png"
+      "FS 15": "img/Marshall_ST_1800_FS_15.webp"
     }
   },
   {
@@ -2705,10 +2705,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Zunhammer_SKE_185_PU_FS_15.png",
+    "image": "img/Zunhammer_SKE_185_PU_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/zunhammer/zunhammer18500PE.xml",
     "images": {
-      "FS 15": "img/Zunhammer_SKE_185_PU_FS_15.png"
+      "FS 15": "img/Zunhammer_SKE_185_PU_FS_15.webp"
     }
   },
   {
@@ -2732,12 +2732,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Zunhammer_ZuniDisc_FS_19.png",
+    "image": "img/Zunhammer_ZuniDisc_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/zunhammer/zunhammerZunidisc.xml",
     "images": {
-      "FS 19": "img/Zunhammer_ZuniDisc_FS_19.png",
-      "FS 15": "img/Zunhammer_Zunidisc_FS_15.png",
-      "FS 17": "img/Zunhammer_ZuniDisc_FS_17.png"
+      "FS 19": "img/Zunhammer_ZuniDisc_FS_19.webp",
+      "FS 15": "img/Zunhammer_Zunidisc_FS_15.webp",
+      "FS 17": "img/Zunhammer_ZuniDisc_FS_17.webp"
     }
   },
   {
@@ -2762,11 +2762,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Fliegl STF 25000 VC"
     ],
-    "image": "img/Fliegl_STF_25000_VC_FS_17.png",
+    "image": "img/Fliegl_STF_25000_VC_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglVFW25000.xml",
     "images": {
-      "FS 17": "img/Fliegl_STF_25000_VC_FS_17.png",
-      "FS 15": "img/Fliegl_STF_25000_VC_FS_15.png"
+      "FS 17": "img/Fliegl_STF_25000_VC_FS_17.webp",
+      "FS 15": "img/Fliegl_STF_25000_VC_FS_15.webp"
     }
   },
   {
@@ -2792,7 +2792,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_TSA_30000_FS_25.png",
+    "image": "img/Kotte_TSA_30000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kotte/garantTSA.xml",
     "mass": 6020,
     "fillTypes": [
@@ -2802,11 +2802,11 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 15": "img/Garant_Kotte_TSA_30000_FS_15.png",
-      "FS 17": "img/Kotte_TSA_30000_FS_17.png",
-      "FS 19": "img/Kotte_TSA_30000_FS_19.png",
-      "FS 22": "img/Kotte_TSA_30000_FS_22.png",
-      "FS 25": "img/Kotte_TSA_30000_FS_25.png"
+      "FS 15": "img/Garant_Kotte_TSA_30000_FS_15.webp",
+      "FS 17": "img/Kotte_TSA_30000_FS_17.webp",
+      "FS 19": "img/Kotte_TSA_30000_FS_19.webp",
+      "FS 22": "img/Kotte_TSA_30000_FS_22.webp",
+      "FS 25": "img/Kotte_TSA_30000_FS_25.webp"
     }
   },
   {
@@ -2830,12 +2830,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_FRC_FS_19.png",
+    "image": "img/Kotte_FRC_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kotte/garantFieldContainer.xml",
     "images": {
-      "FS 15": "img/Garant_Kotte_FRC_FS_15.png",
-      "FS 17": "img/Kotte_FRC_FS_17.png",
-      "FS 19": "img/Kotte_FRC_FS_19.png"
+      "FS 15": "img/Garant_Kotte_FRC_FS_15.webp",
+      "FS 17": "img/Kotte_FRC_FS_17.webp",
+      "FS 19": "img/Kotte_FRC_FS_19.webp"
     }
   },
   {
@@ -2856,12 +2856,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_Roll-Belt_150_FS_19.png",
+    "image": "img/New_Holland_Roll-Belt_150_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/balers/newHolland/newHollandRollBelt150.xml",
     "images": {
-      "FS 19": "img/New_Holland_Roll-Belt_150_FS_19.png",
-      "FS 15": "img/New_Holland_Roll-Belt_150_FS_15.png",
-      "FS 17": "img/New_Holland_Roll-Belt_150_FS_17.png"
+      "FS 19": "img/New_Holland_Roll-Belt_150_FS_19.webp",
+      "FS 15": "img/New_Holland_Roll-Belt_150_FS_15.webp",
+      "FS 17": "img/New_Holland_Roll-Belt_150_FS_17.webp"
     }
   },
   {
@@ -2884,12 +2884,12 @@ const machines = [
     "dlcTags": [
       "FS 19: New Holland BigBaler 1290"
     ],
-    "image": "img/New_Holland_BigBaler_1290_FS_19.png",
+    "image": "img/New_Holland_BigBaler_1290_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/balers/newHolland/newHollandBB1290.xml",
     "images": {
-      "FS 19": "img/New_Holland_BigBaler_1290_FS_19.png",
-      "FS 15": "img/New_Holland_BigBaler_1290_FS_15.png",
-      "FS 17": "img/New_Holland_BigBaler_1290_FS_17.png"
+      "FS 19": "img/New_Holland_BigBaler_1290_FS_19.webp",
+      "FS 15": "img/New_Holland_BigBaler_1290_FS_15.webp",
+      "FS 17": "img/New_Holland_BigBaler_1290_FS_17.webp"
     }
   },
   {
@@ -2912,12 +2912,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Fliegl DPW 180"
     ],
-    "image": "img/Fliegl_DPW_180_FS_19.png",
+    "image": "img/Fliegl_DPW_180_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglDPW180.xml",
     "images": {
-      "FS 19": "img/Fliegl_DPW_180_FS_19.png",
-      "FS 15": "img/Fliegl_DPW_180_FS_15.png",
-      "FS 17": "img/Fliegl_DPW_180_FS_17.png"
+      "FS 19": "img/Fliegl_DPW_180_FS_19.webp",
+      "FS 15": "img/Fliegl_DPW_180_FS_15.webp",
+      "FS 17": "img/Fliegl_DPW_180_FS_17.webp"
     }
   },
   {
@@ -2940,12 +2940,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Ursus T127"
     ],
-    "image": "img/Ursus_T-127_FS_19.png",
+    "image": "img/Ursus_T-127_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/ursus/ursusT127.xml",
     "images": {
-      "FS 19": "img/Ursus_T-127_FS_19.png",
-      "FS 15": "img/Ursus_T-127_FS_15.png",
-      "FS 17": "img/Ursus_T-127_FS_17.png"
+      "FS 19": "img/Ursus_T-127_FS_19.webp",
+      "FS 15": "img/Ursus_T-127_FS_15.webp",
+      "FS 17": "img/Ursus_T-127_FS_17.webp"
     }
   },
   {
@@ -2968,12 +2968,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Ursus Z586"
     ],
-    "image": "img/Ursus_Z-586_FS_19.png",
+    "image": "img/Ursus_Z-586_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/ursus/ursusZ586.xml",
     "images": {
-      "FS 19": "img/Ursus_Z-586_FS_19.png",
-      "FS 15": "img/Ursus_Z-586_FS_15.png",
-      "FS 17": "img/Ursus_Z-586_FS_17.png"
+      "FS 19": "img/Ursus_Z-586_FS_19.webp",
+      "FS 15": "img/Ursus_Z-586_FS_15.webp",
+      "FS 17": "img/Ursus_Z-586_FS_17.webp"
     }
   },
   {
@@ -2992,10 +2992,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Arcusin_Autostack_FS_63-72_FS_15.png",
+    "image": "img/Arcusin_Autostack_FS_63-72_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/arcusin/arcusinAutostackFS63-72.xml",
     "images": {
-      "FS 15": "img/Arcusin_Autostack_FS_63-72_FS_15.png"
+      "FS 15": "img/Arcusin_Autostack_FS_63-72_FS_15.webp"
     }
   },
   {
@@ -3016,12 +3016,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Suer_SB_700_FS_19.png",
+    "image": "img/Suer_SB_700_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/suer/suerSB700.xml",
     "images": {
-      "FS 19": "img/Suer_SB_700_FS_19.png",
-      "FS 15": "img/Suer_SB_700_FS_15.png",
-      "FS 17": "img/Suer_SB_700_FS_17.png"
+      "FS 19": "img/Suer_SB_700_FS_19.webp",
+      "FS 15": "img/Suer_SB_700_FS_15.webp",
+      "FS 17": "img/Suer_SB_700_FS_17.webp"
     }
   },
   {
@@ -3042,12 +3042,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Suer_SB_1000_FS_19.png",
+    "image": "img/Suer_SB_1000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/suer/suerSB1000.xml",
     "images": {
-      "FS 19": "img/Suer_SB_1000_FS_19.png",
-      "FS 15": "img/Suer_SB_1000_FS_15.png",
-      "FS 17": "img/Suer_SB_1000_FS_17.png"
+      "FS 19": "img/Suer_SB_1000_FS_19.webp",
+      "FS 15": "img/Suer_SB_1000_FS_15.webp",
+      "FS 17": "img/Suer_SB_1000_FS_17.webp"
     }
   },
   {
@@ -3068,12 +3068,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Suer_SB_1600_FS_19.png",
+    "image": "img/Suer_SB_1600_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/suer/suerSB1600.xml",
     "images": {
-      "FS 19": "img/Suer_SB_1600_FS_19.png",
-      "FS 15": "img/Suer_SB_1600_FS_15.png",
-      "FS 17": "img/Suer_SB_1600_FS_17.png"
+      "FS 19": "img/Suer_SB_1600_FS_19.webp",
+      "FS 15": "img/Suer_SB_1600_FS_15.webp",
+      "FS 17": "img/Suer_SB_1600_FS_17.webp"
     }
   },
   {
@@ -3092,10 +3092,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Cars_PiQup_FS_15.png",
+    "image": "img/Cars_PiQup_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/steerable/cars/piQup.xml",
     "images": {
-      "FS 15": "img/Cars_PiQup_FS_15.png"
+      "FS 15": "img/Cars_PiQup_FS_15.webp"
     }
   },
   {
@@ -3119,12 +3119,12 @@ const machines = [
       "FS 17: Horsch Titan 34 UW",
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Titan_34_UW_FS_19.png",
+    "image": "img/Horsch_Titan_34_UW_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/horsch/horschTitan34UW.xml",
     "images": {
-      "FS 19": "img/Horsch_Titan_34_UW_FS_19.png",
-      "FS 15": "img/Horsch_Titan_34_UW_FS_15.png",
-      "FS 17": "img/Horsch_Titan_34_UW_FS_17.png"
+      "FS 19": "img/Horsch_Titan_34_UW_FS_19.webp",
+      "FS 15": "img/Horsch_Titan_34_UW_FS_15.webp",
+      "FS 17": "img/Horsch_Titan_34_UW_FS_17.webp"
     }
   },
   {
@@ -3147,12 +3147,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Liebherr TL 436-7"
     ],
-    "image": "img/Liebherr_TL_436-7_FS_19.png",
+    "image": "img/Liebherr_TL_436-7_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/liebherr/liebherrTL432_7.xml",
     "images": {
-      "FS 19": "img/Liebherr_TL_436-7_FS_19.png",
-      "FS 15": "img/Liebherr_TL_436-7_FS_15.png",
-      "FS 17": "img/Liebherr_TL_436-7_FS_17.png"
+      "FS 19": "img/Liebherr_TL_436-7_FS_19.webp",
+      "FS 15": "img/Liebherr_TL_436-7_FS_15.webp",
+      "FS 17": "img/Liebherr_TL_436-7_FS_17.webp"
     }
   },
   {
@@ -3171,10 +3171,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerShovel_FS_15.png",
+    "image": "img/Lizard_telehandlerShovel_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerShovel.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerShovel_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerShovel_FS_15.webp"
     }
   },
   {
@@ -3193,10 +3193,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerFork_FS_15.png",
+    "image": "img/Lizard_telehandlerFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerFork.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerFork_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerFork_FS_15.webp"
     }
   },
   {
@@ -3215,10 +3215,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerBaleFork_FS_15.png",
+    "image": "img/Lizard_telehandlerBaleFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerBaleFork.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerBaleFork_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerBaleFork_FS_15.webp"
     }
   },
   {
@@ -3237,10 +3237,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerLogFork_FS_15.png",
+    "image": "img/Lizard_telehandlerLogFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerLogFork.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerLogFork_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerLogFork_FS_15.webp"
     }
   },
   {
@@ -3259,10 +3259,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerManureFork_FS_15.png",
+    "image": "img/Lizard_telehandlerManureFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerManureFork.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerManureFork_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerManureFork_FS_15.webp"
     }
   },
   {
@@ -3281,10 +3281,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_telehandlerBaleGrab_FS_15.png",
+    "image": "img/Lizard_telehandlerBaleGrab_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/telehandlers/lizard/telehandlerBaleGrab.xml",
     "images": {
-      "FS 15": "img/Lizard_telehandlerBaleGrab_FS_15.png"
+      "FS 15": "img/Lizard_telehandlerBaleGrab_FS_15.webp"
     }
   },
   {
@@ -3307,12 +3307,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Liebherr L538"
     ],
-    "image": "img/Liebherr_L_538_FS_19.png",
+    "image": "img/Liebherr_L_538_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/liebherr/liebherrL538.xml",
     "images": {
-      "FS 19": "img/Liebherr_L_538_FS_19.png",
-      "FS 15": "img/Liebherr_L_538_FS_15.png",
-      "FS 17": "img/Liebherr_L_538_FS_17.png"
+      "FS 19": "img/Liebherr_L_538_FS_19.webp",
+      "FS 15": "img/Liebherr_L_538_FS_15.webp",
+      "FS 17": "img/Liebherr_L_538_FS_17.webp"
     }
   },
   {
@@ -3331,10 +3331,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_wheelLoaderFork_FS_15.png",
+    "image": "img/Lizard_wheelLoaderFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/wheelLoaders/lizard/wheelLoaderFork.xml",
     "images": {
-      "FS 15": "img/Lizard_wheelLoaderFork_FS_15.png"
+      "FS 15": "img/Lizard_wheelLoaderFork_FS_15.webp"
     }
   },
   {
@@ -3353,10 +3353,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_wheelLoaderLogFork_FS_15.png",
+    "image": "img/Lizard_wheelLoaderLogFork_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/wheelLoaders/lizard/wheelLoaderLogFork.xml",
     "images": {
-      "FS 15": "img/Lizard_wheelLoaderLogFork_FS_15.png"
+      "FS 15": "img/Lizard_wheelLoaderLogFork_FS_15.webp"
     }
   },
   {
@@ -3375,10 +3375,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_wheelLoaderShovel_FS_15.png",
+    "image": "img/Lizard_wheelLoaderShovel_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/wheelLoaders/lizard/wheelLoaderShovel.xml",
     "images": {
-      "FS 15": "img/Lizard_wheelLoaderShovel_FS_15.png"
+      "FS 15": "img/Lizard_wheelLoaderShovel_FS_15.webp"
     }
   },
   {
@@ -3399,12 +3399,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/FSI_ST_65_T_FS_19.png",
+    "image": "img/FSI_ST_65_T_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/fsi/fsiST65T.xml",
     "images": {
-      "FS 19": "img/FSI_ST_65_T_FS_19.png",
-      "FS 15": "img/FSI_ST_65_T_FS_15.png",
-      "FS 17": "img/FSI_ST_65_T_FS_17.png"
+      "FS 19": "img/FSI_ST_65_T_FS_19.webp",
+      "FS 15": "img/FSI_ST_65_T_FS_15.webp",
+      "FS 17": "img/FSI_ST_65_T_FS_17.webp"
     }
   },
   {
@@ -3426,17 +3426,17 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Timber_Runner_FS_22.png",
+    "image": "img/Fliegl_Timber_Runner_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglTimberRunner.xml",
     "mass": 5170,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 22": "img/Fliegl_Timber_Runner_FS_22.png",
-      "FS 15": "img/Fliegl_Timber_Runner_FS_15.png",
-      "FS 17": "img/Fliegl_Timber_Runner_FS_17.png",
-      "FS 19": "img/Fliegl_Timber_Runner_FS_19.png"
+      "FS 22": "img/Fliegl_Timber_Runner_FS_22.webp",
+      "FS 15": "img/Fliegl_Timber_Runner_FS_15.webp",
+      "FS 17": "img/Fliegl_Timber_Runner_FS_17.webp",
+      "FS 19": "img/Fliegl_Timber_Runner_FS_19.webp"
     }
   },
   {
@@ -3455,10 +3455,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Damcon_PL_75_FS_15.png",
+    "image": "img/Damcon_PL_75_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/tools/damcon/damconPL75.xml",
     "images": {
-      "FS 15": "img/Damcon_PL_75_FS_15.png"
+      "FS 15": "img/Damcon_PL_75_FS_15.webp"
     }
   },
   {
@@ -3479,12 +3479,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stepa_FHL_13_AK_FS_19.png",
+    "image": "img/Stepa_FHL_13_AK_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/stepa/stepaFHL13AK.xml",
     "images": {
-      "FS 19": "img/Stepa_FHL_13_AK_FS_19.png",
-      "FS 15": "img/Stepa_FHL_13_AK_FS_15.png",
-      "FS 17": "img/Stepa_FHL_13_AK_FS_17.png"
+      "FS 19": "img/Stepa_FHL_13_AK_FS_19.webp",
+      "FS 15": "img/Stepa_FHL_13_AK_FS_15.webp",
+      "FS 17": "img/Stepa_FHL_13_AK_FS_17.webp"
     }
   },
   {
@@ -3505,12 +3505,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Jenz_HEM_583_Z_FS_19.png",
+    "image": "img/Jenz_HEM_583_Z_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/jenz/jenzHEM583.xml",
     "images": {
-      "FS 19": "img/Jenz_HEM_583_Z_FS_19.png",
-      "FS 15": "img/Jenz_HEM_583_Z_FS_15.png",
-      "FS 17": "img/Jenz_HEM_583_Z_FS_17.png"
+      "FS 19": "img/Jenz_HEM_583_Z_FS_19.webp",
+      "FS 15": "img/Jenz_HEM_583_Z_FS_15.webp",
+      "FS 17": "img/Jenz_HEM_583_Z_FS_17.webp"
     }
   },
   {
@@ -3531,12 +3531,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Ponsse_Buffalo_FS_19.png",
+    "image": "img/Ponsse_Buffalo_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/ponsse/ponsseBuffalo.xml",
     "images": {
-      "FS 19": "img/Ponsse_Buffalo_FS_19.png",
-      "FS 15": "img/Ponsse_Buffalo_FS_15.png",
-      "FS 17": "img/Ponsse_Buffalo_FS_17.png"
+      "FS 19": "img/Ponsse_Buffalo_FS_19.webp",
+      "FS 15": "img/Ponsse_Buffalo_FS_15.webp",
+      "FS 17": "img/Ponsse_Buffalo_FS_17.webp"
     }
   },
   {
@@ -3557,12 +3557,12 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Ponsse_ScorpionKing_FS_19.png",
+    "image": "img/Ponsse_ScorpionKing_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/ponsse/ponsseScorpion.xml",
     "images": {
-      "FS 19": "img/Ponsse_ScorpionKing_FS_19.png",
-      "FS 15": "img/Ponsse_ScorpionKing_FS_15.png",
-      "FS 17": "img/Ponsse_ScorpionKing_FS_17.png"
+      "FS 19": "img/Ponsse_ScorpionKing_FS_19.webp",
+      "FS 15": "img/Ponsse_ScorpionKing_FS_15.webp",
+      "FS 17": "img/Ponsse_ScorpionKing_FS_17.webp"
     }
   },
   {
@@ -3581,10 +3581,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Husqvarna_550_XP_FS_15.png",
+    "image": "img/Husqvarna_550_XP_FS_15.webp",
     "notes": "Ścieżka: data/firstPerson/chainsaws/husqvarna/husqvarna550.xml",
     "images": {
-      "FS 15": "img/Husqvarna_550_XP_FS_15.png"
+      "FS 15": "img/Husqvarna_550_XP_FS_15.webp"
     }
   },
   {
@@ -3603,10 +3603,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Jonsered_CS_2252_FS_15.png",
+    "image": "img/Jonsered_CS_2252_FS_15.webp",
     "notes": "Ścieżka: data/firstPerson/chainsaws/jonsered/jonsered2252.xml",
     "images": {
-      "FS 15": "img/Jonsered_CS_2252_FS_15.png"
+      "FS 15": "img/Jonsered_CS_2252_FS_15.webp"
     }
   },
   {
@@ -3625,10 +3625,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Mc_Culloch_CS_410_FS_15.png",
+    "image": "img/Mc_Culloch_CS_410_FS_15.webp",
     "notes": "Ścieżka: data/firstPerson/chainsaws/mcCulloch/mcCullochCS410.xml",
     "images": {
-      "FS 15": "img/Mc_Culloch_CS_410_FS_15.png"
+      "FS 15": "img/Mc_Culloch_CS_410_FS_15.webp"
     }
   },
   {
@@ -3648,11 +3648,11 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_flieglSemitrailer_FS_17.png",
+    "image": "img/Fliegl_flieglSemitrailer_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fliegl/flieglSemitrailer.xml",
     "images": {
-      "FS 17": "img/Fliegl_flieglSemitrailer_FS_17.png",
-      "FS 15": "img/Fliegl_flieglSemitrailer_FS_15.png"
+      "FS 17": "img/Fliegl_flieglSemitrailer_FS_17.webp",
+      "FS 15": "img/Fliegl_flieglSemitrailer_FS_15.webp"
     }
   },
   {
@@ -3671,10 +3671,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Water_Trailer_waterTrailer_FS_15.png",
+    "image": "img/Water_Trailer_waterTrailer_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/waterTrailer/waterTrailer.xml",
     "images": {
-      "FS 15": "img/Water_Trailer_waterTrailer_FS_15.png"
+      "FS 15": "img/Water_Trailer_waterTrailer_FS_15.webp"
     }
   },
   {
@@ -3693,10 +3693,10 @@ const machines = [
       "FS 15"
     ],
     "dlcTags": [],
-    "image": "img/Fuel_Trailer_fuelTrailer_FS_15.png",
+    "image": "img/Fuel_Trailer_fuelTrailer_FS_15.webp",
     "notes": "Ścieżka: data/vehicles/trailers/fuelTrailer/fuelTrailer.xml",
     "images": {
-      "FS 15": "img/Fuel_Trailer_fuelTrailer_FS_15.png"
+      "FS 15": "img/Fuel_Trailer_fuelTrailer_FS_15.webp"
     }
   },
   {
@@ -3717,10 +3717,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Amazone Cenius 3002"
     ],
-    "image": "img/Amazone_Cenius_3002_FS_15.png",
+    "image": "img/Amazone_Cenius_3002_FS_15.webp",
     "notes": "ZIP: FS15_amazoneCenius3002.zip -> amazone/amazoneCenius3002.xml",
     "images": {
-      "FS 15": "img/Amazone_Cenius_3002_FS_15.png"
+      "FS 15": "img/Amazone_Cenius_3002_FS_15.webp"
     }
   },
   {
@@ -3745,12 +3745,12 @@ const machines = [
       "FS 17: Amazone Pantera 4502",
       "FS 19: Amazone Pantera 4502"
     ],
-    "image": "img/Amazone_Pantera_4502_FS_19.png",
+    "image": "img/Amazone_Pantera_4502_FS_19.webp",
     "notes": "ZIP: FS15_amazonePantera.zip -> amazone/amazonePantera4502.xml",
     "images": {
-      "FS 19": "img/Amazone_Pantera_4502_FS_19.png",
-      "FS 15": "img/Amazone_Pantera_4502_FS_15.png",
-      "FS 17": "img/Amazone_Pantera_4502_FS_17.png"
+      "FS 19": "img/Amazone_Pantera_4502_FS_19.webp",
+      "FS 15": "img/Amazone_Pantera_4502_FS_15.webp",
+      "FS 17": "img/Amazone_Pantera_4502_FS_17.webp"
     }
   },
   {
@@ -3771,10 +3771,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Baleloader_Ładowacz_do_bel_FS_15.png",
+    "image": "img/Baleloader_Ładowacz_do_bel_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> baleloader/baleloader.xml",
     "images": {
-      "FS 15": "img/Baleloader_Ładowacz_do_bel_FS_15.png"
+      "FS 15": "img/Baleloader_Ładowacz_do_bel_FS_15.webp"
     }
   },
   {
@@ -3795,10 +3795,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Fahr_APN_FS_15.png",
+    "image": "img/Fahr_APN_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> baler/fahrAPN.xml",
     "images": {
-      "FS 15": "img/Fahr_APN_FS_15.png"
+      "FS 15": "img/Fahr_APN_FS_15.webp"
     }
   },
   {
@@ -3819,10 +3819,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Trailer_oldWaterTrailer_FS_15.png",
+    "image": "img/Trailer_oldWaterTrailer_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> trailer/oldWaterTrailer.xml",
     "images": {
-      "FS 15": "img/Trailer_oldWaterTrailer_FS_15.png"
+      "FS 15": "img/Trailer_oldWaterTrailer_FS_15.webp"
     }
   },
   {
@@ -3843,10 +3843,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Bucher_TRL2600_FS_15.png",
+    "image": "img/Bucher_TRL2600_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> bucher/bucherTRL2600.xml",
     "images": {
-      "FS 15": "img/Bucher_TRL2600_FS_15.png"
+      "FS 15": "img/Bucher_TRL2600_FS_15.webp"
     }
   },
   {
@@ -3867,10 +3867,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Schlüter_1500_TVL_FS_15.png",
+    "image": "img/Schlüter_1500_TVL_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> schlueter/schlueter1500TVL.xml",
     "images": {
-      "FS 15": "img/Schlüter_1500_TVL_FS_15.png"
+      "FS 15": "img/Schlüter_1500_TVL_FS_15.webp"
     }
   },
   {
@@ -3891,10 +3891,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Güldner_G40_FS_15.png",
+    "image": "img/Güldner_G40_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> gueldner/gueldnerG40.xml",
     "images": {
-      "FS 15": "img/Güldner_G40_FS_15.png"
+      "FS 15": "img/Güldner_G40_FS_15.webp"
     }
   },
   {
@@ -3918,10 +3918,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Güldner_Ładowacz_czołowy_G40_FS_15.png",
+    "image": "img/Güldner_Ładowacz_czołowy_G40_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> gueldner/gueldnerG40Frontloader.xml",
     "images": {
-      "FS 15": "img/Güldner_Ładowacz_czołowy_G40_FS_15.png"
+      "FS 15": "img/Güldner_Ładowacz_czołowy_G40_FS_15.webp"
     }
   },
   {
@@ -3942,10 +3942,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Güldner_Łopata_ładowacza_czołowego_FS_15.png",
+    "image": "img/Güldner_Łopata_ładowacza_czołowego_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> gueldner/gueldnerG40FrontloaderShovel.xml",
     "images": {
-      "FS 15": "img/Güldner_Łopata_ładowacza_czołowego_FS_15.png"
+      "FS 15": "img/Güldner_Łopata_ładowacza_czołowego_FS_15.webp"
     }
   },
   {
@@ -3966,10 +3966,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Güldner_Widły_ładowacza_czołowego_FS_15.png",
+    "image": "img/Güldner_Widły_ładowacza_czołowego_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> gueldner/gueldnerG40FrontloaderFork.xml",
     "images": {
-      "FS 15": "img/Güldner_Widły_ładowacza_czołowego_FS_15.png"
+      "FS 15": "img/Güldner_Widły_ładowacza_czołowego_FS_15.webp"
     }
   },
   {
@@ -3990,10 +3990,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Bührer_RP_21_FS_15.png",
+    "image": "img/Bührer_RP_21_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> buehrer/buehrerRP21.xml",
     "images": {
-      "FS 15": "img/Bührer_RP_21_FS_15.png"
+      "FS 15": "img/Bührer_RP_21_FS_15.webp"
     }
   },
   {
@@ -4014,10 +4014,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Bucher_D4000_FS_15.png",
+    "image": "img/Bucher_D4000_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> bucher/bucherD4000.xml",
     "images": {
-      "FS 15": "img/Bucher_D4000_FS_15.png"
+      "FS 15": "img/Bucher_D4000_FS_15.webp"
     }
   },
   {
@@ -4038,10 +4038,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Hatz_H340_FS_15.png",
+    "image": "img/Hatz_H340_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> hatz/hatzH340.xml",
     "images": {
-      "FS 15": "img/Hatz_H340_FS_15.png"
+      "FS 15": "img/Hatz_H340_FS_15.webp"
     }
   },
   {
@@ -4062,10 +4062,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Lindner_BF_450_FS_15.png",
+    "image": "img/Lindner_BF_450_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> lindner/lindnerBF450.xml",
     "images": {
-      "FS 15": "img/Lindner_BF_450_FS_15.png"
+      "FS 15": "img/Lindner_BF_450_FS_15.webp"
     }
   },
   {
@@ -4086,10 +4086,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Deutz_D80_FS_15.png",
+    "image": "img/Deutz_D80_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> deutz/deutzD80.xml",
     "images": {
-      "FS 15": "img/Deutz_D80_FS_15.png"
+      "FS 15": "img/Deutz_D80_FS_15.webp"
     }
   },
   {
@@ -4110,10 +4110,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Hürlimann_D_110_FS_15.png",
+    "image": "img/Hürlimann_D_110_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> huerlimann/huerlimannD110.xml",
     "images": {
-      "FS 15": "img/Hürlimann_D_110_FS_15.png"
+      "FS 15": "img/Hürlimann_D_110_FS_15.webp"
     }
   },
   {
@@ -4134,10 +4134,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Fahr_KH_4S_FS_15.png",
+    "image": "img/Fahr_KH_4S_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> fahr/fahrKH4S.xml",
     "images": {
-      "FS 15": "img/Fahr_KH_4S_FS_15.png"
+      "FS 15": "img/Fahr_KH_4S_FS_15.webp"
     }
   },
   {
@@ -4158,10 +4158,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Fahr_MH_650_FS_15.png",
+    "image": "img/Fahr_MH_650_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> fahr/fahrMH650.xml",
     "images": {
-      "FS 15": "img/Fahr_MH_650_FS_15.png"
+      "FS 15": "img/Fahr_MH_650_FS_15.webp"
     }
   },
   {
@@ -4182,10 +4182,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Pöttinger_Zgrabiarka_300_FS_15.png",
+    "image": "img/Pöttinger_Zgrabiarka_300_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> poettinger/poettinger300.xml",
     "images": {
-      "FS 15": "img/Pöttinger_Zgrabiarka_300_FS_15.png"
+      "FS 15": "img/Pöttinger_Zgrabiarka_300_FS_15.webp"
     }
   },
   {
@@ -4206,10 +4206,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Kuhn_FA_367T_FS_15.png",
+    "image": "img/Kuhn_FA_367T_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> kuhn/kuhnFA367.xml",
     "images": {
-      "FS 15": "img/Kuhn_FA_367T_FS_15.png"
+      "FS 15": "img/Kuhn_FA_367T_FS_15.webp"
     }
   },
   {
@@ -4230,10 +4230,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Amazone_ZA_FS_15.png",
+    "image": "img/Amazone_ZA_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> amazone/amazoneZA.xml",
     "images": {
-      "FS 15": "img/Amazone_ZA_FS_15.png"
+      "FS 15": "img/Amazone_ZA_FS_15.webp"
     }
   },
   {
@@ -4254,10 +4254,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Lemken_D_27-55_K_FS_15.png",
+    "image": "img/Lemken_D_27-55_K_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> lemken/lemkenD27_55K.xml",
     "images": {
-      "FS 15": "img/Lemken_D_27-55_K_FS_15.png"
+      "FS 15": "img/Lemken_D_27-55_K_FS_15.webp"
     }
   },
   {
@@ -4278,10 +4278,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Hassia_FS_FS_15.png",
+    "image": "img/Hassia_FS_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> hassia/hassiaFS.xml",
     "images": {
-      "FS 15": "img/Hassia_FS_FS_15.png"
+      "FS 15": "img/Hassia_FS_FS_15.webp"
     }
   },
   {
@@ -4302,10 +4302,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Bayerische_Pflug_Fabrik_3-406_FS_15.png",
+    "image": "img/Bayerische_Pflug_Fabrik_3-406_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> bavarianPloughFactory/bpfCultivator.xml",
     "images": {
-      "FS 15": "img/Bayerische_Pflug_Fabrik_3-406_FS_15.png"
+      "FS 15": "img/Bayerische_Pflug_Fabrik_3-406_FS_15.webp"
     }
   },
   {
@@ -4326,10 +4326,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Trailer_Drewniany_wóz_asenizacyjny_FS_15.png",
+    "image": "img/Trailer_Drewniany_wóz_asenizacyjny_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> trailer/woodenSlurryTanker.xml",
     "images": {
-      "FS 15": "img/Trailer_Drewniany_wóz_asenizacyjny_FS_15.png"
+      "FS 15": "img/Trailer_Drewniany_wóz_asenizacyjny_FS_15.webp"
     }
   },
   {
@@ -4350,10 +4350,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Trailer_Przyczepa_na_zboże_FS_15.png",
+    "image": "img/Trailer_Przyczepa_na_zboże_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> trailer/trailer_01.xml",
     "images": {
-      "FS 15": "img/Trailer_Przyczepa_na_zboże_FS_15.png"
+      "FS 15": "img/Trailer_Przyczepa_na_zboże_FS_15.webp"
     }
   },
   {
@@ -4374,10 +4374,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Farming Simulator 15 - Farming Classics - Expansion"
     ],
-    "image": "img/Krone_Optimat_FS_15.png",
+    "image": "img/Krone_Optimat_FS_15.webp",
     "notes": "ZIP: FS15_ClassicsPack.zip -> krone/kroneOptimat.xml",
     "images": {
-      "FS 15": "img/Krone_Optimat_FS_15.png"
+      "FS 15": "img/Krone_Optimat_FS_15.webp"
     }
   },
   {
@@ -4398,10 +4398,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Fliegl TDK 160"
     ],
-    "image": "img/Fliegl_TDK_160_FS_15.png",
+    "image": "img/Fliegl_TDK_160_FS_15.webp",
     "notes": "ZIP: FS15_flieglTDK160.zip -> flieglTDK160.xml",
     "images": {
-      "FS 15": "img/Fliegl_TDK_160_FS_15.png"
+      "FS 15": "img/Fliegl_TDK_160_FS_15.webp"
     }
   },
   {
@@ -4427,11 +4427,11 @@ const machines = [
       "FS 15: Fliegl VFW 10600",
       "FS 17: Fliegl VFW 10600"
     ],
-    "image": "img/Fliegl_VFW_10600_FS_17.png",
+    "image": "img/Fliegl_VFW_10600_FS_17.webp",
     "notes": "ZIP: FS15_flieglVFW10600.zip -> flieglVFW10600.xml",
     "images": {
-      "FS 17": "img/Fliegl_VFW_10600_FS_17.png",
-      "FS 15": "img/Fliegl_VFW_10600_FS_15.png"
+      "FS 17": "img/Fliegl_VFW_10600_FS_17.webp",
+      "FS 15": "img/Fliegl_VFW_10600_FS_15.webp"
     }
   },
   {
@@ -4452,10 +4452,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Kuhn FC313F / FC883"
     ],
-    "image": "img/Kuhn_FC_313_F_FS_15.png",
+    "image": "img/Kuhn_FC_313_F_FS_15.webp",
     "notes": "ZIP: FS15_kuhnMowerPack.zip -> kuhn/kuhnFC313F.xml",
     "images": {
-      "FS 15": "img/Kuhn_FC_313_F_FS_15.png"
+      "FS 15": "img/Kuhn_FC_313_F_FS_15.webp"
     }
   },
   {
@@ -4476,10 +4476,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Kuhn FC313F / FC883"
     ],
-    "image": "img/Kuhn_FC_883_FS_15.png",
+    "image": "img/Kuhn_FC_883_FS_15.webp",
     "notes": "ZIP: FS15_kuhnMowerPack.zip -> kuhn/kuhnFC883.xml",
     "images": {
-      "FS 15": "img/Kuhn_FC_883_FS_15.png"
+      "FS 15": "img/Kuhn_FC_883_FS_15.webp"
     }
   },
   {
@@ -4502,11 +4502,11 @@ const machines = [
       "FS 15: Kuhn Sitera 3000",
       "FS 17: Kuhn Sitera 3000"
     ],
-    "image": "img/Kuhn_Sitera_3000_FS_17.png",
+    "image": "img/Kuhn_Sitera_3000_FS_17.webp",
     "notes": "ZIP: FS15_kuhnSitera3000.zip -> kuhnSitera3000.xml",
     "images": {
-      "FS 17": "img/Kuhn_Sitera_3000_FS_17.png",
-      "FS 15": "img/Kuhn_Sitera_3000_FS_15.png"
+      "FS 17": "img/Kuhn_Sitera_3000_FS_17.webp",
+      "FS 15": "img/Kuhn_Sitera_3000_FS_15.webp"
     }
   },
   {
@@ -4531,12 +4531,12 @@ const machines = [
       "FS 17: Kuhn VB 2190",
       "FS 19: Kuhn VB 2190"
     ],
-    "image": "img/Kuhn_VB_2190_FS_19.png",
+    "image": "img/Kuhn_VB_2190_FS_19.webp",
     "notes": "ZIP: FS15_kuhnVB2190.zip -> kuhnVB2190.xml",
     "images": {
-      "FS 19": "img/Kuhn_VB_2190_FS_19.png",
-      "FS 15": "img/Kuhn_VB_2190_FS_15.png",
-      "FS 17": "img/Kuhn_VB_2190_FS_17.png"
+      "FS 19": "img/Kuhn_VB_2190_FS_19.webp",
+      "FS 15": "img/Kuhn_VB_2190_FS_15.webp",
+      "FS 17": "img/Kuhn_VB_2190_FS_17.webp"
     }
   },
   {
@@ -4559,11 +4559,11 @@ const machines = [
       "FS 15: Marshall Mod Package",
       "FS 17: Marshall QM/16"
     ],
-    "image": "img/Marshall_QM-16_FS_17.png",
+    "image": "img/Marshall_QM-16_FS_17.webp",
     "notes": "ZIP: FS15_marshallPack.zip -> marshall/marshallQM16.xml",
     "images": {
-      "FS 17": "img/Marshall_QM-16_FS_17.png",
-      "FS 15": "img/Marshall_QM-16_FS_15.png"
+      "FS 17": "img/Marshall_QM-16_FS_17.webp",
+      "FS 15": "img/Marshall_QM-16_FS_15.webp"
     }
   },
   {
@@ -4586,11 +4586,11 @@ const machines = [
       "FS 15: Marshall Mod Package",
       "FS 17: Marshall BC/32"
     ],
-    "image": "img/Marshall_BC-32_FS_17.png",
+    "image": "img/Marshall_BC-32_FS_17.webp",
     "notes": "ZIP: FS15_marshallPack.zip -> marshall/marshallBC32.xml",
     "images": {
-      "FS 17": "img/Marshall_BC-32_FS_17.png",
-      "FS 15": "img/Marshall_BC-32_FS_15.png"
+      "FS 17": "img/Marshall_BC-32_FS_17.webp",
+      "FS 15": "img/Marshall_BC-32_FS_15.webp"
     }
   },
   {
@@ -4611,10 +4611,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Marshall Mod Package"
     ],
-    "image": "img/Marshall_MS_105_FS_15.png",
+    "image": "img/Marshall_MS_105_FS_15.webp",
     "notes": "ZIP: FS15_marshallPack.zip -> marshall/marshallMS105.xml",
     "images": {
-      "FS 15": "img/Marshall_MS_105_FS_15.png"
+      "FS 15": "img/Marshall_MS_105_FS_15.webp"
     }
   },
   {
@@ -4635,10 +4635,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Marshall Mod Package"
     ],
-    "image": "img/Marshall_VES_2500_FS_15.png",
+    "image": "img/Marshall_VES_2500_FS_15.webp",
     "notes": "ZIP: FS15_marshallPack.zip -> marshall/marshallVES2500.xml",
     "images": {
-      "FS 15": "img/Marshall_VES_2500_FS_15.png"
+      "FS 15": "img/Marshall_VES_2500_FS_15.webp"
     }
   },
   {
@@ -4661,11 +4661,11 @@ const machines = [
       "FS 15: New Holland Loader Pack",
       "FS 17: New Holland LM 7.42"
     ],
-    "image": "img/New_Holland_LM_742_FS_17.png",
+    "image": "img/New_Holland_LM_742_FS_17.webp",
     "notes": "ZIP: FS15_newHollandLoaderPack.zip -> newHolland/newHollandLM742.xml",
     "images": {
-      "FS 17": "img/New_Holland_LM_742_FS_17.png",
-      "FS 15": "img/New_Holland_LM_742_FS_15.png"
+      "FS 17": "img/New_Holland_LM_742_FS_17.webp",
+      "FS 15": "img/New_Holland_LM_742_FS_15.webp"
     }
   },
   {
@@ -4686,10 +4686,10 @@ const machines = [
     "dlcTags": [
       "FS 15: New Holland Loader Pack"
     ],
-    "image": "img/New_Holland_W_170_C_FS_15.png",
+    "image": "img/New_Holland_W_170_C_FS_15.webp",
     "notes": "ZIP: FS15_newHollandLoaderPack.zip -> newHolland/newHollandW170C.xml",
     "images": {
-      "FS 15": "img/New_Holland_W_170_C_FS_15.png"
+      "FS 15": "img/New_Holland_W_170_C_FS_15.webp"
     }
   },
   {
@@ -4710,10 +4710,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Rostselmash Niva Pack"
     ],
-    "image": "img/Rostselmash_Niva_FS_15.png",
+    "image": "img/Rostselmash_Niva_FS_15.webp",
     "notes": "ZIP: FS15_rostselmashNiva.zip -> rostselmash/rsmNiva.xml",
     "images": {
-      "FS 15": "img/Rostselmash_Niva_FS_15.png"
+      "FS 15": "img/Rostselmash_Niva_FS_15.webp"
     }
   },
   {
@@ -4734,10 +4734,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Rostselmash Niva Pack"
     ],
-    "image": "img/Rostselmash_Hard_Stream_FS_15.png",
+    "image": "img/Rostselmash_Hard_Stream_FS_15.webp",
     "notes": "ZIP: FS15_rostselmashNiva.zip -> rostselmash/rsmGks5.xml",
     "images": {
-      "FS 15": "img/Rostselmash_Hard_Stream_FS_15.png"
+      "FS 15": "img/Rostselmash_Hard_Stream_FS_15.webp"
     }
   },
   {
@@ -4760,11 +4760,11 @@ const machines = [
       "FS 15: Vaederstad Mod Package",
       "FS 17: Väderstad Rapid 300C"
     ],
-    "image": "img/Väderstad_Rapid_300C_FS_17.png",
+    "image": "img/Väderstad_Rapid_300C_FS_17.webp",
     "notes": "ZIP: FS15_vaederstadPack.zip -> vaederstad/vaederstadRapid300C.xml",
     "images": {
-      "FS 17": "img/Väderstad_Rapid_300C_FS_17.png",
-      "FS 15": "img/Väderstad_Rapid_300C_FS_15.png"
+      "FS 17": "img/Väderstad_Rapid_300C_FS_17.webp",
+      "FS 15": "img/Väderstad_Rapid_300C_FS_15.webp"
     }
   },
   {
@@ -4785,10 +4785,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Vaederstad Mod Package"
     ],
-    "image": "img/Väderstad_TopDown_500_FS_15.png",
+    "image": "img/Väderstad_TopDown_500_FS_15.webp",
     "notes": "ZIP: FS15_vaederstadPack.zip -> vaederstad/vaederstadTopDown500.xml",
     "images": {
-      "FS 15": "img/Väderstad_TopDown_500_FS_15.png"
+      "FS 15": "img/Väderstad_TopDown_500_FS_15.webp"
     }
   },
   {
@@ -4813,13 +4813,13 @@ const machines = [
       "FS 15: GOLD",
       "FS 22: TATRA PHOENIX 6x6 Agro-Truck"
     ],
-    "image": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_22.png",
+    "image": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_22.webp",
     "notes": "Ścieżka: tatra/tatraPhoenix.xml",
     "images": {
-      "FS 22": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_22.png",
-      "FS 15": "img/Tatra_Phoenix_6x6_Agro-Truck_FS_15.png",
-      "FS 17": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_17.png",
-      "FS 19": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_19.png"
+      "FS 22": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_22.webp",
+      "FS 15": "img/Tatra_Phoenix_6x6_Agro-Truck_FS_15.webp",
+      "FS 17": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_17.webp",
+      "FS 19": "img/Tatra_PHOENIX_6x6_Agro-Truck_FS_19.webp"
     }
   },
   {
@@ -4840,10 +4840,10 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Zetor_Crystal_12045_FS_15.png",
+    "image": "img/Zetor_Crystal_12045_FS_15.webp",
     "notes": "Ścieżka: zetor/zetorCrystal.xml",
     "images": {
-      "FS 15": "img/Zetor_Crystal_12045_FS_15.png"
+      "FS 15": "img/Zetor_Crystal_12045_FS_15.webp"
     }
   },
   {
@@ -4865,11 +4865,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Zetor_Major_80_FS_17.png",
+    "image": "img/Zetor_Major_80_FS_17.webp",
     "notes": "Ścieżka: zetor/zetorMajor80.xml",
     "images": {
-      "FS 17": "img/Zetor_Major_80_FS_17.png",
-      "FS 15": "img/Zetor_Major_80_FS_15.png"
+      "FS 17": "img/Zetor_Major_80_FS_17.webp",
+      "FS 15": "img/Zetor_Major_80_FS_15.webp"
     }
   },
   {
@@ -4891,11 +4891,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Zetor_Proxima_Power_120_FS_17.png",
+    "image": "img/Zetor_Proxima_Power_120_FS_17.webp",
     "notes": "Ścieżka: zetor/zetorProximaPower120.xml",
     "images": {
-      "FS 17": "img/Zetor_Proxima_Power_120_FS_17.png",
-      "FS 15": "img/Zetor_Proxima_Power_120_FS_15.png"
+      "FS 17": "img/Zetor_Proxima_Power_120_FS_17.webp",
+      "FS 15": "img/Zetor_Proxima_Power_120_FS_15.webp"
     }
   },
   {
@@ -4916,10 +4916,10 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Zetor_Forterra_150_HD_FS_15.png",
+    "image": "img/Zetor_Forterra_150_HD_FS_15.webp",
     "notes": "Ścieżka: zetor/zetorForterraHD.xml",
     "images": {
-      "FS 15": "img/Zetor_Forterra_150_HD_FS_15.png"
+      "FS 15": "img/Zetor_Forterra_150_HD_FS_15.webp"
     }
   },
   {
@@ -4941,11 +4941,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_ACROS_595_Plus_FS_17.png",
+    "image": "img/Rostselmash_ACROS_595_Plus_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmAcros595.xml",
     "images": {
-      "FS 17": "img/Rostselmash_ACROS_595_Plus_FS_17.png",
-      "FS 15": "img/Rostselmash_Acros_595_Plus_FS_15.png"
+      "FS 17": "img/Rostselmash_ACROS_595_Plus_FS_17.webp",
+      "FS 15": "img/Rostselmash_Acros_595_Plus_FS_15.webp"
     }
   },
   {
@@ -4967,11 +4967,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_TORUM_760_FS_17.png",
+    "image": "img/Rostselmash_TORUM_760_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmTorum760.xml",
     "images": {
-      "FS 17": "img/Rostselmash_TORUM_760_FS_17.png",
-      "FS 15": "img/Rostselmash_Torum_760_FS_15.png"
+      "FS 17": "img/Rostselmash_TORUM_760_FS_17.webp",
+      "FS 15": "img/Rostselmash_Torum_760_FS_15.webp"
     }
   },
   {
@@ -4995,12 +4995,12 @@ const machines = [
       "FS 15: GOLD",
       "FS 19: Rostselmash 1403 Pack"
     ],
-    "image": "img/Rostselmash_RSM_1403_FS_19.png",
+    "image": "img/Rostselmash_RSM_1403_FS_19.webp",
     "notes": "Ścieżka: rostselmash/rsm1403.xml",
     "images": {
-      "FS 19": "img/Rostselmash_RSM_1403_FS_19.png",
-      "FS 15": "img/Rostselmash_RSM_1403_FS_15.png",
-      "FS 17": "img/Rostselmash_RSM_1403_FS_17.png"
+      "FS 19": "img/Rostselmash_RSM_1403_FS_19.webp",
+      "FS 15": "img/Rostselmash_RSM_1403_FS_15.webp",
+      "FS 17": "img/Rostselmash_RSM_1403_FS_17.webp"
     }
   },
   {
@@ -5022,11 +5022,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_Power_Stream_700_FS_17.png",
+    "image": "img/Rostselmash_Power_Stream_700_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmPowerStream700.xml",
     "images": {
-      "FS 17": "img/Rostselmash_Power_Stream_700_FS_17.png",
-      "FS 15": "img/Rostselmash_Power_Stream_700_FS_15.png"
+      "FS 17": "img/Rostselmash_Power_Stream_700_FS_17.webp",
+      "FS 15": "img/Rostselmash_Power_Stream_700_FS_15.webp"
     }
   },
   {
@@ -5048,11 +5048,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_Power_Stream_900_FS_17.png",
+    "image": "img/Rostselmash_Power_Stream_900_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmPowerStream900.xml",
     "images": {
-      "FS 17": "img/Rostselmash_Power_Stream_900_FS_17.png",
-      "FS 15": "img/Rostselmash_Power_Stream_900_FS_15.png"
+      "FS 17": "img/Rostselmash_Power_Stream_900_FS_17.webp",
+      "FS 15": "img/Rostselmash_Power_Stream_900_FS_15.webp"
     }
   },
   {
@@ -5074,11 +5074,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_Argus_870_FS_17.png",
+    "image": "img/Rostselmash_Argus_870_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmPPK81.xml",
     "images": {
-      "FS 17": "img/Rostselmash_Argus_870_FS_17.png",
-      "FS 15": "img/Rostselmash_Argus_870_FS_15.png"
+      "FS 17": "img/Rostselmash_Argus_870_FS_17.webp",
+      "FS 15": "img/Rostselmash_Argus_870_FS_15.webp"
     }
   },
   {
@@ -5102,12 +5102,12 @@ const machines = [
       "FS 15: GOLD",
       "FS 19: Rostselmash 1403 Pack"
     ],
-    "image": "img/Rostselmash_600R_FS_19.png",
+    "image": "img/Rostselmash_600R_FS_19.webp",
     "notes": "Ścieżka: rostselmash/rsmGr6000.xml",
     "images": {
-      "FS 19": "img/Rostselmash_600R_FS_19.png",
-      "FS 15": "img/Rostselmash_600R_FS_15.png",
-      "FS 17": "img/Rostselmash_600R_FS_17.png"
+      "FS 19": "img/Rostselmash_600R_FS_19.webp",
+      "FS 15": "img/Rostselmash_600R_FS_15.webp",
+      "FS 17": "img/Rostselmash_600R_FS_17.webp"
     }
   },
   {
@@ -5129,11 +5129,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_For_Up_370_FS_17.png",
+    "image": "img/Rostselmash_For_Up_370_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsmPF307.xml",
     "images": {
-      "FS 17": "img/Rostselmash_For_Up_370_FS_17.png",
-      "FS 15": "img/Rostselmash_For_Up_370_FS_15.png"
+      "FS 17": "img/Rostselmash_For_Up_370_FS_17.webp",
+      "FS 15": "img/Rostselmash_For_Up_370_FS_15.webp"
     }
   },
   {
@@ -5155,11 +5155,11 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Rostselmash_500D_FS_17.png",
+    "image": "img/Rostselmash_500D_FS_17.webp",
     "notes": "Ścieżka: rostselmash/rsm500R.xml",
     "images": {
-      "FS 17": "img/Rostselmash_500D_FS_17.png",
-      "FS 15": "img/Rostselmash_500D_FS_15.png"
+      "FS 17": "img/Rostselmash_500D_FS_17.webp",
+      "FS 15": "img/Rostselmash_500D_FS_15.webp"
     }
   },
   {
@@ -5182,12 +5182,12 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Kverneland_Qualidisc_Farmer_3000_FS_19.png",
+    "image": "img/Kverneland_Qualidisc_Farmer_3000_FS_19.webp",
     "notes": "Ścieżka: kverneland/kvernelandQualidisc3m.xml",
     "images": {
-      "FS 19": "img/Kverneland_Qualidisc_Farmer_3000_FS_19.png",
-      "FS 15": "img/Kverneland_Qualidisc_Farmer_3000_FS_15.png",
-      "FS 17": "img/Kverneland_Qualidisc_Farmer_3000_FS_17.png"
+      "FS 19": "img/Kverneland_Qualidisc_Farmer_3000_FS_19.webp",
+      "FS 15": "img/Kverneland_Qualidisc_Farmer_3000_FS_15.webp",
+      "FS 17": "img/Kverneland_Qualidisc_Farmer_3000_FS_17.webp"
     }
   },
   {
@@ -5210,11 +5210,11 @@ const machines = [
       "FS 15: GOLD",
       "FS 17: Kverneland AB 85"
     ],
-    "image": "img/Kverneland_AB_85_FS_17.png",
+    "image": "img/Kverneland_AB_85_FS_17.webp",
     "notes": "Ścieżka: kverneland/kvernelandAB85.xml",
     "images": {
-      "FS 17": "img/Kverneland_AB_85_FS_17.png",
-      "FS 15": "img/Kverneland_AB_85_FS_15.png"
+      "FS 17": "img/Kverneland_AB_85_FS_17.webp",
+      "FS 15": "img/Kverneland_AB_85_FS_15.webp"
     }
   },
   {
@@ -5235,10 +5235,10 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Kverneland_DL_FS_15.png",
+    "image": "img/Kverneland_DL_FS_15.webp",
     "notes": "Ścieżka: kverneland/kvernelandAccordDL.xml",
     "images": {
-      "FS 15": "img/Kverneland_DL_FS_15.png"
+      "FS 15": "img/Kverneland_DL_FS_15.webp"
     }
   },
   {
@@ -5261,12 +5261,12 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Kverneland_Optima_V_FS_19.png",
+    "image": "img/Kverneland_Optima_V_FS_19.webp",
     "notes": "Ścieżka: kverneland/kvernelandOptimaV.xml",
     "images": {
-      "FS 19": "img/Kverneland_Optima_V_FS_19.png",
-      "FS 15": "img/Kverneland_Optima_V_FS_15.png",
-      "FS 17": "img/Kverneland_Optima_V_FS_17.png"
+      "FS 19": "img/Kverneland_Optima_V_FS_19.webp",
+      "FS 15": "img/Kverneland_Optima_V_FS_15.webp",
+      "FS 17": "img/Kverneland_Optima_V_FS_17.webp"
     }
   },
   {
@@ -5290,12 +5290,12 @@ const machines = [
       "FS 15: GOLD",
       "FS 19: Kverneland Exacta EL"
     ],
-    "image": "img/Kverneland_Exacta_EL_700_FS_19.png",
+    "image": "img/Kverneland_Exacta_EL_700_FS_19.webp",
     "notes": "Ścieżka: kverneland/kvernelandExactaEL.xml",
     "images": {
-      "FS 19": "img/Kverneland_Exacta_EL_700_FS_19.png",
-      "FS 15": "img/Kverneland_Exacta_EL_700_FS_15.png",
-      "FS 17": "img/Kverneland_Exacta_EL_700_FS_17.png"
+      "FS 19": "img/Kverneland_Exacta_EL_700_FS_19.webp",
+      "FS 15": "img/Kverneland_Exacta_EL_700_FS_15.webp",
+      "FS 17": "img/Kverneland_Exacta_EL_700_FS_17.webp"
     }
   },
   {
@@ -5318,12 +5318,12 @@ const machines = [
     "dlcTags": [
       "FS 15: GOLD"
     ],
-    "image": "img/Farmtech_TDK_1600_FS_19.png",
+    "image": "img/Farmtech_TDK_1600_FS_19.webp",
     "notes": "Ścieżka: farmtech/farmtechTDK1600.xml",
     "images": {
-      "FS 19": "img/Farmtech_TDK_1600_FS_19.png",
-      "FS 15": "img/Farmtech_TDK_1600_FS_15.png",
-      "FS 17": "img/Farmtech_TDK_1600_FS_17.png"
+      "FS 19": "img/Farmtech_TDK_1600_FS_19.webp",
+      "FS 15": "img/Farmtech_TDK_1600_FS_15.webp",
+      "FS 17": "img/Farmtech_TDK_1600_FS_17.webp"
     }
   },
   {
@@ -5349,11 +5349,11 @@ const machines = [
       "FS 15: Holmer",
       "FS 17: Holmer Pack"
     ],
-    "image": "img/Bergmann_TSW_A_19_TV_FS_17.png",
+    "image": "img/Bergmann_TSW_A_19_TV_FS_17.webp",
     "notes": "Ścieżka: bergmann/bergmannTSWA19.xml",
     "images": {
-      "FS 17": "img/Bergmann_TSW_A_19_TV_FS_17.png",
-      "FS 15": "img/Bergmann_TSW_A_19_TV_FS_15.png"
+      "FS 17": "img/Bergmann_TSW_A_19_TV_FS_17.webp",
+      "FS 15": "img/Bergmann_TSW_A_19_TV_FS_15.webp"
     }
   },
   {
@@ -5377,10 +5377,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Holmer"
     ],
-    "image": "img/Zunhammer_TV_FS_15.png",
+    "image": "img/Zunhammer_TV_FS_15.webp",
     "notes": "Ścieżka: zunhammer/zunhammerTV.xml",
     "images": {
-      "FS 15": "img/Zunhammer_TV_FS_15.png"
+      "FS 15": "img/Zunhammer_TV_FS_15.webp"
     }
   },
   {
@@ -5406,7 +5406,7 @@ const machines = [
     "dlcTags": [
       "FS 15: Holmer"
     ],
-    "image": "img/Zunhammer_Vibro_FS_25.png",
+    "image": "img/Zunhammer_Vibro_FS_25.webp",
     "notes": "Ścieżka: zunhammer/zunhammerVibro.xml",
     "mass": 2060,
     "fillTypes": [
@@ -5416,9 +5416,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Zunhammer_Vibro_FS_25.png",
-      "FS 15": "img/Zunhammer_Vibro_FS_15.png",
-      "FS 22": "img/Zunhammer_Vibro_FS_22.png"
+      "FS 25": "img/Zunhammer_Vibro_FS_25.webp",
+      "FS 15": "img/Zunhammer_Vibro_FS_15.webp",
+      "FS 22": "img/Zunhammer_Vibro_FS_22.webp"
     }
   },
   {
@@ -5441,11 +5441,11 @@ const machines = [
       "FS 15: Holmer",
       "FS 17: Holmer Pack"
     ],
-    "image": "img/Holmer_Terra_Variant_600_eco_FS_17.png",
+    "image": "img/Holmer_Terra_Variant_600_eco_FS_17.webp",
     "notes": "Ścieżka: holmer/holmerTerraVariant.xml",
     "images": {
-      "FS 17": "img/Holmer_Terra_Variant_600_eco_FS_17.png",
-      "FS 15": "img/Holmer_Terra_Variant_600_eco_FS_15.png"
+      "FS 17": "img/Holmer_Terra_Variant_600_eco_FS_17.webp",
+      "FS 15": "img/Holmer_Terra_Variant_600_eco_FS_15.webp"
     }
   },
   {
@@ -5470,12 +5470,12 @@ const machines = [
       "FS 17: Holmer Pack",
       "FS 19: HOLMER Terra Variant DLC"
     ],
-    "image": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_19.png",
+    "image": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_19.webp",
     "notes": "Ścieżka: holmer/holmerGrainTank.xml",
     "images": {
-      "FS 19": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_19.png",
-      "FS 15": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_15.png",
-      "FS 17": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_17.png"
+      "FS 19": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_19.webp",
+      "FS 15": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_15.webp",
+      "FS 17": "img/Holmer_Zbiornik_na_ziarno_GB_25_FS_17.webp"
     }
   },
   {
@@ -5498,11 +5498,11 @@ const machines = [
       "FS 15: Holmer",
       "FS 17: Holmer Pack"
     ],
-    "image": "img/Holmer_Zbiornik_buraków_RB_35_FS_17.png",
+    "image": "img/Holmer_Zbiornik_buraków_RB_35_FS_17.webp",
     "notes": "Ścieżka: holmer/holmerSugarBeetTank.xml",
     "images": {
-      "FS 17": "img/Holmer_Zbiornik_buraków_RB_35_FS_17.png",
-      "FS 15": "img/Holmer_Zbiornik_buraków_RB_35_FS_15.png"
+      "FS 17": "img/Holmer_Zbiornik_buraków_RB_35_FS_17.webp",
+      "FS 15": "img/Holmer_Zbiornik_buraków_RB_35_FS_15.webp"
     }
   },
   {
@@ -5527,13 +5527,13 @@ const machines = [
       "FS 15: Holmer",
       "FS 22: Holmer Terra Dos T4-40"
     ],
-    "image": "img/Holmer_Terra_Dos_T4-40_FS_22.png",
+    "image": "img/Holmer_Terra_Dos_T4-40_FS_22.webp",
     "notes": "Ścieżka: holmer/holmerTerraDosT4_40.xml",
     "images": {
-      "FS 22": "img/Holmer_Terra_Dos_T4-40_FS_22.png",
-      "FS 15": "img/Holmer_Terra_Dos_T4-40_FS_15.png",
-      "FS 17": "img/Holmer_Terra_Dos_T4-40_FS_17.png",
-      "FS 19": "img/Holmer_Terra_Dos_T4-40_FS_19.png"
+      "FS 22": "img/Holmer_Terra_Dos_T4-40_FS_22.webp",
+      "FS 15": "img/Holmer_Terra_Dos_T4-40_FS_15.webp",
+      "FS 17": "img/Holmer_Terra_Dos_T4-40_FS_17.webp",
+      "FS 19": "img/Holmer_Terra_Dos_T4-40_FS_19.webp"
     }
   },
   {
@@ -5555,11 +5555,11 @@ const machines = [
     "dlcTags": [
       "FS 15: Holmer"
     ],
-    "image": "img/Holmer_HR_9_FS_17.png",
+    "image": "img/Holmer_HR_9_FS_17.webp",
     "notes": "Ścieżka: holmer/holmerHR9.xml",
     "images": {
-      "FS 17": "img/Holmer_HR_9_FS_17.png",
-      "FS 15": "img/Holmer_HR_9_FS_15.png"
+      "FS 17": "img/Holmer_HR_9_FS_17.webp",
+      "FS 15": "img/Holmer_HR_9_FS_15.webp"
     }
   },
   {
@@ -5580,10 +5580,10 @@ const machines = [
     "dlcTags": [
       "FS 15: Holmer"
     ],
-    "image": "img/Holmer_Naczepa_transportowa_FS_15.png",
+    "image": "img/Holmer_Naczepa_transportowa_FS_15.webp",
     "notes": "Ścieżka: holmer/holmerTransportTrailer.xml",
     "images": {
-      "FS 15": "img/Holmer_Naczepa_transportowa_FS_15.png"
+      "FS 15": "img/Holmer_Naczepa_transportowa_FS_15.webp"
     }
   },
   {
@@ -5608,12 +5608,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_ITR_2633_HD_FS_19.png",
+    "image": "img/IT_Runner_ITR_2633_HD_FS_19.webp",
     "notes": "Ścieżka: itRunner/itRunner2633HD.xml",
     "images": {
-      "FS 19": "img/IT_Runner_ITR_2633_HD_FS_19.png",
-      "FS 15": "img/IT_Runner_ITR_2633_HD_FS_15.png",
-      "FS 17": "img/IT_Runner_ITR_2633_HD_FS_17.png"
+      "FS 19": "img/IT_Runner_ITR_2633_HD_FS_19.webp",
+      "FS 15": "img/IT_Runner_ITR_2633_HD_FS_15.webp",
+      "FS 17": "img/IT_Runner_ITR_2633_HD_FS_17.webp"
     }
   },
   {
@@ -5638,12 +5638,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_Kontener_na_odpady_FS_19.png",
+    "image": "img/IT_Runner_Kontener_na_odpady_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerDumper.xml",
     "images": {
-      "FS 19": "img/IT_Runner_Kontener_na_odpady_FS_19.png",
-      "FS 15": "img/IT_Runner_Kontener_na_odpady_FS_15.png",
-      "FS 17": "img/IT_Runner_Kontener_na_odpady_FS_17.png"
+      "FS 19": "img/IT_Runner_Kontener_na_odpady_FS_19.webp",
+      "FS 15": "img/IT_Runner_Kontener_na_odpady_FS_15.webp",
+      "FS 17": "img/IT_Runner_Kontener_na_odpady_FS_17.webp"
     }
   },
   {
@@ -5668,12 +5668,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/Bergmann_HT_50_FS_19.png",
+    "image": "img/Bergmann_HT_50_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerChaff.xml",
     "images": {
-      "FS 19": "img/Bergmann_HT_50_FS_19.png",
-      "FS 15": "img/Bergmann_HT_50_FS_15.png",
-      "FS 17": "img/Bergmann_HT_50_FS_17.png"
+      "FS 19": "img/Bergmann_HT_50_FS_19.webp",
+      "FS 15": "img/Bergmann_HT_50_FS_15.webp",
+      "FS 17": "img/Bergmann_HT_50_FS_17.webp"
     }
   },
   {
@@ -5698,12 +5698,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_Kontener_na_ziarno_FS_19.png",
+    "image": "img/IT_Runner_Kontener_na_ziarno_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerSilage.xml",
     "images": {
-      "FS 19": "img/IT_Runner_Kontener_na_ziarno_FS_19.png",
-      "FS 15": "img/IT_Runner_Kontener_na_ziarno_FS_15.png",
-      "FS 17": "img/IT_Runner_Kontener_na_ziarno_FS_17.png"
+      "FS 19": "img/IT_Runner_Kontener_na_ziarno_FS_19.webp",
+      "FS 15": "img/IT_Runner_Kontener_na_ziarno_FS_15.webp",
+      "FS 17": "img/IT_Runner_Kontener_na_ziarno_FS_17.webp"
     }
   },
   {
@@ -5728,12 +5728,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_Kontener_na_drewno_FS_19.png",
+    "image": "img/IT_Runner_Kontener_na_drewno_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerWood.xml",
     "images": {
-      "FS 19": "img/IT_Runner_Kontener_na_drewno_FS_19.png",
-      "FS 15": "img/IT_Runner_Kontener_na_drewno_FS_15.png",
-      "FS 17": "img/IT_Runner_Kontener_na_drewno_FS_17.png"
+      "FS 19": "img/IT_Runner_Kontener_na_drewno_FS_19.webp",
+      "FS 15": "img/IT_Runner_Kontener_na_drewno_FS_15.webp",
+      "FS 17": "img/IT_Runner_Kontener_na_drewno_FS_17.webp"
     }
   },
   {
@@ -5758,12 +5758,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_Kontener_na_bele_FS_19.png",
+    "image": "img/IT_Runner_Kontener_na_bele_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerBales.xml",
     "images": {
-      "FS 19": "img/IT_Runner_Kontener_na_bele_FS_19.png",
-      "FS 15": "img/IT_Runner_Kontener_na_bele_FS_15.png",
-      "FS 17": "img/IT_Runner_Kontener_na_bele_FS_17.png"
+      "FS 19": "img/IT_Runner_Kontener_na_bele_FS_19.webp",
+      "FS 15": "img/IT_Runner_Kontener_na_bele_FS_15.webp",
+      "FS 17": "img/IT_Runner_Kontener_na_bele_FS_17.webp"
     }
   },
   {
@@ -5792,12 +5792,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/IT_Runner_Kontener_na_obornik_FS_19.png",
+    "image": "img/IT_Runner_Kontener_na_obornik_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerSlurry.xml",
     "images": {
-      "FS 19": "img/IT_Runner_Kontener_na_obornik_FS_19.png",
-      "FS 15": "img/IT_Runner_Kontener_na_obornik_FS_15.png",
-      "FS 17": "img/IT_Runner_Kontener_na_obornik_FS_17.png"
+      "FS 19": "img/IT_Runner_Kontener_na_obornik_FS_19.webp",
+      "FS 15": "img/IT_Runner_Kontener_na_obornik_FS_15.webp",
+      "FS 17": "img/IT_Runner_Kontener_na_obornik_FS_17.webp"
     }
   },
   {
@@ -5822,12 +5822,12 @@ const machines = [
       "FS 17: ITRunner Pack",
       "FS 19: ITRunner Pack"
     ],
-    "image": "img/Farmtech_Fortis_2000_FS_19.png",
+    "image": "img/Farmtech_Fortis_2000_FS_19.webp",
     "notes": "Ścieżka: itRunner/containerManureSpreader.xml",
     "images": {
-      "FS 19": "img/Farmtech_Fortis_2000_FS_19.png",
-      "FS 15": "img/Farmtech_Fortis_2000_FS_15.png",
-      "FS 17": "img/Farmtech_Fortis_2000_FS_17.png"
+      "FS 19": "img/Farmtech_Fortis_2000_FS_19.webp",
+      "FS 15": "img/Farmtech_Fortis_2000_FS_15.webp",
+      "FS 17": "img/Farmtech_Fortis_2000_FS_17.webp"
     }
   },
   {
@@ -5848,10 +5848,10 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_Fastrac_3230_Xtra_FS_15.png",
+    "image": "img/JCB_Fastrac_3230_Xtra_FS_15.webp",
     "notes": "Ścieżka: jcb/jcbFastrac3000.xml",
     "images": {
-      "FS 15": "img/JCB_Fastrac_3230_Xtra_FS_15.png"
+      "FS 15": "img/JCB_Fastrac_3230_Xtra_FS_15.webp"
     }
   },
   {
@@ -5872,10 +5872,10 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_Fastrac_8310_FS_15.png",
+    "image": "img/JCB_Fastrac_8310_FS_15.webp",
     "notes": "Ścieżka: jcb/jcbFastrac8000.xml",
     "images": {
-      "FS 15": "img/JCB_Fastrac_8310_FS_15.png"
+      "FS 15": "img/JCB_Fastrac_8310_FS_15.webp"
     }
   },
   {
@@ -5900,13 +5900,13 @@ const machines = [
       "FS 15: JCB",
       "FS 19: JCB 435 S"
     ],
-    "image": "img/JCB_435S_FS_25.png",
+    "image": "img/JCB_435S_FS_25.webp",
     "notes": "Ścieżka: jcb/jcb435s.xml",
     "images": {
-      "FS 25": "img/JCB_435S_FS_25.png",
-      "FS 15": "img/JCB_435s_FS_15.png",
-      "FS 17": "img/JCB_435S_FS_17.png",
-      "FS 19": "img/JCB_435S_FS_19.png"
+      "FS 25": "img/JCB_435S_FS_25.webp",
+      "FS 15": "img/JCB_435s_FS_15.webp",
+      "FS 17": "img/JCB_435S_FS_17.webp",
+      "FS 19": "img/JCB_435S_FS_19.webp"
     }
   },
   {
@@ -5928,11 +5928,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_TM320S_FS_17.png",
+    "image": "img/JCB_TM320S_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbTM320s.xml",
     "images": {
-      "FS 17": "img/JCB_TM320S_FS_17.png",
-      "FS 15": "img/JCB_TM320S_FS_15.png"
+      "FS 17": "img/JCB_TM320S_FS_17.webp",
+      "FS 15": "img/JCB_TM320S_FS_15.webp"
     }
   },
   {
@@ -5954,11 +5954,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_260_FS_17.png",
+    "image": "img/JCB_260_FS_17.webp",
     "notes": "Ścieżka: jcb/jcb260.xml",
     "images": {
-      "FS 17": "img/JCB_260_FS_17.png",
-      "FS 15": "img/JCB_260_FS_15.png"
+      "FS 17": "img/JCB_260_FS_17.webp",
+      "FS 15": "img/JCB_260_FS_15.webp"
     }
   },
   {
@@ -5980,11 +5980,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_jcbShovel_FS_17.png",
+    "image": "img/JCB_jcbShovel_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbShovel.xml",
     "images": {
-      "FS 17": "img/JCB_jcbShovel_FS_17.png",
-      "FS 15": "img/JCB_jcbShovel_FS_15.png"
+      "FS 17": "img/JCB_jcbShovel_FS_17.webp",
+      "FS 15": "img/JCB_jcbShovel_FS_15.webp"
     }
   },
   {
@@ -6006,11 +6006,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_jcbBaleFork_FS_17.png",
+    "image": "img/JCB_jcbBaleFork_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbBaleFork.xml",
     "images": {
-      "FS 17": "img/JCB_jcbBaleFork_FS_17.png",
-      "FS 15": "img/JCB_jcbBaleFork_FS_15.png"
+      "FS 17": "img/JCB_jcbBaleFork_FS_17.webp",
+      "FS 15": "img/JCB_jcbBaleFork_FS_15.webp"
     }
   },
   {
@@ -6032,11 +6032,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_jcbPalletFork_FS_17.png",
+    "image": "img/JCB_jcbPalletFork_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbPalletFork.xml",
     "images": {
-      "FS 17": "img/JCB_jcbPalletFork_FS_17.png",
-      "FS 15": "img/JCB_jcbPalletFork_FS_15.png"
+      "FS 17": "img/JCB_jcbPalletFork_FS_17.webp",
+      "FS 15": "img/JCB_jcbPalletFork_FS_15.webp"
     }
   },
   {
@@ -6058,11 +6058,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_jcbManureFork_FS_17.png",
+    "image": "img/JCB_jcbManureFork_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbManureFork.xml",
     "images": {
-      "FS 17": "img/JCB_jcbManureFork_FS_17.png",
-      "FS 15": "img/JCB_jcbManureFork_FS_15.png"
+      "FS 17": "img/JCB_jcbManureFork_FS_17.webp",
+      "FS 15": "img/JCB_jcbManureFork_FS_15.webp"
     }
   },
   {
@@ -6084,11 +6084,11 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_jcbLogFork_FS_17.png",
+    "image": "img/JCB_jcbLogFork_FS_17.webp",
     "notes": "Ścieżka: jcb/jcbLogFork.xml",
     "images": {
-      "FS 17": "img/JCB_jcbLogFork_FS_17.png",
-      "FS 15": "img/JCB_jcbLogFork_FS_15.png"
+      "FS 17": "img/JCB_jcbLogFork_FS_17.webp",
+      "FS 15": "img/JCB_jcbLogFork_FS_15.webp"
     }
   },
   {
@@ -6109,10 +6109,10 @@ const machines = [
     "dlcTags": [
       "FS 15: JCB"
     ],
-    "image": "img/JCB_Szlifierki_kikut_FS_15.png",
+    "image": "img/JCB_Szlifierki_kikut_FS_15.webp",
     "notes": "Ścieżka: jcb/jcbStumpCutter.xml",
     "images": {
-      "FS 15": "img/JCB_Szlifierki_kikut_FS_15.png"
+      "FS 15": "img/JCB_Szlifierki_kikut_FS_15.webp"
     }
   },
   {
@@ -6133,10 +6133,10 @@ const machines = [
     "dlcTags": [
       "FS 15: New Holland"
     ],
-    "image": "img/New_Holland_FR_850_FS_15.png",
+    "image": "img/New_Holland_FR_850_FS_15.webp",
     "notes": "Ścieżka: newHolland/newHollandFR850.xml",
     "images": {
-      "FS 15": "img/New_Holland_FR_850_FS_15.png"
+      "FS 15": "img/New_Holland_FR_850_FS_15.webp"
     }
   },
   {
@@ -6162,7 +6162,7 @@ const machines = [
       "FS 15: New Holland",
       "FS 19: Kemper Pack"
     ],
-    "image": "img/Kemper_390_Plus_FS_25.png",
+    "image": "img/Kemper_390_Plus_FS_25.webp",
     "notes": "Ścieżka: kemper/kemper390Plus.xml",
     "mass": 4000,
     "fillTypes": [
@@ -6173,11 +6173,11 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kemper_390_Plus_FS_25.png",
-      "FS 15": "img/Kemper_390_Plus_FS_15.png",
-      "FS 17": "img/Kemper_390_Plus_FS_17.png",
-      "FS 19": "img/Kemper_390_Plus_FS_19.png",
-      "FS 22": "img/Kemper_390_Plus_FS_22.png"
+      "FS 25": "img/Kemper_390_Plus_FS_25.webp",
+      "FS 15": "img/Kemper_390_Plus_FS_15.webp",
+      "FS 17": "img/Kemper_390_Plus_FS_17.webp",
+      "FS 19": "img/Kemper_390_Plus_FS_19.webp",
+      "FS 22": "img/Kemper_390_Plus_FS_22.webp"
     }
   },
   {
@@ -6199,11 +6199,11 @@ const machines = [
     "dlcTags": [
       "FS 15: New Holland"
     ],
-    "image": "img/New_Holland_SFI_900_FS_19.png",
+    "image": "img/New_Holland_SFI_900_FS_19.webp",
     "notes": "Ścieżka: newHolland/newHollandSFI900.xml",
     "images": {
-      "FS 19": "img/New_Holland_SFI_900_FS_19.png",
-      "FS 15": "img/New_Holland_SFI_900_FS_15.png"
+      "FS 19": "img/New_Holland_SFI_900_FS_19.webp",
+      "FS 15": "img/New_Holland_SFI_900_FS_15.webp"
     }
   },
   {
@@ -6224,10 +6224,10 @@ const machines = [
     "dlcTags": [
       "FS 15: New Holland"
     ],
-    "image": "img/New_Holland_600_FDR_FS_15.png",
+    "image": "img/New_Holland_600_FDR_FS_15.webp",
     "notes": "Ścieżka: newHolland/newHolland600FDR.xml",
     "images": {
-      "FS 15": "img/New_Holland_600_FDR_FS_15.png"
+      "FS 15": "img/New_Holland_600_FDR_FS_15.webp"
     }
   },
   {
@@ -6248,10 +6248,10 @@ const machines = [
     "dlcTags": [
       "FS 15: New Holland"
     ],
-    "image": "img/New_Holland_300_FP_FS_15.png",
+    "image": "img/New_Holland_300_FP_FS_15.webp",
     "notes": "Ścieżka: newHolland/newHollandPP273.xml",
     "images": {
-      "FS 15": "img/New_Holland_300_FP_FS_15.png"
+      "FS 15": "img/New_Holland_300_FP_FS_15.webp"
     }
   },
   {
@@ -6274,11 +6274,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Diamant_HS12_FS_19.png",
+    "image": "img/Capello_Diamant_HS12_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloDiamantHS12.xml",
     "images": {
-      "FS 19": "img/Capello_Diamant_HS12_FS_19.png",
-      "FS 17": "img/Capello_Diamant_HS12_FS_17.png"
+      "FS 19": "img/Capello_Diamant_HS12_FS_19.webp",
+      "FS 17": "img/Capello_Diamant_HS12_FS_17.webp"
     }
   },
   {
@@ -6301,11 +6301,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Diamant_HS8_FS_19.png",
+    "image": "img/Capello_Diamant_HS8_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloDiamantHS8.xml",
     "images": {
-      "FS 19": "img/Capello_Diamant_HS8_FS_19.png",
-      "FS 17": "img/Capello_Diamant_HS8_FS_17.png"
+      "FS 19": "img/Capello_Diamant_HS8_FS_19.webp",
+      "FS 17": "img/Capello_Diamant_HS8_FS_17.webp"
     }
   },
   {
@@ -6326,7 +6326,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Helianthus_12000_FS_22.png",
+    "image": "img/Capello_Helianthus_12000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloHelianthus12000.xml",
     "mass": 3500,
     "fillTypes": [
@@ -6336,9 +6336,9 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Capello_Helianthus_12000_FS_22.png",
-      "FS 17": "img/Capello_Helianthus_12000_FS_17.png",
-      "FS 19": "img/Capello_Helianthus_12000_FS_19.png"
+      "FS 22": "img/Capello_Helianthus_12000_FS_22.webp",
+      "FS 17": "img/Capello_Helianthus_12000_FS_17.webp",
+      "FS 19": "img/Capello_Helianthus_12000_FS_19.webp"
     }
   },
   {
@@ -6359,7 +6359,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Helianthus_5700_FS_22.png",
+    "image": "img/Capello_Helianthus_5700_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloHelianthus5700.xml",
     "mass": 1800,
     "fillTypes": [
@@ -6369,9 +6369,9 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Capello_Helianthus_5700_FS_22.png",
-      "FS 17": "img/Capello_Helianthus_5700_FS_17.png",
-      "FS 19": "img/Capello_Helianthus_5700_FS_19.png"
+      "FS 22": "img/Capello_Helianthus_5700_FS_22.webp",
+      "FS 17": "img/Capello_Helianthus_5700_FS_17.webp",
+      "FS 19": "img/Capello_Helianthus_5700_FS_19.webp"
     }
   },
   {
@@ -6390,10 +6390,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Quasar_HS_16_FS_17.png",
+    "image": "img/Capello_Quasar_HS_16_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloQuasarHS16.xml",
     "images": {
-      "FS 17": "img/Capello_Quasar_HS_16_FS_17.png"
+      "FS 17": "img/Capello_Quasar_HS_16_FS_17.webp"
     }
   },
   {
@@ -6414,7 +6414,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Spartan_610_FS_22.png",
+    "image": "img/Capello_Spartan_610_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/cutters/capello/capelloSpartan610.xml",
     "mass": 2700,
     "fillTypes": [
@@ -6424,9 +6424,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 22": "img/Capello_Spartan_610_FS_22.png",
-      "FS 17": "img/Capello_Spartan_610_FS_17.png",
-      "FS 19": "img/Capello_Spartan_610_FS_19.png"
+      "FS 22": "img/Capello_Spartan_610_FS_22.webp",
+      "FS 17": "img/Capello_Spartan_610_FS_17.webp",
+      "FS 19": "img/Capello_Spartan_610_FS_19.webp"
     }
   },
   {
@@ -6448,11 +6448,11 @@ const machines = [
     "dlcTags": [
       "FS 19: CaseIH 1030 Cutter"
     ],
-    "image": "img/Case_IH_1030_14FT_FS_19.png",
+    "image": "img/Case_IH_1030_14FT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/caseIH/caseIH1030Cutter.xml",
     "images": {
-      "FS 19": "img/Case_IH_1030_14FT_FS_19.png",
-      "FS 17": "img/Case_IH_1030_14FT_FS_17.png"
+      "FS 19": "img/Case_IH_1030_14FT_FS_19.webp",
+      "FS 17": "img/Case_IH_1030_14FT_FS_17.webp"
     }
   },
   {
@@ -6476,12 +6476,12 @@ const machines = [
       "FS 19: Krone EasyCollect 600",
       "FS 22: Krone BigX 580"
     ],
-    "image": "img/Krone_EasyCollect_600-2_FS_22.png",
+    "image": "img/Krone_EasyCollect_600-2_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneEasyCollect600.xml",
     "images": {
-      "FS 22": "img/Krone_EasyCollect_600-2_FS_22.png",
-      "FS 17": "img/Krone_EasyCollect_600-2_FS_17.png",
-      "FS 19": "img/Krone_EasyCollect_600-2_FS_19.png"
+      "FS 22": "img/Krone_EasyCollect_600-2_FS_22.webp",
+      "FS 17": "img/Krone_EasyCollect_600-2_FS_17.webp",
+      "FS 19": "img/Krone_EasyCollect_600-2_FS_19.webp"
     }
   },
   {
@@ -6503,7 +6503,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_EasyFlow_300_S_FS_25.png",
+    "image": "img/Krone_EasyFlow_300_S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneEasyFlow300S.xml",
     "mass": 1400,
     "fillTypes": [
@@ -6513,10 +6513,10 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Krone_EasyFlow_300_S_FS_25.png",
-      "FS 17": "img/Krone_EasyFlow_300_S_FS_17.png",
-      "FS 19": "img/Krone_EasyFlow_300_S_FS_19.png",
-      "FS 22": "img/Krone_EasyFlow_300_S_FS_22.png"
+      "FS 25": "img/Krone_EasyFlow_300_S_FS_25.webp",
+      "FS 17": "img/Krone_EasyFlow_300_S_FS_17.webp",
+      "FS 19": "img/Krone_EasyFlow_300_S_FS_19.webp",
+      "FS 22": "img/Krone_EasyFlow_300_S_FS_22.webp"
     }
   },
   {
@@ -6538,7 +6538,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_XDisc_620_FS_25.png",
+    "image": "img/Krone_XDisc_620_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/cutters/krone/kroneXDisc620.xml | Ścieżka: data/vehicles/krone/xDisc620Trailer/xDisc620Trailer.xml",
     "mass": 3200,
     "fillTypes": [
@@ -6548,10 +6548,10 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Krone_XDisc_620_FS_25.png",
-      "FS 17": "img/Krone_XDisc_620_FS_17.png",
-      "FS 19": "img/Krone_XDisc_620_FS_19.png",
-      "FS 22": "img/Krone_XDisc_620_FS_22.png"
+      "FS 25": "img/Krone_XDisc_620_FS_25.webp",
+      "FS 17": "img/Krone_XDisc_620_FS_17.webp",
+      "FS 19": "img/Krone_XDisc_620_FS_19.webp",
+      "FS 22": "img/Krone_XDisc_620_FS_22.webp"
     }
   },
   {
@@ -6570,10 +6570,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_DynaFlex_40FT_FS_17.png",
+    "image": "img/Massey_Ferguson_DynaFlex_40FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/masseyFerguson/MF9250DynaFlex.xml",
     "images": {
-      "FS 17": "img/Massey_Ferguson_DynaFlex_40FT_FS_17.png"
+      "FS 17": "img/Massey_Ferguson_DynaFlex_40FT_FS_17.webp"
     }
   },
   {
@@ -6592,10 +6592,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_PowerFlow_35FT_FS_17.png",
+    "image": "img/Massey_Ferguson_PowerFlow_35FT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/masseyFerguson/MF9380Header.xml",
     "images": {
-      "FS 17": "img/Massey_Ferguson_PowerFlow_35FT_FS_17.png"
+      "FS 17": "img/Massey_Ferguson_PowerFlow_35FT_FS_17.webp"
     }
   },
   {
@@ -6615,11 +6615,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_FreeFlow_25FT_FS_19.png",
+    "image": "img/Massey_Ferguson_FreeFlow_25FT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/masseyFerguson/MFActivaHeader.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_FreeFlow_25FT_FS_19.png",
-      "FS 17": "img/Massey_Ferguson_FreeFlow_25FT_FS_17.png"
+      "FS 19": "img/Massey_Ferguson_FreeFlow_25FT_FS_19.webp",
+      "FS 17": "img/Massey_Ferguson_FreeFlow_25FT_FS_17.webp"
     }
   },
   {
@@ -6641,7 +6641,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_130FB_FS_25.png",
+    "image": "img/New_Holland_130FB_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHolland130FB.xml",
     "mass": 2100,
     "fillTypes": [
@@ -6651,10 +6651,10 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/New_Holland_130FB_FS_25.png",
-      "FS 17": "img/New_Holland_130FB_FS_17.png",
-      "FS 19": "img/New_Holland_130FB_FS_19.png",
-      "FS 22": "img/New_Holland_130FB_FS_22.png"
+      "FS 25": "img/New_Holland_130FB_FS_25.webp",
+      "FS 17": "img/New_Holland_130FB_FS_17.webp",
+      "FS 19": "img/New_Holland_130FB_FS_19.webp",
+      "FS 22": "img/New_Holland_130FB_FS_22.webp"
     }
   },
   {
@@ -6673,10 +6673,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_900SFI_FS_17.png",
+    "image": "img/New_Holland_900SFI_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHolland390Plus.xml",
     "images": {
-      "FS 17": "img/New_Holland_900SFI_FS_17.png"
+      "FS 17": "img/New_Holland_900SFI_FS_17.webp"
     }
   },
   {
@@ -6696,11 +6696,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_600FDR_FS_19.png",
+    "image": "img/New_Holland_600FDR_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHolland600FDR.xml",
     "images": {
-      "FS 19": "img/New_Holland_600FDR_FS_19.png",
-      "FS 17": "img/New_Holland_600FDR_FS_17.png"
+      "FS 19": "img/New_Holland_600FDR_FS_19.webp",
+      "FS 17": "img/New_Holland_600FDR_FS_17.webp"
     }
   },
   {
@@ -6720,11 +6720,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_300FP_FS_19.png",
+    "image": "img/New_Holland_300FP_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/cutters/newHolland/newHollandPP273.xml",
     "images": {
-      "FS 19": "img/New_Holland_300FP_FS_19.png",
-      "FS 17": "img/New_Holland_300FP_FS_17.png"
+      "FS 19": "img/New_Holland_300FP_FS_19.webp",
+      "FS 17": "img/New_Holland_300FP_FS_17.webp"
     }
   },
   {
@@ -6743,10 +6743,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_TX_415_Barrelcore_FS_17.png",
+    "image": "img/Lizard_TX_415_Barrelcore_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/americanTruck/americanTruckDualAxle.xml",
     "images": {
-      "FS 17": "img/Lizard_TX_415_Barrelcore_FS_17.png"
+      "FS 17": "img/Lizard_TX_415_Barrelcore_FS_17.webp"
     }
   },
   {
@@ -6765,10 +6765,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_SX_210_Twinstar_FS_17.png",
+    "image": "img/Lizard_SX_210_Twinstar_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/americanTruck/americanTruckOneAxle.xml",
     "images": {
-      "FS 17": "img/Lizard_SX_210_Twinstar_FS_17.png"
+      "FS 17": "img/Lizard_SX_210_Twinstar_FS_17.webp"
     }
   },
   {
@@ -6790,11 +6790,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Case IH 1455"
     ],
-    "image": "img/Case_IH_1455_XL_FS_19.png",
+    "image": "img/Case_IH_1455_XL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIH1455.xml",
     "images": {
-      "FS 19": "img/Case_IH_1455_XL_FS_19.png",
-      "FS 17": "img/Case_IH_1455_XL_FS_17.png"
+      "FS 19": "img/Case_IH_1455_XL_FS_19.webp",
+      "FS 17": "img/Case_IH_1455_XL_FS_17.webp"
     }
   },
   {
@@ -6816,11 +6816,11 @@ const machines = [
     "dlcTags": [
       "FS 19: CaseIH 1660"
     ],
-    "image": "img/Case_IH_1660_Axial-Flow_FS_19.png",
+    "image": "img/Case_IH_1660_Axial-Flow_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIH1660.xml",
     "images": {
-      "FS 19": "img/Case_IH_1660_Axial-Flow_FS_19.png",
-      "FS 17": "img/Case_IH_1660_Axial-Flow_FS_17.png"
+      "FS 19": "img/Case_IH_1660_Axial-Flow_FS_19.webp",
+      "FS 17": "img/Case_IH_1660_Axial-Flow_FS_17.webp"
     }
   },
   {
@@ -6839,10 +6839,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Magnum_CVX_FS_17.png",
+    "image": "img/Case_IH_Magnum_CVX_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHMagnum380.xml",
     "images": {
-      "FS 17": "img/Case_IH_Magnum_CVX_FS_17.png"
+      "FS 17": "img/Case_IH_Magnum_CVX_FS_17.webp"
     }
   },
   {
@@ -6861,10 +6861,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Optum_CVX_FS_17.png",
+    "image": "img/Case_IH_Optum_CVX_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHOptumCVX.xml",
     "images": {
-      "FS 17": "img/Case_IH_Optum_CVX_FS_17.png"
+      "FS 17": "img/Case_IH_Optum_CVX_FS_17.webp"
     }
   },
   {
@@ -6883,10 +6883,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Puma_CVX_FS_17.png",
+    "image": "img/Case_IH_Puma_CVX_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHPumaCVX.xml",
     "images": {
-      "FS 17": "img/Case_IH_Puma_CVX_FS_17.png"
+      "FS 17": "img/Case_IH_Puma_CVX_FS_17.webp"
     }
   },
   {
@@ -6905,10 +6905,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Quadtrac_FS_17.png",
+    "image": "img/Case_IH_Quadtrac_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/caseIH/caseIHQuadtrac620.xml",
     "images": {
-      "FS 17": "img/Case_IH_Quadtrac_FS_17.png"
+      "FS 17": "img/Case_IH_Quadtrac_FS_17.webp"
     }
   },
   {
@@ -6927,10 +6927,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT700E_FS_17.png",
+    "image": "img/Challenger_MT700E_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/challenger/challengerMT700E.xml",
     "images": {
-      "FS 17": "img/Challenger_MT700E_FS_17.png"
+      "FS 17": "img/Challenger_MT700E_FS_17.webp"
     }
   },
   {
@@ -6949,10 +6949,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT800E_FS_17.png",
+    "image": "img/Challenger_MT800E_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/challenger/challengerMT800E.xml",
     "images": {
-      "FS 17": "img/Challenger_MT800E_FS_17.png"
+      "FS 17": "img/Challenger_MT800E_FS_17.webp"
     }
   },
   {
@@ -6971,10 +6971,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT900E_FS_17.png",
+    "image": "img/Challenger_MT900E_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/challenger/challengerMT900E.xml",
     "images": {
-      "FS 17": "img/Challenger_MT900E_FS_17.png"
+      "FS 17": "img/Challenger_MT900E_FS_17.webp"
     }
   },
   {
@@ -6996,11 +6996,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Deutz Fahr Series 7"
     ],
-    "image": "img/Deutz-Fahr_Series_7_FS_19.png",
+    "image": "img/Deutz-Fahr_Series_7_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/deutz/deutzFahrSeries7.xml",
     "images": {
-      "FS 19": "img/Deutz-Fahr_Series_7_FS_19.png",
-      "FS 17": "img/Deutz-Fahr_Series_7_FS_17.png"
+      "FS 19": "img/Deutz-Fahr_Series_7_FS_19.webp",
+      "FS 17": "img/Deutz-Fahr_Series_7_FS_17.webp"
     }
   },
   {
@@ -7020,11 +7020,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Series_9_FS_19.png",
+    "image": "img/Deutz-Fahr_Series_9_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/deutz/deutzFahrSeries9.xml",
     "images": {
-      "FS 19": "img/Deutz-Fahr_Series_9_FS_19.png",
-      "FS 17": "img/Deutz-Fahr_Series_9_FS_17.png"
+      "FS 19": "img/Deutz-Fahr_Series_9_FS_19.webp",
+      "FS 17": "img/Deutz-Fahr_Series_9_FS_17.webp"
     }
   },
   {
@@ -7046,7 +7046,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_300_Vario_FS_25.png",
+    "image": "img/Fendt_300_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steerable/fendt/fendt300.xml",
     "mass": 4270,
     "attacherTypes": [
@@ -7055,10 +7055,10 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Fendt_300_Vario_FS_25.png",
-      "FS 17": "img/Fendt_300_Vario_FS_17.png",
-      "FS 19": "img/Fendt_300_Vario_FS_19.png",
-      "FS 22": "img/Fendt_300_Vario_FS_22.png"
+      "FS 25": "img/Fendt_300_Vario_FS_25.webp",
+      "FS 17": "img/Fendt_300_Vario_FS_17.webp",
+      "FS 19": "img/Fendt_300_Vario_FS_19.webp",
+      "FS 22": "img/Fendt_300_Vario_FS_22.webp"
     }
   },
   {
@@ -7080,7 +7080,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_700_Vario_FS_25.png",
+    "image": "img/Fendt_700_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steerable/fendt/fendt700.xml",
     "mass": 6650,
     "attacherTypes": [
@@ -7089,10 +7089,10 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Fendt_700_Vario_FS_25.png",
-      "FS 17": "img/Fendt_700_Vario_FS_17.png",
-      "FS 19": "img/Fendt_700_Vario_FS_19.png",
-      "FS 22": "img/Fendt_700_Vario_FS_22.png"
+      "FS 25": "img/Fendt_700_Vario_FS_25.webp",
+      "FS 17": "img/Fendt_700_Vario_FS_17.webp",
+      "FS 19": "img/Fendt_700_Vario_FS_19.webp",
+      "FS 22": "img/Fendt_700_Vario_FS_22.webp"
     }
   },
   {
@@ -7116,7 +7116,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Fendt 900 Black Beauty"
     ],
-    "image": "img/Fendt_900_Vario_FS_25.png",
+    "image": "img/Fendt_900_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steerable/fendt/fendt900.xml",
     "mass": 9555,
     "attacherTypes": [
@@ -7124,10 +7124,10 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fendt_900_Vario_FS_25.png",
-      "FS 17": "img/Fendt_900_Vario_FS_17.png",
-      "FS 19": "img/Fendt_900_Vario_FS_19.png",
-      "FS 22": "img/Fendt_900_Vario_FS_22.png"
+      "FS 25": "img/Fendt_900_Vario_FS_25.webp",
+      "FS 17": "img/Fendt_900_Vario_FS_17.webp",
+      "FS 19": "img/Fendt_900_Vario_FS_19.webp",
+      "FS 22": "img/Fendt_900_Vario_FS_22.webp"
     }
   },
   {
@@ -7146,10 +7146,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Holmer_Terra_Felis_2_eco_FS_17.png",
+    "image": "img/Holmer_Terra_Felis_2_eco_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/holmer/holmerTerraFelis2.xml",
     "images": {
-      "FS 17": "img/Holmer_Terra_Felis_2_eco_FS_17.png"
+      "FS 17": "img/Holmer_Terra_Felis_2_eco_FS_17.webp"
     }
   },
   {
@@ -7168,10 +7168,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Hürlimann_XM_T4i_FS_17.png",
+    "image": "img/Hürlimann_XM_T4i_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/huerlimann/huerlimannXM4Ti.xml",
     "images": {
-      "FS 17": "img/Hürlimann_XM_T4i_FS_17.png"
+      "FS 17": "img/Hürlimann_XM_T4i_FS_17.webp"
     }
   },
   {
@@ -7190,10 +7190,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/JCB_325T_FS_17.png",
+    "image": "img/JCB_325T_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/jcb/jcb325T.xml",
     "images": {
-      "FS 17": "img/JCB_325T_FS_17.png"
+      "FS 17": "img/JCB_325T_FS_17.webp"
     }
   },
   {
@@ -7212,10 +7212,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/JCB_Fastrac_3000_Xtra_FS_17.png",
+    "image": "img/JCB_Fastrac_3000_Xtra_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/jcb/jcbFastrac3000.xml",
     "images": {
-      "FS 17": "img/JCB_Fastrac_3000_Xtra_FS_17.png"
+      "FS 17": "img/JCB_Fastrac_3000_Xtra_FS_17.webp"
     }
   },
   {
@@ -7234,10 +7234,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/JCB_Fastrac_8000_FS_17.png",
+    "image": "img/JCB_Fastrac_8000_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/jcb/jcbFastrac8000.xml",
     "images": {
-      "FS 17": "img/JCB_Fastrac_8000_FS_17.png"
+      "FS 17": "img/JCB_Fastrac_8000_FS_17.webp"
     }
   },
   {
@@ -7260,11 +7260,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kramer_KL308T_FS_19.png",
+    "image": "img/Kramer_KL308T_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/kramer/kramer308T.xml",
     "images": {
-      "FS 19": "img/Kramer_KL308T_FS_19.png",
-      "FS 17": "img/Kramer_KL308T_FS_17.png"
+      "FS 19": "img/Kramer_KL308T_FS_19.webp",
+      "FS 17": "img/Kramer_KL308T_FS_17.webp"
     }
   },
   {
@@ -7288,12 +7288,12 @@ const machines = [
       "FS 19: Krone BigX 580",
       "FS 22: Krone BigX 580"
     ],
-    "image": "img/Krone_BiG_X_580_FS_22.png",
+    "image": "img/Krone_BiG_X_580_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/steerable/krone/kroneBiGX580.xml",
     "images": {
-      "FS 22": "img/Krone_BiG_X_580_FS_22.png",
-      "FS 17": "img/Krone_BiG_X_580_FS_17.png",
-      "FS 19": "img/Krone_BiG_X_580_FS_19.png"
+      "FS 22": "img/Krone_BiG_X_580_FS_22.webp",
+      "FS 17": "img/Krone_BiG_X_580_FS_17.webp",
+      "FS 19": "img/Krone_BiG_X_580_FS_19.webp"
     }
   },
   {
@@ -7315,11 +7315,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Lamborghini Mach 230 VRT"
     ],
-    "image": "img/Lamborghini_Mach_VRT_FS_19.png",
+    "image": "img/Lamborghini_Mach_VRT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lamborghini/Mach230VRT.xml",
     "images": {
-      "FS 19": "img/Lamborghini_Mach_VRT_FS_19.png",
-      "FS 17": "img/Lamborghini_Mach_VRT_FS_17.png"
+      "FS 19": "img/Lamborghini_Mach_VRT_FS_19.webp",
+      "FS 17": "img/Lamborghini_Mach_VRT_FS_17.webp"
     }
   },
   {
@@ -7339,11 +7339,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lindner_Lintrac_90_FS_19.png",
+    "image": "img/Lindner_Lintrac_90_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lindner/lintrac90.xml",
     "images": {
-      "FS 19": "img/Lindner_Lintrac_90_FS_19.png",
-      "FS 17": "img/Lindner_Lintrac_90_FS_17.png"
+      "FS 19": "img/Lindner_Lintrac_90_FS_19.webp",
+      "FS 17": "img/Lindner_Lintrac_90_FS_17.webp"
     }
   },
   {
@@ -7362,10 +7362,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_Rodeo_FS_17.png",
+    "image": "img/Lizard_Pickup_Rodeo_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lizard/lizardPickupRodeo.xml",
     "images": {
-      "FS 17": "img/Lizard_Pickup_Rodeo_FS_17.png"
+      "FS 17": "img/Lizard_Pickup_Rodeo_FS_17.webp"
     }
   },
   {
@@ -7384,10 +7384,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_TT_FS_17.png",
+    "image": "img/Lizard_Pickup_TT_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/lizard/lizardPickupTT.xml",
     "images": {
-      "FS 17": "img/Lizard_Pickup_TT_FS_17.png"
+      "FS 17": "img/Lizard_Pickup_TT_FS_17.webp"
     }
   },
   {
@@ -7406,10 +7406,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/MAN_TGS_18480_FS_17.png",
+    "image": "img/MAN_TGS_18480_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/man/manTGS18480.xml",
     "images": {
-      "FS 17": "img/MAN_TGS_18480_FS_17.png"
+      "FS 17": "img/MAN_TGS_18480_FS_17.webp"
     }
   },
   {
@@ -7428,10 +7428,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MLT_840_FS_17.png",
+    "image": "img/Manitou_MLT_840_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/manitou/manitouMLT840.xml",
     "images": {
-      "FS 17": "img/Manitou_MLT_840_FS_17.png"
+      "FS 17": "img/Manitou_MLT_840_FS_17.webp"
     }
   },
   {
@@ -7451,11 +7451,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_5600_FS_19.png",
+    "image": "img/Massey_Ferguson_MF_5600_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/masseyFerguson/MF5600.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_MF_5600_FS_19.png",
-      "FS 17": "img/Massey_Ferguson_MF_5600_FS_17.png"
+      "FS 19": "img/Massey_Ferguson_MF_5600_FS_19.webp",
+      "FS 17": "img/Massey_Ferguson_MF_5600_FS_17.webp"
     }
   },
   {
@@ -7475,11 +7475,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_Activa_7347_S_FS_19.png",
+    "image": "img/Massey_Ferguson_MF_Activa_7347_S_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/masseyFerguson/MF7347Activa.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_MF_Activa_7347_S_FS_19.png",
-      "FS 17": "img/Massey_Ferguson_MF_Activa_7347_S_FS_17.png"
+      "FS 19": "img/Massey_Ferguson_MF_Activa_7347_S_FS_19.webp",
+      "FS 17": "img/Massey_Ferguson_MF_Activa_7347_S_FS_17.webp"
     }
   },
   {
@@ -7499,11 +7499,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_7700_FS_19.png",
+    "image": "img/Massey_Ferguson_MF_7700_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/masseyFerguson/MF7700.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_MF_7700_FS_19.png",
-      "FS 17": "img/Massey_Ferguson_MF_7700_FS_17.png"
+      "FS 19": "img/Massey_Ferguson_MF_7700_FS_19.webp",
+      "FS 17": "img/Massey_Ferguson_MF_7700_FS_17.webp"
     }
   },
   {
@@ -7523,11 +7523,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_8700_FS_19.png",
+    "image": "img/Massey_Ferguson_MF_8700_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/masseyFerguson/MF8700.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_MF_8700_FS_19.png",
-      "FS 17": "img/Massey_Ferguson_MF_8700_FS_17.png"
+      "FS 19": "img/Massey_Ferguson_MF_8700_FS_19.webp",
+      "FS 17": "img/Massey_Ferguson_MF_8700_FS_17.webp"
     }
   },
   {
@@ -7546,10 +7546,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_Delta_9380_FS_17.png",
+    "image": "img/Massey_Ferguson_MF_Delta_9380_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/masseyFerguson/MF9380Delta.xml",
     "images": {
-      "FS 17": "img/Massey_Ferguson_MF_Delta_9380_FS_17.png"
+      "FS 17": "img/Massey_Ferguson_MF_Delta_9380_FS_17.webp"
     }
   },
   {
@@ -7573,12 +7573,12 @@ const machines = [
       "FS 19: New Holland 8340",
       "FS 22: New Holland 8340"
     ],
-    "image": "img/New_Holland_8340_FS_22.png",
+    "image": "img/New_Holland_8340_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHolland8340.xml",
     "images": {
-      "FS 22": "img/New_Holland_8340_FS_22.png",
-      "FS 17": "img/New_Holland_8340_FS_17.png",
-      "FS 19": "img/New_Holland_8340_FS_19.png"
+      "FS 22": "img/New_Holland_8340_FS_22.webp",
+      "FS 17": "img/New_Holland_8340_FS_17.webp",
+      "FS 19": "img/New_Holland_8340_FS_19.webp"
     }
   },
   {
@@ -7597,10 +7597,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_FR850_FS_17.png",
+    "image": "img/New_Holland_FR850_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandFR850.xml",
     "images": {
-      "FS 17": "img/New_Holland_FR850_FS_17.png"
+      "FS 17": "img/New_Holland_FR850_FS_17.webp"
     }
   },
   {
@@ -7619,10 +7619,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T5_FS_17.png",
+    "image": "img/New_Holland_T5_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT5.xml",
     "images": {
-      "FS 17": "img/New_Holland_T5_FS_17.png"
+      "FS 17": "img/New_Holland_T5_FS_17.webp"
     }
   },
   {
@@ -7641,10 +7641,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T6_FS_17.png",
+    "image": "img/New_Holland_T6_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT6.xml",
     "images": {
-      "FS 17": "img/New_Holland_T6_FS_17.png"
+      "FS 17": "img/New_Holland_T6_FS_17.webp"
     }
   },
   {
@@ -7663,10 +7663,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T7_Heavy_Duty_FS_17.png",
+    "image": "img/New_Holland_T7_Heavy_Duty_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT7.xml",
     "images": {
-      "FS 17": "img/New_Holland_T7_Heavy_Duty_FS_17.png"
+      "FS 17": "img/New_Holland_T7_Heavy_Duty_FS_17.webp"
     }
   },
   {
@@ -7685,10 +7685,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T8_FS_17.png",
+    "image": "img/New_Holland_T8_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT8.xml",
     "images": {
-      "FS 17": "img/New_Holland_T8_FS_17.png"
+      "FS 17": "img/New_Holland_T8_FS_17.webp"
     }
   },
   {
@@ -7707,10 +7707,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T9_FS_17.png",
+    "image": "img/New_Holland_T9_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/newHollandT9.xml",
     "images": {
-      "FS 17": "img/New_Holland_T9_FS_17.png"
+      "FS 17": "img/New_Holland_T9_FS_17.webp"
     }
   },
   {
@@ -7732,11 +7732,11 @@ const machines = [
     "dlcTags": [
       "FS 19: New Holland SP400F"
     ],
-    "image": "img/New_Holland_SP400F_FS_19.png",
+    "image": "img/New_Holland_SP400F_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/newHolland/SP400F.xml",
     "images": {
-      "FS 19": "img/New_Holland_SP400F_FS_19.png",
-      "FS 17": "img/New_Holland_SP400F_FS_17.png"
+      "FS 19": "img/New_Holland_SP400F_FS_19.webp",
+      "FS 17": "img/New_Holland_SP400F_FS_17.webp"
     }
   },
   {
@@ -7755,10 +7755,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/SAME_Fortis_FS_17.png",
+    "image": "img/SAME_Fortis_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/same/sameFortis.xml",
     "images": {
-      "FS 17": "img/SAME_Fortis_FS_17.png"
+      "FS 17": "img/SAME_Fortis_FS_17.webp"
     }
   },
   {
@@ -7778,11 +7778,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Sampo_Rosenlew_HR46X_FS_19.png",
+    "image": "img/Sampo_Rosenlew_HR46X_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/sampoRosenlew/sampoRosenlewHR46.xml",
     "images": {
-      "FS 19": "img/Sampo_Rosenlew_HR46X_FS_19.png",
-      "FS 17": "img/Sampo_Rosenlew_HR46X_FS_17.png"
+      "FS 19": "img/Sampo_Rosenlew_HR46X_FS_19.webp",
+      "FS 17": "img/Sampo_Rosenlew_HR46X_FS_17.webp"
     }
   },
   {
@@ -7807,11 +7807,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Siloking SelfLine Compact 1612"
     ],
-    "image": "img/Siloking_SelfLine_Compact_1612_FS_19.png",
+    "image": "img/Siloking_SelfLine_Compact_1612_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/siloking/siloKingSelfLineCompact1612.xml",
     "images": {
-      "FS 19": "img/Siloking_SelfLine_Compact_1612_FS_19.png",
-      "FS 17": "img/Siloking_SelfLine_Compact_1612_FS_17.png"
+      "FS 19": "img/Siloking_SelfLine_Compact_1612_FS_19.webp",
+      "FS 17": "img/Siloking_SelfLine_Compact_1612_FS_17.webp"
     }
   },
   {
@@ -7830,10 +7830,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_Multi_FS_17.png",
+    "image": "img/Steyr_Multi_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/steyr/steyrMulti.xml",
     "images": {
-      "FS 17": "img/Steyr_Multi_FS_17.png"
+      "FS 17": "img/Steyr_Multi_FS_17.webp"
     }
   },
   {
@@ -7853,11 +7853,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_Terrus_CVT_FS_19.png",
+    "image": "img/Steyr_Terrus_CVT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/steyr/steyrTerrusCVT.xml",
     "images": {
-      "FS 19": "img/Steyr_Terrus_CVT_FS_19.png",
-      "FS 17": "img/Steyr_Terrus_CVT_FS_17.png"
+      "FS 19": "img/Steyr_Terrus_CVT_FS_19.webp",
+      "FS 17": "img/Steyr_Terrus_CVT_FS_17.webp"
     }
   },
   {
@@ -7881,7 +7881,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Valtra N Series"
     ],
-    "image": "img/Valtra_N_Series_FS_25.png",
+    "image": "img/Valtra_N_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steerable/valtra/valtraNSeries.xml",
     "mass": 5390,
     "attacherTypes": [
@@ -7890,10 +7890,10 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Valtra_N_Series_FS_25.png",
-      "FS 17": "img/Valtra_N_Series_FS_17.png",
-      "FS 19": "img/Valtra_N_Series_FS_19.png",
-      "FS 22": "img/Valtra_N_Series_FS_22.png"
+      "FS 25": "img/Valtra_N_Series_FS_25.webp",
+      "FS 17": "img/Valtra_N_Series_FS_17.webp",
+      "FS 19": "img/Valtra_N_Series_FS_19.webp",
+      "FS 22": "img/Valtra_N_Series_FS_22.webp"
     }
   },
   {
@@ -7913,11 +7913,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Valtra_S_Series_FS_19.png",
+    "image": "img/Valtra_S_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steerable/valtra/valtraSSeries.xml",
     "images": {
-      "FS 19": "img/Valtra_S_Series_FS_19.png",
-      "FS 17": "img/Valtra_S_Series_FS_17.png"
+      "FS 19": "img/Valtra_S_Series_FS_19.webp",
+      "FS 17": "img/Valtra_S_Series_FS_17.webp"
     }
   },
   {
@@ -7939,7 +7939,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Valtra_T_Series_FS_25.png",
+    "image": "img/Valtra_T_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steerable/valtra/valtraTSeries.xml",
     "mass": 5825,
     "attacherTypes": [
@@ -7948,10 +7948,10 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Valtra_T_Series_FS_25.png",
-      "FS 17": "img/Valtra_T_Series_FS_17.png",
-      "FS 19": "img/Valtra_T_Series_FS_19.png",
-      "FS 22": "img/Valtra_T_Series_FS_22.png"
+      "FS 25": "img/Valtra_T_Series_FS_25.webp",
+      "FS 17": "img/Valtra_T_Series_FS_17.webp",
+      "FS 19": "img/Valtra_T_Series_FS_19.webp",
+      "FS 22": "img/Valtra_T_Series_FS_22.webp"
     }
   },
   {
@@ -7970,10 +7970,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_Forterra_HD_FS_17.png",
+    "image": "img/Zetor_Forterra_HD_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/steerable/zetor/zetorForterraHD.xml",
     "images": {
-      "FS 17": "img/Zetor_Forterra_HD_FS_17.png"
+      "FS 17": "img/Zetor_Forterra_HD_FS_17.webp"
     }
   },
   {
@@ -7995,7 +7995,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agco_1100_FS_25.png",
+    "image": "img/Agco_1100_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/agco/agco1100.xml",
     "mass": 1100,
     "attacherTypes": [
@@ -8003,10 +8003,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Agco_1100_FS_25.png",
-      "FS 17": "img/Agco_1100_FS_17.png",
-      "FS 19": "img/Agco_1100_FS_19.png",
-      "FS 22": "img/Agco_1100_FS_22.png"
+      "FS 25": "img/Agco_1100_FS_25.webp",
+      "FS 17": "img/Agco_1100_FS_17.webp",
+      "FS 19": "img/Agco_1100_FS_19.webp",
+      "FS 22": "img/Agco_1100_FS_22.webp"
     }
   },
   {
@@ -8028,7 +8028,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agco_1500_FS_25.png",
+    "image": "img/Agco_1500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/agco/agco1500.xml",
     "mass": 1500,
     "attacherTypes": [
@@ -8036,10 +8036,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Agco_1500_FS_25.png",
-      "FS 17": "img/Agco_1500_FS_17.png",
-      "FS 19": "img/Agco_1500_FS_19.png",
-      "FS 22": "img/Agco_1500_FS_22.png"
+      "FS 25": "img/Agco_1500_FS_25.webp",
+      "FS 17": "img/Agco_1500_FS_17.webp",
+      "FS 19": "img/Agco_1500_FS_19.webp",
+      "FS 22": "img/Agco_1500_FS_22.webp"
     }
   },
   {
@@ -8061,7 +8061,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agco_2300_FS_25.png",
+    "image": "img/Agco_2300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/agco/agco2300.xml",
     "mass": 2300,
     "attacherTypes": [
@@ -8069,10 +8069,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Agco_2300_FS_25.png",
-      "FS 17": "img/Agco_2300_FS_17.png",
-      "FS 19": "img/Agco_2300_FS_19.png",
-      "FS 22": "img/Agco_2300_FS_22.png"
+      "FS 25": "img/Agco_2300_FS_25.webp",
+      "FS 17": "img/Agco_2300_FS_17.webp",
+      "FS 19": "img/Agco_2300_FS_19.webp",
+      "FS 22": "img/Agco_2300_FS_22.webp"
     }
   },
   {
@@ -8094,7 +8094,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agco_650_FS_25.png",
+    "image": "img/Agco_650_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/agco/agco650.xml",
     "mass": 650,
     "attacherTypes": [
@@ -8102,10 +8102,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Agco_650_FS_25.png",
-      "FS 17": "img/Agco_650_FS_17.png",
-      "FS 19": "img/Agco_650_FS_19.png",
-      "FS 22": "img/Agco_650_FS_22.png"
+      "FS 25": "img/Agco_650_FS_25.webp",
+      "FS 17": "img/Agco_650_FS_17.webp",
+      "FS 19": "img/Agco_650_FS_19.webp",
+      "FS 22": "img/Agco_650_FS_22.webp"
     }
   },
   {
@@ -8125,11 +8125,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Catros_6002-2_FS_19.png",
+    "image": "img/Amazone_Catros_6002-2_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneCatros6002.xml",
     "images": {
-      "FS 19": "img/Amazone_Catros_6002-2_FS_19.png",
-      "FS 17": "img/Amazone_Catros_6002-2_FS_17.png"
+      "FS 19": "img/Amazone_Catros_6002-2_FS_19.webp",
+      "FS 17": "img/Amazone_Catros_6002-2_FS_17.webp"
     }
   },
   {
@@ -8149,11 +8149,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Condor_15001_FS_19.png",
+    "image": "img/Amazone_Condor_15001_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneCondor15001.xml",
     "images": {
-      "FS 19": "img/Amazone_Condor_15001_FS_19.png",
-      "FS 17": "img/Amazone_Condor_15001_FS_17.png"
+      "FS 19": "img/Amazone_Condor_15001_FS_19.webp",
+      "FS 17": "img/Amazone_Condor_15001_FS_17.webp"
     }
   },
   {
@@ -8173,11 +8173,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_ED_3000-C_FS_19.png",
+    "image": "img/Amazone_ED_3000-C_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneED3000.xml",
     "images": {
-      "FS 19": "img/Amazone_ED_3000-C_FS_19.png",
-      "FS 17": "img/Amazone_ED_3000-C_FS_17.png"
+      "FS 19": "img/Amazone_ED_3000-C_FS_19.webp",
+      "FS 17": "img/Amazone_ED_3000-C_FS_17.webp"
     }
   },
   {
@@ -8196,10 +8196,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_UF_1201_FS_17.png",
+    "image": "img/Amazone_UF_1201_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/amazone/amazoneUF1201.xml",
     "images": {
-      "FS 17": "img/Amazone_UF_1201_FS_17.png"
+      "FS 17": "img/Amazone_UF_1201_FS_17.webp"
     }
   },
   {
@@ -8221,11 +8221,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Bredal F2WS4000"
     ],
-    "image": "img/Bredal_F2WS_4000_FS_19.png",
+    "image": "img/Bredal_F2WS_4000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/bredal/F2WS4000.xml",
     "images": {
-      "FS 19": "img/Bredal_F2WS_4000_FS_19.png",
-      "FS 17": "img/Bredal_F2WS_4000_FS_17.png"
+      "FS 19": "img/Bredal_F2WS_4000_FS_19.webp",
+      "FS 17": "img/Bredal_F2WS_4000_FS_17.webp"
     }
   },
   {
@@ -8247,7 +8247,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Damcon_PL-75_FS_25.png",
+    "image": "img/Damcon_PL-75_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/damcon/damconPL75.xml",
     "mass": 1420,
     "fillTypes": [
@@ -8258,10 +8258,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Damcon_PL-75_FS_25.png",
-      "FS 17": "img/Damcon_PL-75_FS_17.png",
-      "FS 19": "img/Damcon_PL-75_FS_19.png",
-      "FS 22": "img/Damcon_PL-75_FS_22.png"
+      "FS 25": "img/Damcon_PL-75_FS_25.webp",
+      "FS 17": "img/Damcon_PL-75_FS_17.webp",
+      "FS 19": "img/Damcon_PL-75_FS_19.webp",
+      "FS 22": "img/Damcon_PL-75_FS_22.webp"
     }
   },
   {
@@ -8284,12 +8284,12 @@ const machines = [
     "dlcTags": [
       "FS 22: DFM Tools"
     ],
-    "image": "img/DFM_CFB-16_FS_22.png",
+    "image": "img/DFM_CFB-16_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/DFM/CFB16.xml",
     "images": {
-      "FS 22": "img/DFM_CFB-16_FS_22.png",
-      "FS 17": "img/DFM_CFB-16_FS_17.png",
-      "FS 19": "img/DFM_CFB-16_FS_19.png"
+      "FS 22": "img/DFM_CFB-16_FS_22.webp",
+      "FS 17": "img/DFM_CFB-16_FS_17.webp",
+      "FS 19": "img/DFM_CFB-16_FS_19.webp"
     }
   },
   {
@@ -8312,12 +8312,12 @@ const machines = [
     "dlcTags": [
       "FS 22: DFM Tools"
     ],
-    "image": "img/DFM_RT3000_FS_22.png",
+    "image": "img/DFM_RT3000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/DFM/RT3000.xml",
     "images": {
-      "FS 22": "img/DFM_RT3000_FS_22.png",
-      "FS 17": "img/DFM_RT3000_FS_17.png",
-      "FS 19": "img/DFM_RT3000_FS_19.png"
+      "FS 22": "img/DFM_RT3000_FS_22.webp",
+      "FS 17": "img/DFM_RT3000_FS_17.webp",
+      "FS 19": "img/DFM_RT3000_FS_19.webp"
     }
   },
   {
@@ -8336,10 +8336,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/DFM_TG84_FS_17.png",
+    "image": "img/DFM_TG84_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/DFM/TG84.xml",
     "images": {
-      "FS 17": "img/DFM_TG84_FS_17.png"
+      "FS 17": "img/DFM_TG84_FS_17.webp"
     }
   },
   {
@@ -8362,12 +8362,12 @@ const machines = [
     "dlcTags": [
       "FS 22: DFM Tools"
     ],
-    "image": "img/DFM_TR3200_FS_22.png",
+    "image": "img/DFM_TR3200_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/DFM/TR3200.xml",
     "images": {
-      "FS 22": "img/DFM_TR3200_FS_22.png",
-      "FS 17": "img/DFM_TR3200_FS_17.png",
-      "FS 19": "img/DFM_TR3200_FS_19.png"
+      "FS 22": "img/DFM_TR3200_FS_22.webp",
+      "FS 17": "img/DFM_TR3200_FS_17.webp",
+      "FS 19": "img/DFM_TR3200_FS_19.webp"
     }
   },
   {
@@ -8387,11 +8387,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_Aerostar-Rotation_1200_FS_19.png",
+    "image": "img/Einböck_Aerostar-Rotation_1200_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/einboeck/einboeckRotation1200.xml",
     "images": {
-      "FS 19": "img/Einböck_Aerostar-Rotation_1200_FS_19.png",
-      "FS 17": "img/Einböck_Aerostar-Rotation_1200_FS_17.png"
+      "FS 19": "img/Einböck_Aerostar-Rotation_1200_FS_19.webp",
+      "FS 17": "img/Einböck_Aerostar-Rotation_1200_FS_17.webp"
     }
   },
   {
@@ -8412,7 +8412,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_PNEUMATICSTAR_900_FS_22.png",
+    "image": "img/Einböck_PNEUMATICSTAR_900_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/einboeck/pneumaticstar900.xml",
     "mass": 980,
     "fillTypes": [
@@ -8425,9 +8425,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Einböck_PNEUMATICSTAR_900_FS_22.png",
-      "FS 17": "img/Einböck_Pneumaticstar_900_FS_17.png",
-      "FS 19": "img/Einböck_Pneumaticstar_900_FS_19.png"
+      "FS 22": "img/Einböck_PNEUMATICSTAR_900_FS_22.webp",
+      "FS 17": "img/Einböck_Pneumaticstar_900_FS_17.webp",
+      "FS 19": "img/Einböck_Pneumaticstar_900_FS_19.webp"
     }
   },
   {
@@ -8449,11 +8449,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Great Plains GP3P1006NT"
     ],
-    "image": "img/Great_Plains_3P1006NT_FS_19.png",
+    "image": "img/Great_Plains_3P1006NT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/greatPlains/gp3P1006NT.xml",
     "images": {
-      "FS 19": "img/Great_Plains_3P1006NT_FS_19.png",
-      "FS 17": "img/Great_Plains_3P1006NT_FS_17.png"
+      "FS 19": "img/Great_Plains_3P1006NT_FS_19.webp",
+      "FS 17": "img/Great_Plains_3P1006NT_FS_17.webp"
     }
   },
   {
@@ -8475,7 +8475,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_GL_860_Compacta_FS_25.png",
+    "image": "img/Grimme_GL_860_Compacta_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeGL860.xml",
     "mass": 6690,
     "fillTypes": [
@@ -8486,10 +8486,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Grimme_GL_860_Compacta_FS_25.png",
-      "FS 17": "img/Grimme_GL_860_Compacta_FS_17.png",
-      "FS 19": "img/Grimme_GL_860_Compacta_FS_19.png",
-      "FS 22": "img/Grimme_GL_860_Compacta_FS_22.png"
+      "FS 25": "img/Grimme_GL_860_Compacta_FS_25.webp",
+      "FS 17": "img/Grimme_GL_860_Compacta_FS_17.webp",
+      "FS 19": "img/Grimme_GL_860_Compacta_FS_19.webp",
+      "FS 22": "img/Grimme_GL_860_Compacta_FS_22.webp"
     }
   },
   {
@@ -8511,7 +8511,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_RH_24-60_FS_25.png",
+    "image": "img/Grimme_RH_24-60_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeRH2460.xml",
     "mass": 1500,
     "fillTypes": [
@@ -8522,10 +8522,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Grimme_RH_24-60_FS_25.png",
-      "FS 17": "img/Grimme_RH_24-60_FS_17.png",
-      "FS 19": "img/Grimme_RH_24-60_FS_19.png",
-      "FS 22": "img/Grimme_RH_24-60_FS_22.png"
+      "FS 25": "img/Grimme_RH_24-60_FS_25.webp",
+      "FS 17": "img/Grimme_RH_24-60_FS_17.webp",
+      "FS 19": "img/Grimme_RH_24-60_FS_19.webp",
+      "FS 22": "img/Grimme_RH_24-60_FS_22.webp"
     }
   },
   {
@@ -8547,7 +8547,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_SL_80-22_Quantum_FS_25.png",
+    "image": "img/Grimme_SL_80-22_Quantum_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeSL8022.xml",
     "mass": 8200,
     "fillTypes": [
@@ -8558,10 +8558,10 @@ const machines = [
       "conveyor"
     ],
     "images": {
-      "FS 25": "img/Grimme_SL_80-22_Quantum_FS_25.png",
-      "FS 17": "img/Grimme_SL_80-22_Quantum_FS_17.png",
-      "FS 19": "img/Grimme_SL_80-22_Quantum_FS_19.png",
-      "FS 22": "img/Grimme_SL_80-22_Quantum_FS_22.png"
+      "FS 25": "img/Grimme_SL_80-22_Quantum_FS_25.webp",
+      "FS 17": "img/Grimme_SL_80-22_Quantum_FS_17.webp",
+      "FS 19": "img/Grimme_SL_80-22_Quantum_FS_19.webp",
+      "FS 22": "img/Grimme_SL_80-22_Quantum_FS_22.webp"
     }
   },
   {
@@ -8581,11 +8581,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_TC_80-16_FS_19.png",
+    "image": "img/Grimme_TC_80-16_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/grimme/grimmeTC8016.xml",
     "images": {
-      "FS 19": "img/Grimme_TC_80-16_FS_19.png",
-      "FS 17": "img/Grimme_TC_80-16_FS_17.png"
+      "FS 19": "img/Grimme_TC_80-16_FS_19.webp",
+      "FS 17": "img/Grimme_TC_80-16_FS_17.webp"
     }
   },
   {
@@ -8607,7 +8607,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Holaras_MES_400_FS_25.png",
+    "image": "img/Holaras_MES_400_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/holaras/holarasMES400.xml",
     "mass": 1350,
     "fillTypes": [
@@ -8619,10 +8619,10 @@ const machines = [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/Holaras_MES_400_FS_25.png",
-      "FS 17": "img/Holaras_MES_400_FS_17.png",
-      "FS 19": "img/Holaras_MES_400_FS_19.png",
-      "FS 22": "img/Holaras_MES_400_FS_22.png"
+      "FS 25": "img/Holaras_MES_400_FS_25.webp",
+      "FS 17": "img/Holaras_MES_400_FS_17.webp",
+      "FS 19": "img/Holaras_MES_400_FS_19.webp",
+      "FS 22": "img/Holaras_MES_400_FS_22.webp"
     }
   },
   {
@@ -8643,7 +8643,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Holaras_MES_500_FS_22.png",
+    "image": "img/Holaras_MES_500_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/holaras/holarasMES500.xml",
     "mass": 1600,
     "fillTypes": [
@@ -8654,9 +8654,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Holaras_MES_500_FS_22.png",
-      "FS 17": "img/Holaras_MES_500_FS_17.png",
-      "FS 19": "img/Holaras_MES_500_FS_19.png"
+      "FS 22": "img/Holaras_MES_500_FS_22.webp",
+      "FS 17": "img/Holaras_MES_500_FS_17.webp",
+      "FS 19": "img/Holaras_MES_500_FS_19.webp"
     }
   },
   {
@@ -8676,11 +8676,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Pronto_9_DC_FS_19.png",
+    "image": "img/Horsch_Pronto_9_DC_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschPronto9DC.xml",
     "images": {
-      "FS 19": "img/Horsch_Pronto_9_DC_FS_19.png",
-      "FS 17": "img/Horsch_Pronto_9_DC_FS_17.png"
+      "FS 19": "img/Horsch_Pronto_9_DC_FS_19.webp",
+      "FS 17": "img/Horsch_Pronto_9_DC_FS_17.webp"
     }
   },
   {
@@ -8699,10 +8699,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Terrano_4_FX_FS_17.png",
+    "image": "img/Horsch_Terrano_4_FX_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/horsch/horschTerrano4FX.xml",
     "images": {
-      "FS 17": "img/Horsch_Terrano_4_FX_FS_17.png"
+      "FS 17": "img/Horsch_Terrano_4_FX_FS_17.webp"
     }
   },
   {
@@ -8721,10 +8721,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/JCB_jcbStumpCutter_FS_17.png",
+    "image": "img/JCB_jcbStumpCutter_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/jcb/jcbStumpCutter.xml",
     "images": {
-      "FS 17": "img/JCB_jcbStumpCutter_FS_17.png"
+      "FS 17": "img/JCB_jcbStumpCutter_FS_17.webp"
     }
   },
   {
@@ -8746,11 +8746,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Köckerling Allrounder"
     ],
-    "image": "img/Köckerling_Allrounder_FS_19.png",
+    "image": "img/Köckerling_Allrounder_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/koeckerling/koeckerlingAllrounder.xml",
     "images": {
-      "FS 19": "img/Köckerling_Allrounder_FS_19.png",
-      "FS 17": "img/Köckerling_Allrounder_FS_17.png"
+      "FS 19": "img/Köckerling_Allrounder_FS_19.webp",
+      "FS 17": "img/Köckerling_Allrounder_FS_17.webp"
     }
   },
   {
@@ -8770,11 +8770,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_CULTIMER_L_300_FS_19.png",
+    "image": "img/Kuhn_CULTIMER_L_300_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnCultimerL300.xml",
     "images": {
-      "FS 19": "img/Kuhn_CULTIMER_L_300_FS_19.png",
-      "FS 17": "img/Kuhn_CULTIMER_L_300_FS_17.png"
+      "FS 19": "img/Kuhn_CULTIMER_L_300_FS_19.webp",
+      "FS 17": "img/Kuhn_CULTIMER_L_300_FS_17.webp"
     }
   },
   {
@@ -8794,11 +8794,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GA_9531_FS_19.png",
+    "image": "img/Kuhn_GA_9531_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnGA9531.xml",
     "images": {
-      "FS 19": "img/Kuhn_GA_9531_FS_19.png",
-      "FS 17": "img/Kuhn_GA_9531_FS_17.png"
+      "FS 19": "img/Kuhn_GA_9531_FS_19.webp",
+      "FS 17": "img/Kuhn_GA_9531_FS_17.webp"
     }
   },
   {
@@ -8820,11 +8820,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Kuhn VariMaster 153"
     ],
-    "image": "img/Kuhn_VARI-MASTER_153_FS_19.png",
+    "image": "img/Kuhn_VARI-MASTER_153_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/kuhn/kuhnVariMaster153.xml",
     "images": {
-      "FS 19": "img/Kuhn_VARI-MASTER_153_FS_19.png",
-      "FS 17": "img/Kuhn_VARI-MASTER_153_FS_17.png"
+      "FS 19": "img/Kuhn_VARI-MASTER_153_FS_19.webp",
+      "FS 17": "img/Kuhn_VARI-MASTER_153_FS_17.webp"
     }
   },
   {
@@ -8843,10 +8843,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Kverneland_Accord_DL_FS_17.png",
+    "image": "img/Kverneland_Accord_DL_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/kverneland/kvernelandAccordDL.xml",
     "images": {
-      "FS 17": "img/Kverneland_Accord_DL_FS_17.png"
+      "FS 17": "img/Kverneland_Accord_DL_FS_17.webp"
     }
   },
   {
@@ -8866,11 +8866,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lely_Hibiscus_1515_CD_Profi_FS_19.png",
+    "image": "img/Lely_Hibiscus_1515_CD_Profi_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/lely/lelyHibiscus1515CdProf.xml",
     "images": {
-      "FS 19": "img/Lely_Hibiscus_1515_CD_Profi_FS_19.png",
-      "FS 17": "img/Lely_Hibiscus_1515_CD_Profi_FS_17.png"
+      "FS 19": "img/Lely_Hibiscus_1515_CD_Profi_FS_19.webp",
+      "FS 17": "img/Lely_Hibiscus_1515_CD_Profi_FS_17.webp"
     }
   },
   {
@@ -8889,10 +8889,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lely_Lotus_1250_Profi_FS_17.png",
+    "image": "img/Lely_Lotus_1250_Profi_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/lely/lelyLotus1250.xml",
     "images": {
-      "FS 17": "img/Lely_Lotus_1250_Profi_FS_17.png"
+      "FS 17": "img/Lely_Lotus_1250_Profi_FS_17.webp"
     }
   },
   {
@@ -8914,11 +8914,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Splendimo 320 FC"
     ],
-    "image": "img/Lely_Splendimo_320_FC_FS_19.png",
+    "image": "img/Lely_Splendimo_320_FC_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/lely/lelySplendimo320FC.xml",
     "images": {
-      "FS 19": "img/Lely_Splendimo_320_FC_FS_19.png",
-      "FS 17": "img/Lely_Splendimo_320_FC_FS_17.png"
+      "FS 19": "img/Lely_Splendimo_320_FC_FS_19.webp",
+      "FS 17": "img/Lely_Splendimo_320_FC_FS_17.webp"
     }
   },
   {
@@ -8940,11 +8940,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Splendimo 900 MC"
     ],
-    "image": "img/Lely_Splendimo_900_MC_FS_19.png",
+    "image": "img/Lely_Splendimo_900_MC_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/lely/lelySplendimo900MC.xml",
     "images": {
-      "FS 19": "img/Lely_Splendimo_900_MC_FS_19.png",
-      "FS 17": "img/Lely_Splendimo_900_MC_FS_17.png"
+      "FS 19": "img/Lely_Splendimo_900_MC_FS_19.webp",
+      "FS 17": "img/Lely_Splendimo_900_MC_FS_17.webp"
     }
   },
   {
@@ -8963,10 +8963,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Gigant_10_FS_17.png",
+    "image": "img/Lemken_Gigant_10_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/lemken/lemkenHeliodorGigant101200.xml",
     "images": {
-      "FS 17": "img/Lemken_Gigant_10_FS_17.png"
+      "FS 17": "img/Lemken_Gigant_10_FS_17.webp"
     }
   },
   {
@@ -8988,7 +8988,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Solitair_12_FS_25.png",
+    "image": "img/Lemken_Solitair_12_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/lemken/lemkenSolitair12.xml",
     "mass": 4770,
     "fillTypes": [
@@ -9000,10 +9000,10 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Lemken_Solitair_12_FS_25.png",
-      "FS 17": "img/Lemken_Solitair_12_FS_17.png",
-      "FS 19": "img/Lemken_Solitair_12_FS_19.png",
-      "FS 22": "img/Lemken_Solitair_12_FS_22.png"
+      "FS 25": "img/Lemken_Solitair_12_FS_25.webp",
+      "FS 17": "img/Lemken_Solitair_12_FS_17.webp",
+      "FS 19": "img/Lemken_Solitair_12_FS_19.webp",
+      "FS 22": "img/Lemken_Solitair_12_FS_22.webp"
     }
   },
   {
@@ -9022,10 +9022,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Titan_11_FS_17.png",
+    "image": "img/Lemken_Titan_11_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/lemken/lemkenTitan11.xml",
     "images": {
-      "FS 17": "img/Lemken_Titan_11_FS_17.png"
+      "FS 17": "img/Lemken_Titan_11_FS_17.webp"
     }
   },
   {
@@ -9047,7 +9047,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_S-710_FS_25.png",
+    "image": "img/Lizard_S-710_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/lizard/lizardBeltSystem.xml",
     "mass": 500,
     "fillTypes": [
@@ -9058,10 +9058,10 @@ const machines = [
       "conveyor"
     ],
     "images": {
-      "FS 25": "img/Lizard_S-710_FS_25.png",
-      "FS 17": "img/Lizard_S-710_FS_17.png",
-      "FS 19": "img/Lizard_S-710_FS_19.png",
-      "FS 22": "img/Lizard_S-710_FS_22.png"
+      "FS 25": "img/Lizard_S-710_FS_25.webp",
+      "FS 17": "img/Lizard_S-710_FS_17.webp",
+      "FS 19": "img/Lizard_S-710_FS_19.webp",
+      "FS 22": "img/Lizard_S-710_FS_22.webp"
     }
   },
   {
@@ -9080,10 +9080,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_R_5000_FS_17.png",
+    "image": "img/Lizard_R_5000_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/lizard/lizardR5000.xml",
     "images": {
-      "FS 17": "img/Lizard_R_5000_FS_17.png"
+      "FS 17": "img/Lizard_R_5000_FS_17.webp"
     }
   },
   {
@@ -9103,11 +9103,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_lizardSilageFork_FS_19.png",
+    "image": "img/Lizard_lizardSilageFork_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/lizard/lizardSilageFork.xml",
     "images": {
-      "FS 19": "img/Lizard_lizardSilageFork_FS_19.png",
-      "FS 17": "img/Lizard_lizardSilageFork_FS_17.png"
+      "FS 19": "img/Lizard_lizardSilageFork_FS_19.webp",
+      "FS 17": "img/Lizard_lizardSilageFork_FS_17.webp"
     }
   },
   {
@@ -9126,10 +9126,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_550_FS_17.png",
+    "image": "img/Lizard_550_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/tools/lizard/lizardWeight550.xml",
     "images": {
-      "FS 17": "img/Lizard_550_FS_17.png"
+      "FS 17": "img/Lizard_550_FS_17.webp"
     }
   },
   {
@@ -9151,17 +9151,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerBaleFork_FS_25.png",
+    "image": "img/Magsi_telehandlerBaleFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerBaleFork.xml",
     "mass": 250,
     "attacherTypes": [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerBaleFork_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerBaleFork_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerBaleFork_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerBaleFork_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerBaleFork_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerBaleFork_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerBaleFork_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerBaleFork_FS_22.webp"
     }
   },
   {
@@ -9183,17 +9183,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerBaleGrab_FS_25.png",
+    "image": "img/Magsi_telehandlerBaleGrab_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerBaleGrab.xml",
     "mass": 300,
     "attacherTypes": [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerBaleGrab_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerBaleGrab_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerBaleGrab_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerBaleGrab_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerBaleGrab_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerBaleGrab_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerBaleGrab_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerBaleGrab_FS_22.webp"
     }
   },
   {
@@ -9215,17 +9215,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerFork_FS_25.png",
+    "image": "img/Magsi_telehandlerFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerFork.xml",
     "mass": 250,
     "attacherTypes": [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerFork_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerFork_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerFork_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerFork_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerFork_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerFork_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerFork_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerFork_FS_22.webp"
     }
   },
   {
@@ -9247,17 +9247,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerLogFork_FS_25.png",
+    "image": "img/Magsi_telehandlerLogFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerLogFork.xml",
     "mass": 590,
     "attacherTypes": [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerLogFork_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerLogFork_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerLogFork_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerLogFork_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerLogFork_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerLogFork_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerLogFork_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerLogFork_FS_22.webp"
     }
   },
   {
@@ -9279,7 +9279,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerManureFork_FS_25.png",
+    "image": "img/Magsi_telehandlerManureFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerManureFork.xml",
     "mass": 620,
     "fillTypes": [
@@ -9289,10 +9289,10 @@ const machines = [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerManureFork_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerManureFork_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerManureFork_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerManureFork_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerManureFork_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerManureFork_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerManureFork_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerManureFork_FS_22.webp"
     }
   },
   {
@@ -9314,7 +9314,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_telehandlerShovel_FS_25.png",
+    "image": "img/Magsi_telehandlerShovel_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/telehandlerShovel.xml",
     "mass": 600,
     "fillTypes": [
@@ -9324,10 +9324,10 @@ const machines = [
       "telehandler"
     ],
     "images": {
-      "FS 25": "img/Magsi_telehandlerShovel_FS_25.png",
-      "FS 17": "img/Magsi_telehandlerShovel_FS_17.png",
-      "FS 19": "img/Magsi_telehandlerShovel_FS_19.png",
-      "FS 22": "img/Magsi_telehandlerShovel_FS_22.png"
+      "FS 25": "img/Magsi_telehandlerShovel_FS_25.webp",
+      "FS 17": "img/Magsi_telehandlerShovel_FS_17.webp",
+      "FS 19": "img/Magsi_telehandlerShovel_FS_19.webp",
+      "FS 22": "img/Magsi_telehandlerShovel_FS_22.webp"
     }
   },
   {
@@ -9349,17 +9349,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_wheelLoaderFork_FS_25.png",
+    "image": "img/Magsi_wheelLoaderFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/wheelLoaderFork.xml",
     "mass": 300,
     "attacherTypes": [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/Magsi_wheelLoaderFork_FS_25.png",
-      "FS 17": "img/Magsi_wheelLoaderFork_FS_17.png",
-      "FS 19": "img/Magsi_wheelLoaderFork_FS_19.png",
-      "FS 22": "img/Magsi_wheelLoaderFork_FS_22.png"
+      "FS 25": "img/Magsi_wheelLoaderFork_FS_25.webp",
+      "FS 17": "img/Magsi_wheelLoaderFork_FS_17.webp",
+      "FS 19": "img/Magsi_wheelLoaderFork_FS_19.webp",
+      "FS 22": "img/Magsi_wheelLoaderFork_FS_22.webp"
     }
   },
   {
@@ -9381,17 +9381,17 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_wheelLoaderLogFork_FS_25.png",
+    "image": "img/Magsi_wheelLoaderLogFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/wheelLoaderLogFork.xml",
     "mass": 850,
     "attacherTypes": [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/Magsi_wheelLoaderLogFork_FS_25.png",
-      "FS 17": "img/Magsi_wheelLoaderLogFork_FS_17.png",
-      "FS 19": "img/Magsi_wheelLoaderLogFork_FS_19.png",
-      "FS 22": "img/Magsi_wheelLoaderLogFork_FS_22.png"
+      "FS 25": "img/Magsi_wheelLoaderLogFork_FS_25.webp",
+      "FS 17": "img/Magsi_wheelLoaderLogFork_FS_17.webp",
+      "FS 19": "img/Magsi_wheelLoaderLogFork_FS_19.webp",
+      "FS 22": "img/Magsi_wheelLoaderLogFork_FS_22.webp"
     }
   },
   {
@@ -9412,7 +9412,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Magsi_wheelLoaderShovel_FS_22.png",
+    "image": "img/Magsi_wheelLoaderShovel_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/magsi/wheelLoaderShovel.xml",
     "mass": 1500,
     "fillTypes": [
@@ -9422,9 +9422,9 @@ const machines = [
       "wheelLoader"
     ],
     "images": {
-      "FS 22": "img/Magsi_wheelLoaderShovel_FS_22.png",
-      "FS 17": "img/Magsi_wheelLoaderShovel_FS_17.png",
-      "FS 19": "img/Magsi_wheelLoaderShovel_FS_19.png"
+      "FS 22": "img/Magsi_wheelLoaderShovel_FS_22.webp",
+      "FS 17": "img/Magsi_wheelLoaderShovel_FS_17.webp",
+      "FS 19": "img/Magsi_wheelLoaderShovel_FS_19.webp"
     }
   },
   {
@@ -9447,12 +9447,12 @@ const machines = [
     "dlcTags": [
       "FS 22: New Holland Discbine 313"
     ],
-    "image": "img/New_Holland_Discbine_313_FS_22.png",
+    "image": "img/New_Holland_Discbine_313_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/newHolland/newHollandDiscbine313.xml",
     "images": {
-      "FS 22": "img/New_Holland_Discbine_313_FS_22.png",
-      "FS 17": "img/New_Holland_Discbine_313_FS_17.png",
-      "FS 19": "img/New_Holland_Discbine_313_FS_19.png"
+      "FS 22": "img/New_Holland_Discbine_313_FS_22.webp",
+      "FS 17": "img/New_Holland_Discbine_313_FS_17.webp",
+      "FS 19": "img/New_Holland_Discbine_313_FS_19.webp"
     }
   },
   {
@@ -9472,11 +9472,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_NOVACAT_301_ED_FS_19.png",
+    "image": "img/Pöttinger_NOVACAT_301_ED_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerNovaCat301.xml",
     "images": {
-      "FS 19": "img/Pöttinger_NOVACAT_301_ED_FS_19.png",
-      "FS 17": "img/Pöttinger_NOVACAT_301_ED_FS_17.png"
+      "FS 19": "img/Pöttinger_NOVACAT_301_ED_FS_19.webp",
+      "FS 17": "img/Pöttinger_NOVACAT_301_ED_FS_17.webp"
     }
   },
   {
@@ -9496,11 +9496,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_NOVACAT_X8_ED_FS_19.png",
+    "image": "img/Pöttinger_NOVACAT_X8_ED_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerNovaCatX8.xml",
     "images": {
-      "FS 19": "img/Pöttinger_NOVACAT_X8_ED_FS_19.png",
-      "FS 17": "img/Pöttinger_NOVACAT_X8_ED_FS_17.png"
+      "FS 19": "img/Pöttinger_NOVACAT_X8_ED_FS_19.webp",
+      "FS 17": "img/Pöttinger_NOVACAT_X8_ED_FS_17.webp"
     }
   },
   {
@@ -9520,11 +9520,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_TOP_462_FS_19.png",
+    "image": "img/Pöttinger_TOP_462_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/poettinger/poettingerTop462.xml",
     "images": {
-      "FS 19": "img/Pöttinger_TOP_462_FS_19.png",
-      "FS 17": "img/Pöttinger_TOP_462_FS_17.png"
+      "FS 19": "img/Pöttinger_TOP_462_FS_19.webp",
+      "FS 17": "img/Pöttinger_TOP_462_FS_17.webp"
     }
   },
   {
@@ -9544,11 +9544,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Salford_4204_FS_19.png",
+    "image": "img/Salford_4204_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/salford/salford4204.xml",
     "images": {
-      "FS 19": "img/Salford_4204_FS_19.png",
-      "FS 17": "img/Salford_4204_FS_17.png"
+      "FS 19": "img/Salford_4204_FS_19.webp",
+      "FS 17": "img/Salford_4204_FS_17.webp"
     }
   },
   {
@@ -9571,12 +9571,12 @@ const machines = [
     "dlcTags": [
       "FS 22: Salford 8312"
     ],
-    "image": "img/Salford_8312_FS_22.png",
+    "image": "img/Salford_8312_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/salford/salford8312.xml",
     "images": {
-      "FS 22": "img/Salford_8312_FS_22.png",
-      "FS 17": "img/Salford_8312_FS_17.png",
-      "FS 19": "img/Salford_8312_FS_19.png"
+      "FS 22": "img/Salford_8312_FS_22.webp",
+      "FS 17": "img/Salford_8312_FS_17.webp",
+      "FS 19": "img/Salford_8312_FS_19.webp"
     }
   },
   {
@@ -9599,11 +9599,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stoll_FZ_60_FS_19.png",
+    "image": "img/Stoll_FZ_60_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/stoll/stollFrontLoaderFZ60.xml",
     "images": {
-      "FS 19": "img/Stoll_FZ_60_FS_19.png",
-      "FS 17": "img/Stoll_FZ_60_FS_17.png"
+      "FS 19": "img/Stoll_FZ_60_FS_19.webp",
+      "FS 17": "img/Stoll_FZ_60_FS_17.webp"
     }
   },
   {
@@ -9623,11 +9623,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Suer_SM_2400_FS_19.png",
+    "image": "img/Suer_SM_2400_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/suer/suerSB2400.xml",
     "images": {
-      "FS 19": "img/Suer_SM_2400_FS_19.png",
-      "FS 17": "img/Suer_SM_2400_FS_17.png"
+      "FS 19": "img/Suer_SM_2400_FS_19.webp",
+      "FS 17": "img/Suer_SM_2400_FS_17.webp"
     }
   },
   {
@@ -9647,11 +9647,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Carrier_XL_825_FS_19.png",
+    "image": "img/Väderstad_Carrier_XL_825_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/tools/vaderstad/vaderstadCarrierXL825.xml",
     "images": {
-      "FS 19": "img/Väderstad_Carrier_XL_825_FS_19.png",
-      "FS 17": "img/Väderstad_Carrier_XL_825_FS_17.png"
+      "FS 19": "img/Väderstad_Carrier_XL_825_FS_19.webp",
+      "FS 17": "img/Väderstad_Carrier_XL_825_FS_17.webp"
     }
   },
   {
@@ -9674,12 +9674,12 @@ const machines = [
     "dlcTags": [
       "FS 22: Vicon Fanex 604"
     ],
-    "image": "img/Vicon_Fanex_604_FS_22.png",
+    "image": "img/Vicon_Fanex_604_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tools/vicon/viconFanex604.xml",
     "images": {
-      "FS 22": "img/Vicon_Fanex_604_FS_22.png",
-      "FS 17": "img/Vicon_Fanex_604_FS_17.png",
-      "FS 19": "img/Vicon_Fanex_604_FS_19.png"
+      "FS 22": "img/Vicon_Fanex_604_FS_22.webp",
+      "FS 17": "img/Vicon_Fanex_604_FS_17.webp",
+      "FS 19": "img/Vicon_Fanex_604_FS_19.webp"
     }
   },
   {
@@ -9700,7 +9700,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Arcusin_ForStack_812_FS_22.png",
+    "image": "img/Arcusin_ForStack_812_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/arcusin/arcusinForstack12.xml",
     "mass": 2215,
     "fillTypes": [
@@ -9710,9 +9710,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Arcusin_ForStack_812_FS_22.png",
-      "FS 17": "img/Arcusin_ForStack_812_FS_17.png",
-      "FS 19": "img/Arcusin_ForStack_812_FS_19.png"
+      "FS 22": "img/Arcusin_ForStack_812_FS_22.webp",
+      "FS 17": "img/Arcusin_ForStack_812_FS_17.webp",
+      "FS 19": "img/Arcusin_ForStack_812_FS_19.webp"
     }
   },
   {
@@ -9734,7 +9734,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Arcusin_FSX_6372_FS_25.png",
+    "image": "img/Arcusin_FSX_6372_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/trailers/arcusin/arcusinFSX6372.xml",
     "mass": 8680,
     "fillTypes": [
@@ -9744,10 +9744,10 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Arcusin_FSX_6372_FS_25.png",
-      "FS 17": "img/Arcusin_FSX_6372_FS_17.png",
-      "FS 19": "img/Arcusin_FSX_6372_FS_19.png",
-      "FS 22": "img/Arcusin_FSX_6372_FS_22.png"
+      "FS 25": "img/Arcusin_FSX_6372_FS_25.webp",
+      "FS 17": "img/Arcusin_FSX_6372_FS_17.webp",
+      "FS 19": "img/Arcusin_FSX_6372_FS_19.webp",
+      "FS 22": "img/Arcusin_FSX_6372_FS_22.webp"
     }
   },
   {
@@ -9769,11 +9769,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Bergmann GTW 430"
     ],
-    "image": "img/Bergmann_GTW_430_FS_19.png",
+    "image": "img/Bergmann_GTW_430_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bergmann/bergmannGTW430.xml",
     "images": {
-      "FS 19": "img/Bergmann_GTW_430_FS_19.png",
-      "FS 17": "img/Bergmann_GTW_430_FS_17.png"
+      "FS 19": "img/Bergmann_GTW_430_FS_19.webp",
+      "FS 17": "img/Bergmann_GTW_430_FS_17.webp"
     }
   },
   {
@@ -9793,11 +9793,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_REPEX_34S_FS_19.png",
+    "image": "img/Bergmann_REPEX_34S_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bergmann/bergmannRepex34S.xml",
     "images": {
-      "FS 19": "img/Bergmann_REPEX_34S_FS_19.png",
-      "FS 17": "img/Bergmann_REPEX_34S_FS_17.png"
+      "FS 19": "img/Bergmann_REPEX_34S_FS_19.webp",
+      "FS 17": "img/Bergmann_REPEX_34S_FS_17.webp"
     }
   },
   {
@@ -9818,7 +9818,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Bredal_K165_FS_22.png",
+    "image": "img/Bredal_K165_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/bredal/K165.xml",
     "mass": 5850,
     "fillTypes": [
@@ -9829,9 +9829,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Bredal_K165_FS_22.png",
-      "FS 17": "img/Bredal_K165_FS_17.png",
-      "FS 19": "img/Bredal_K165_FS_19.png"
+      "FS 22": "img/Bredal_K165_FS_22.webp",
+      "FS 17": "img/Bredal_K165_FS_17.webp",
+      "FS 19": "img/Bredal_K165_FS_19.webp"
     }
   },
   {
@@ -9853,11 +9853,11 @@ const machines = [
     "dlcTags": [
       "FS 19: Caruelle Nicolas Stilla 460"
     ],
-    "image": "img/Caruelle_Nicolas_Stilla_460_FS_19.png",
+    "image": "img/Caruelle_Nicolas_Stilla_460_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/caruelleNicolas/caruelleNicolasStilla460.xml",
     "images": {
-      "FS 19": "img/Caruelle_Nicolas_Stilla_460_FS_19.png",
-      "FS 17": "img/Caruelle_Nicolas_Stilla_460_FS_17.png"
+      "FS 19": "img/Caruelle_Nicolas_Stilla_460_FS_19.webp",
+      "FS 17": "img/Caruelle_Nicolas_Stilla_460_FS_17.webp"
     }
   },
   {
@@ -9877,11 +9877,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_Superfex_800_FS_19.png",
+    "image": "img/Farmtech_Superfex_800_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/farmtech/farmtechSuperfex800.xml",
     "images": {
-      "FS 19": "img/Farmtech_Superfex_800_FS_19.png",
-      "FS 17": "img/Farmtech_Superfex_800_FS_17.png"
+      "FS 19": "img/Farmtech_Superfex_800_FS_19.webp",
+      "FS 17": "img/Farmtech_Superfex_800_FS_17.webp"
     }
   },
   {
@@ -9901,11 +9901,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Goldhofer_STZ-VP_3_FS_19.png",
+    "image": "img/Goldhofer_STZ-VP_3_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/goldhofer/goldhoferStzVp3.xml",
     "images": {
-      "FS 19": "img/Goldhofer_STZ-VP_3_FS_19.png",
-      "FS 17": "img/Goldhofer_STZ-VP_3_FS_17.png"
+      "FS 19": "img/Goldhofer_STZ-VP_3_FS_19.webp",
+      "FS 17": "img/Goldhofer_STZ-VP_3_FS_17.webp"
     }
   },
   {
@@ -9925,11 +9925,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Goldhofer_STZ_VP_3_Back_FS_19.png",
+    "image": "img/Goldhofer_STZ_VP_3_Back_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/goldhofer/goldhoferStzVp3Back.xml",
     "images": {
-      "FS 19": "img/Goldhofer_STZ_VP_3_Back_FS_19.png",
-      "FS 17": "img/Goldhofer_STZ_VP_3_Back_FS_17.png"
+      "FS 19": "img/Goldhofer_STZ_VP_3_Back_FS_19.webp",
+      "FS 17": "img/Goldhofer_STZ_VP_3_Back_FS_17.webp"
     }
   },
   {
@@ -9949,11 +9949,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Goldhofer_STZ_VP_3_Front_FS_19.png",
+    "image": "img/Goldhofer_STZ_VP_3_Front_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/goldhofer/goldhoferStzVp3Front.xml",
     "images": {
-      "FS 19": "img/Goldhofer_STZ_VP_3_Front_FS_19.png",
-      "FS 17": "img/Goldhofer_STZ_VP_3_Front_FS_17.png"
+      "FS 19": "img/Goldhofer_STZ_VP_3_Front_FS_19.webp",
+      "FS 17": "img/Goldhofer_STZ_VP_3_Front_FS_17.webp"
     }
   },
   {
@@ -9972,10 +9972,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Heizomat_HM_4-300_FS_17.png",
+    "image": "img/Heizomat_HM_4-300_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/heizomat/heizomatHM4300.xml",
     "images": {
-      "FS 17": "img/Heizomat_HM_4-300_FS_17.png"
+      "FS 17": "img/Heizomat_HM_4-300_FS_17.webp"
     }
   },
   {
@@ -9994,10 +9994,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Holmer_Transport_HR_9_FS_17.png",
+    "image": "img/Holmer_Transport_HR_9_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/holmer/holmerTransportTrailer.xml",
     "images": {
-      "FS 17": "img/Holmer_Transport_HR_9_FS_17.png"
+      "FS 17": "img/Holmer_Transport_HR_9_FS_17.webp"
     }
   },
   {
@@ -10017,11 +10017,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Jenz_BA_725_D_FS_19.png",
+    "image": "img/Jenz_BA_725_D_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/jenz/jenzBA725.xml",
     "images": {
-      "FS 19": "img/Jenz_BA_725_D_FS_19.png",
-      "FS 17": "img/Jenz_BA_725_D_FS_17.png"
+      "FS 19": "img/Jenz_BA_725_D_FS_19.webp",
+      "FS 17": "img/Jenz_BA_725_D_FS_17.webp"
     }
   },
   {
@@ -10042,7 +10042,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_AQUATRANS_7300_S_FS_22.png",
+    "image": "img/Joskin_AQUATRANS_7300_S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinAquaTrans7300.xml",
     "mass": 1100,
     "fillTypes": [
@@ -10052,9 +10052,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Joskin_AQUATRANS_7300_S_FS_22.png",
-      "FS 17": "img/Joskin_AQUATRANS_7300_S_FS_17.png",
-      "FS 19": "img/Joskin_AQUATRANS_7300_S_FS_19.png"
+      "FS 22": "img/Joskin_AQUATRANS_7300_S_FS_22.webp",
+      "FS 17": "img/Joskin_AQUATRANS_7300_S_FS_17.webp",
+      "FS 19": "img/Joskin_AQUATRANS_7300_S_FS_19.webp"
     }
   },
   {
@@ -10074,11 +10074,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_BETIMAX_RDS_7500_FS_19.png",
+    "image": "img/Joskin_BETIMAX_RDS_7500_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinBetimaxRDS7500.xml",
     "images": {
-      "FS 19": "img/Joskin_BETIMAX_RDS_7500_FS_19.png",
-      "FS 17": "img/Joskin_BETIMAX_RDS_7500_FS_17.png"
+      "FS 19": "img/Joskin_BETIMAX_RDS_7500_FS_19.webp",
+      "FS 17": "img/Joskin_BETIMAX_RDS_7500_FS_17.webp"
     }
   },
   {
@@ -10098,11 +10098,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_DRAKKAR_8600_FS_19.png",
+    "image": "img/Joskin_DRAKKAR_8600_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinDrakkar8600.xml",
     "images": {
-      "FS 19": "img/Joskin_DRAKKAR_8600_FS_19.png",
-      "FS 17": "img/Joskin_DRAKKAR_8600_FS_17.png"
+      "FS 19": "img/Joskin_DRAKKAR_8600_FS_19.webp",
+      "FS 17": "img/Joskin_DRAKKAR_8600_FS_17.webp"
     }
   },
   {
@@ -10125,11 +10125,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_MODULO2_FS_19.png",
+    "image": "img/Joskin_MODULO2_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinModulo.xml",
     "images": {
-      "FS 19": "img/Joskin_MODULO2_FS_19.png",
-      "FS 17": "img/Joskin_MODULO2_FS_17.png"
+      "FS 19": "img/Joskin_MODULO2_FS_19.webp",
+      "FS 17": "img/Joskin_MODULO2_FS_17.webp"
     }
   },
   {
@@ -10148,10 +10148,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_TORNADO3_FS_17.png",
+    "image": "img/Joskin_TORNADO3_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinTornado3.xml",
     "images": {
-      "FS 17": "img/Joskin_TORNADO3_FS_17.png"
+      "FS 17": "img/Joskin_TORNADO3_FS_17.webp"
     }
   },
   {
@@ -10171,11 +10171,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Joskin_Trans-SPACE_8000_FS_19.png",
+    "image": "img/Joskin_Trans-SPACE_8000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/joskin/joskinTransSpace8000.xml",
     "images": {
-      "FS 19": "img/Joskin_Trans-SPACE_8000_FS_19.png",
-      "FS 17": "img/Joskin_Trans-SPACE_8000_FS_17.png"
+      "FS 19": "img/Joskin_Trans-SPACE_8000_FS_19.webp",
+      "FS 17": "img/Joskin_Trans-SPACE_8000_FS_17.webp"
     }
   },
   {
@@ -10198,11 +10198,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_VE_8000_FS_19.png",
+    "image": "img/Kotte_VE_8000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kotte/VE8000.xml",
     "images": {
-      "FS 19": "img/Kotte_VE_8000_FS_19.png",
-      "FS 17": "img/Kotte_VE_8000_FS_17.png"
+      "FS 19": "img/Kotte_VE_8000_FS_19.webp",
+      "FS 17": "img/Kotte_VE_8000_FS_17.webp"
     }
   },
   {
@@ -10221,10 +10221,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_Bandit_SB_30-60_FS_17.png",
+    "image": "img/Krampe_Bandit_SB_30-60_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krampe/krampeSB3060.xml",
     "images": {
-      "FS 17": "img/Krampe_Bandit_SB_30-60_FS_17.png"
+      "FS 17": "img/Krampe_Bandit_SB_30-60_FS_17.webp"
     }
   },
   {
@@ -10244,11 +10244,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kröger_TKD_302_FS_19.png",
+    "image": "img/Kröger_TKD_302_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kroeger/kroegerTKD302.xml",
     "images": {
-      "FS 19": "img/Kröger_TKD_302_FS_19.png",
-      "FS 17": "img/Kröger_TKD_302_FS_17.png"
+      "FS 19": "img/Kröger_TKD_302_FS_19.webp",
+      "FS 17": "img/Kröger_TKD_302_FS_17.webp"
     }
   },
   {
@@ -10268,11 +10268,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Krone_Trailer_FS_19.png",
+    "image": "img/Krone_Trailer_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krone/kroneTrailer.xml",
     "images": {
-      "FS 19": "img/Krone_Trailer_FS_19.png",
-      "FS 17": "img/Krone_Trailer_FS_17.png"
+      "FS 19": "img/Krone_Trailer_FS_19.webp",
+      "FS 17": "img/Krone_Trailer_FS_17.webp"
     }
   },
   {
@@ -10295,12 +10295,12 @@ const machines = [
     "dlcTags": [
       "FS 22: Krone TX 560 D"
     ],
-    "image": "img/Krone_TX_560_D_FS_22.png",
+    "image": "img/Krone_TX_560_D_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/trailers/krone/kroneTX560D.xml",
     "images": {
-      "FS 22": "img/Krone_TX_560_D_FS_22.png",
-      "FS 17": "img/Krone_TX_560_D_FS_17.png",
-      "FS 19": "img/Krone_TX_560_D_FS_19.png"
+      "FS 22": "img/Krone_TX_560_D_FS_22.webp",
+      "FS 17": "img/Krone_TX_560_D_FS_17.webp",
+      "FS 19": "img/Krone_TX_560_D_FS_19.webp"
     }
   },
   {
@@ -10320,11 +10320,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_PRIMOR_15070_FS_19.png",
+    "image": "img/Kuhn_PRIMOR_15070_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/kuhn/kuhnPrimor15070.xml",
     "images": {
-      "FS 19": "img/Kuhn_PRIMOR_15070_FS_19.png",
-      "FS 17": "img/Kuhn_PRIMOR_15070_FS_17.png"
+      "FS 19": "img/Kuhn_PRIMOR_15070_FS_19.webp",
+      "FS 17": "img/Kuhn_PRIMOR_15070_FS_17.webp"
     }
   },
   {
@@ -10343,10 +10343,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Lely_Tigo_XR_75_D_FS_17.png",
+    "image": "img/Lely_Tigo_XR_75_D_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/lely/lelyTigoLoaderWagon.xml",
     "images": {
-      "FS 17": "img/Lely_Tigo_XR_75_D_FS_17.png"
+      "FS 17": "img/Lely_Tigo_XR_75_D_FS_17.webp"
     }
   },
   {
@@ -10365,10 +10365,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Metaltech_DB_8_FS_17.png",
+    "image": "img/Metaltech_DB_8_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/metaltech/db8000.xml",
     "images": {
-      "FS 17": "img/Metaltech_DB_8_FS_17.png"
+      "FS 17": "img/Metaltech_DB_8_FS_17.webp"
     }
   },
   {
@@ -10387,10 +10387,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Metaltech_PP_20_FS_17.png",
+    "image": "img/Metaltech_PP_20_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/metaltech/pp20.xml",
     "images": {
-      "FS 17": "img/Metaltech_PP_20_FS_17.png"
+      "FS 17": "img/Metaltech_PP_20_FS_17.webp"
     }
   },
   {
@@ -10410,11 +10410,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Michieletto_AM19_FS_19.png",
+    "image": "img/Michieletto_AM19_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/michieletto/michielettoTrailer.xml",
     "images": {
-      "FS 19": "img/Michieletto_AM19_FS_19.png",
-      "FS 17": "img/Michieletto_AM19_FS_17.png"
+      "FS 19": "img/Michieletto_AM19_FS_19.webp",
+      "FS 17": "img/Michieletto_AM19_FS_17.webp"
     }
   },
   {
@@ -10433,10 +10433,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_EUROBOSS_330_T_FS_17.png",
+    "image": "img/Pöttinger_EUROBOSS_330_T_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/poettinger/poettingerEuroboss330T.xml",
     "images": {
-      "FS 17": "img/Pöttinger_EUROBOSS_330_T_FS_17.png"
+      "FS 17": "img/Pöttinger_EUROBOSS_330_T_FS_17.webp"
     }
   },
   {
@@ -10459,11 +10459,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Siloking_TrailedLine_Duo_1814_FS_19.png",
+    "image": "img/Siloking_TrailedLine_Duo_1814_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/siloking/siloKingTrailedLineDuo1814.xml",
     "images": {
-      "FS 19": "img/Siloking_TrailedLine_Duo_1814_FS_19.png",
-      "FS 17": "img/Siloking_TrailedLine_Duo_1814_FS_17.png"
+      "FS 19": "img/Siloking_TrailedLine_Duo_1814_FS_19.webp",
+      "FS 17": "img/Siloking_TrailedLine_Duo_1814_FS_17.webp"
     }
   },
   {
@@ -10482,10 +10482,10 @@ const machines = [
       "FS 17"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_Tera-Vitesse_CFS_5201_DO_FS_17.png",
+    "image": "img/Strautmann_Tera-Vitesse_CFS_5201_DO_FS_17.webp",
     "notes": "Ścieżka: data/vehicles/trailers/strautmann/strautmannTeraVitesse5201.xml",
     "images": {
-      "FS 17": "img/Strautmann_Tera-Vitesse_CFS_5201_DO_FS_17.png"
+      "FS 17": "img/Strautmann_Tera-Vitesse_CFS_5201_DO_FS_17.webp"
     }
   },
   {
@@ -10507,7 +10507,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Thunder_Creek_FST_990_FS_25.png",
+    "image": "img/Thunder_Creek_FST_990_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/trailers/thunderCreek/FST990.xml",
     "mass": 1828,
     "attacherTypes": [
@@ -10515,10 +10515,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Thunder_Creek_FST_990_FS_25.png",
-      "FS 17": "img/Thunder_Creek_FST_990_FS_17.png",
-      "FS 19": "img/Thunder_Creek_FST_990_FS_19.png",
-      "FS 22": "img/Thunder_Creek_FST_990_FS_22.png"
+      "FS 25": "img/Thunder_Creek_FST_990_FS_25.webp",
+      "FS 17": "img/Thunder_Creek_FST_990_FS_17.webp",
+      "FS 19": "img/Thunder_Creek_FST_990_FS_19.webp",
+      "FS 22": "img/Thunder_Creek_FST_990_FS_22.webp"
     }
   },
   {
@@ -10541,11 +10541,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Veenhuis_Premium_Integral_II_FS_19.png",
+    "image": "img/Veenhuis_Premium_Integral_II_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/veenhuis/premiumIntegral30000.xml",
     "images": {
-      "FS 19": "img/Veenhuis_Premium_Integral_II_FS_19.png",
-      "FS 17": "img/Veenhuis_Premium_Integral_II_FS_17.png"
+      "FS 19": "img/Veenhuis_Premium_Integral_II_FS_19.webp",
+      "FS 17": "img/Veenhuis_Premium_Integral_II_FS_17.webp"
     }
   },
   {
@@ -10568,11 +10568,11 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Zunhammer_SKE_185_PUD_FS_19.png",
+    "image": "img/Zunhammer_SKE_185_PUD_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/trailers/zunhammer/zunhammer18500PE.xml",
     "images": {
-      "FS 19": "img/Zunhammer_SKE_185_PUD_FS_19.png",
-      "FS 17": "img/Zunhammer_SKE_185_PUD_FS_17.png"
+      "FS 19": "img/Zunhammer_SKE_185_PUD_FS_19.webp",
+      "FS 17": "img/Zunhammer_SKE_185_PUD_FS_17.webp"
     }
   },
   {
@@ -10593,10 +10593,10 @@ const machines = [
     "dlcTags": [
       "FS 17: MT700E Field Viper"
     ],
-    "image": "img/Challenger_MT700E_Field_Viper_FS_17.png",
+    "image": "img/Challenger_MT700E_Field_Viper_FS_17.webp",
     "notes": "ZIP: FS17_challengerMT700EFieldViper.zip -> challengerMT700EFieldViper.xml",
     "images": {
-      "FS 17": "img/Challenger_MT700E_Field_Viper_FS_17.png"
+      "FS 17": "img/Challenger_MT700E_Field_Viper_FS_17.webp"
     }
   },
   {
@@ -10617,10 +10617,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Fendt Harvester Pack"
     ],
-    "image": "img/Fendt_6275L_FS_17.png",
+    "image": "img/Fendt_6275L_FS_17.webp",
     "notes": "ZIP: FS17_fendtHarvesterPackage.zip -> fendt6275L.xml",
     "images": {
-      "FS 17": "img/Fendt_6275L_FS_17.png"
+      "FS 17": "img/Fendt_6275L_FS_17.webp"
     }
   },
   {
@@ -10641,10 +10641,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Fendt Harvester Pack"
     ],
-    "image": "img/Fendt_9490X_FS_17.png",
+    "image": "img/Fendt_9490X_FS_17.webp",
     "notes": "ZIP: FS17_fendtHarvesterPackage.zip -> fendt9490X.xml",
     "images": {
-      "FS 17": "img/Fendt_9490X_FS_17.png"
+      "FS 17": "img/Fendt_9490X_FS_17.webp"
     }
   },
   {
@@ -10666,11 +10666,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Fendt Harvester Pack"
     ],
-    "image": "img/Fendt_FreeFlow_25FT_FS_25.png",
+    "image": "img/Fendt_FreeFlow_25FT_FS_25.webp",
     "notes": "ZIP: FS17_fendtHarvesterPackage.zip -> FreeFlow25FT.xml",
     "images": {
-      "FS 25": "img/Fendt_FreeFlow_25FT_FS_25.png",
-      "FS 17": "img/Fendt_FreeFlow_25FT_FS_17.png"
+      "FS 25": "img/Fendt_FreeFlow_25FT_FS_25.webp",
+      "FS 17": "img/Fendt_FreeFlow_25FT_FS_17.webp"
     }
   },
   {
@@ -10691,10 +10691,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Fendt Harvester Pack"
     ],
-    "image": "img/Fendt_PowerFlow_35FT_FS_17.png",
+    "image": "img/Fendt_PowerFlow_35FT_FS_17.webp",
     "notes": "ZIP: FS17_fendtHarvesterPackage.zip -> PowerFlow35FT.xml",
     "images": {
-      "FS 17": "img/Fendt_PowerFlow_35FT_FS_17.png"
+      "FS 17": "img/Fendt_PowerFlow_35FT_FS_17.webp"
     }
   },
   {
@@ -10718,10 +10718,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Holmer Pack"
     ],
-    "image": "img/Zunhammer_Zunhammer_TV_FS_17.png",
+    "image": "img/Zunhammer_Zunhammer_TV_FS_17.webp",
     "notes": "ZIP: FS17_holmerPack.zip -> zunhammer/zunhammerTV.xml",
     "images": {
-      "FS 17": "img/Zunhammer_Zunhammer_TV_FS_17.png"
+      "FS 17": "img/Zunhammer_Zunhammer_TV_FS_17.webp"
     }
   },
   {
@@ -10745,10 +10745,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Holmer Pack"
     ],
-    "image": "img/Zunhammer_Zunhammer_Vibro_FS_17.png",
+    "image": "img/Zunhammer_Zunhammer_Vibro_FS_17.webp",
     "notes": "ZIP: FS17_holmerPack.zip -> zunhammer/zunhammerVibro.xml",
     "images": {
-      "FS 17": "img/Zunhammer_Zunhammer_Vibro_FS_17.png"
+      "FS 17": "img/Zunhammer_Zunhammer_Vibro_FS_17.webp"
     }
   },
   {
@@ -10769,10 +10769,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Challenger_MT700E_3m_FS_17.png",
+    "image": "img/Challenger_MT700E_3m_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/steerable/challenger/challengerMT700E.xml",
     "images": {
-      "FS 17": "img/Challenger_MT700E_3m_FS_17.png"
+      "FS 17": "img/Challenger_MT700E_3m_FS_17.webp"
     }
   },
   {
@@ -10793,10 +10793,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Challenger_MT800E_3m_FS_17.png",
+    "image": "img/Challenger_MT800E_3m_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/steerable/challenger/challengerMT800E.xml",
     "images": {
-      "FS 17": "img/Challenger_MT800E_3m_FS_17.png"
+      "FS 17": "img/Challenger_MT800E_3m_FS_17.webp"
     }
   },
   {
@@ -10819,11 +10819,11 @@ const machines = [
       "FS 17: HORSCH CTF",
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Leeb_PT_350_FS_19.png",
+    "image": "img/Horsch_Leeb_PT_350_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/steerable/horsch/horschLeebPT350.xml",
     "images": {
-      "FS 19": "img/Horsch_Leeb_PT_350_FS_19.png",
-      "FS 17": "img/Horsch_Leeb_PT_350_FS_17.png"
+      "FS 19": "img/Horsch_Leeb_PT_350_FS_19.webp",
+      "FS 17": "img/Horsch_Leeb_PT_350_FS_17.webp"
     }
   },
   {
@@ -10845,11 +10845,11 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Cruiser_12_XL_FS_19.png",
+    "image": "img/Horsch_Cruiser_12_XL_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschCruiser12XL.xml",
     "images": {
-      "FS 19": "img/Horsch_Cruiser_12_XL_FS_19.png",
-      "FS 17": "img/Horsch_Cruiser_12_XL_FS_17.png"
+      "FS 19": "img/Horsch_Cruiser_12_XL_FS_19.webp",
+      "FS 17": "img/Horsch_Cruiser_12_XL_FS_17.webp"
     }
   },
   {
@@ -10870,10 +10870,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Drag_Hose_36_FS_17.png",
+    "image": "img/Horsch_Drag_Hose_36_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschDragHose36.xml",
     "images": {
-      "FS 17": "img/Horsch_Drag_Hose_36_FS_17.png"
+      "FS 17": "img/Horsch_Drag_Hose_36_FS_17.webp"
     }
   },
   {
@@ -10896,11 +10896,11 @@ const machines = [
       "FS 17: HORSCH CTF",
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_EVO_12375_FS_19.png",
+    "image": "img/Horsch_EVO_12375_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschEvo12_375.xml",
     "images": {
-      "FS 19": "img/Horsch_EVO_12375_FS_19.png",
-      "FS 17": "img/Horsch_EVO_12375_FS_17.png"
+      "FS 19": "img/Horsch_EVO_12375_FS_19.webp",
+      "FS 17": "img/Horsch_EVO_12375_FS_17.webp"
     }
   },
   {
@@ -10924,12 +10924,12 @@ const machines = [
       "FS 17: HORSCH CTF",
       "FS 22: Horsch Joker 12 RT"
     ],
-    "image": "img/Horsch_Joker_12_RT_FS_22.png",
+    "image": "img/Horsch_Joker_12_RT_FS_22.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschJoker12RT.xml",
     "images": {
-      "FS 22": "img/Horsch_Joker_12_RT_FS_22.png",
-      "FS 17": "img/Horsch_Joker_12_RT_FS_17.png",
-      "FS 19": "img/Horsch_Joker_12_RT_FS_19.png"
+      "FS 22": "img/Horsch_Joker_12_RT_FS_22.webp",
+      "FS 17": "img/Horsch_Joker_12_RT_FS_17.webp",
+      "FS 19": "img/Horsch_Joker_12_RT_FS_19.webp"
     }
   },
   {
@@ -10950,10 +10950,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Maestro_1675_SW_FS_17.png",
+    "image": "img/Horsch_Maestro_1675_SW_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschMaestroSW1675.xml",
     "images": {
-      "FS 17": "img/Horsch_Maestro_1675_SW_FS_17.png"
+      "FS 17": "img/Horsch_Maestro_1675_SW_FS_17.webp"
     }
   },
   {
@@ -10974,10 +10974,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Fertilizer_Spreader_10000_FS_17.png",
+    "image": "img/Horsch_Fertilizer_Spreader_10000_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschRauch10000.xml",
     "images": {
-      "FS 17": "img/Horsch_Fertilizer_Spreader_10000_FS_17.png"
+      "FS 17": "img/Horsch_Fertilizer_Spreader_10000_FS_17.webp"
     }
   },
   {
@@ -10999,11 +10999,11 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Tiger_6_DT_FS_19.png",
+    "image": "img/Horsch_Tiger_6_DT_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/tools/horschTiger6DT.xml",
     "images": {
-      "FS 19": "img/Horsch_Tiger_6_DT_FS_19.png",
-      "FS 17": "img/Horsch_Tiger_6_DT_FS_17.png"
+      "FS 19": "img/Horsch_Tiger_6_DT_FS_19.webp",
+      "FS 17": "img/Horsch_Tiger_6_DT_FS_17.webp"
     }
   },
   {
@@ -11027,10 +11027,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Injector_12_FS_17.png",
+    "image": "img/Horsch_Injector_12_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschInjector.xml",
     "images": {
-      "FS 17": "img/Horsch_Injector_12_FS_17.png"
+      "FS 17": "img/Horsch_Injector_12_FS_17.webp"
     }
   },
   {
@@ -11053,11 +11053,11 @@ const machines = [
       "FS 17: HORSCH CTF",
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Seed_Tender_10_T_FS_19.png",
+    "image": "img/Horsch_Seed_Tender_10_T_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschSeedTender.xml",
     "images": {
-      "FS 19": "img/Horsch_Seed_Tender_10_T_FS_19.png",
-      "FS 17": "img/Horsch_Seed_Tender_10_T_FS_17.png"
+      "FS 19": "img/Horsch_Seed_Tender_10_T_FS_19.webp",
+      "FS 17": "img/Horsch_Seed_Tender_10_T_FS_17.webp"
     }
   },
   {
@@ -11080,11 +11080,11 @@ const machines = [
       "FS 17: HORSCH CTF",
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Shuttle_8000_FS_19.png",
+    "image": "img/Horsch_Shuttle_8000_FS_19.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschShuttle8000.xml",
     "images": {
-      "FS 19": "img/Horsch_Shuttle_8000_FS_19.png",
-      "FS 17": "img/Horsch_Shuttle_8000_FS_17.png"
+      "FS 19": "img/Horsch_Shuttle_8000_FS_19.webp",
+      "FS 17": "img/Horsch_Shuttle_8000_FS_17.webp"
     }
   },
   {
@@ -11108,10 +11108,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Slurry_Tank_21000_Tracks_FS_17.png",
+    "image": "img/Horsch_Slurry_Tank_21000_Tracks_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschSlurryTank21000.xml",
     "images": {
-      "FS 17": "img/Horsch_Slurry_Tank_21000_Tracks_FS_17.png"
+      "FS 17": "img/Horsch_Slurry_Tank_21000_Tracks_FS_17.webp"
     }
   },
   {
@@ -11135,10 +11135,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Slurry_Tender_21000_FS_17.png",
+    "image": "img/Horsch_Slurry_Tender_21000_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschSlurryTender21000.xml",
     "images": {
-      "FS 17": "img/Horsch_Slurry_Tender_21000_FS_17.png"
+      "FS 17": "img/Horsch_Slurry_Tender_21000_FS_17.webp"
     }
   },
   {
@@ -11159,10 +11159,10 @@ const machines = [
     "dlcTags": [
       "FS 17: HORSCH CTF"
     ],
-    "image": "img/Horsch_Transport-Trailer_FS_17.png",
+    "image": "img/Horsch_Transport-Trailer_FS_17.webp",
     "notes": "ZIP: FS17_horschAgrovationVehicles.zip -> vehicles/trailers/horschTransportTrailer.xml",
     "images": {
-      "FS 17": "img/Horsch_Transport-Trailer_FS_17.png"
+      "FS 17": "img/Horsch_Transport-Trailer_FS_17.webp"
     }
   },
   {
@@ -11183,10 +11183,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Krampe Big Body 900"
     ],
-    "image": "img/Krampe_Big_Body_900_FS_17.png",
+    "image": "img/Krampe_Big_Body_900_FS_17.webp",
     "notes": "ZIP: FS17_krampeBigBody900.zip -> krampeBBS900.xml",
     "images": {
-      "FS 17": "img/Krampe_Big_Body_900_FS_17.png"
+      "FS 17": "img/Krampe_Big_Body_900_FS_17.webp"
     }
   },
   {
@@ -11207,10 +11207,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Flood Light Trailer"
     ],
-    "image": "img/Lizard_Flood_Light_Trailer_FS_17.png",
+    "image": "img/Lizard_Flood_Light_Trailer_FS_17.webp",
     "notes": "ZIP: FS17_lizardFloodLightTrailer.zip -> lizardFloodLightTrailer.xml",
     "images": {
-      "FS 17": "img/Lizard_Flood_Light_Trailer_FS_17.png"
+      "FS 17": "img/Lizard_Flood_Light_Trailer_FS_17.webp"
     }
   },
   {
@@ -11231,10 +11231,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Lizard Road Rage"
     ],
-    "image": "img/Lizard_Road_Rage_FS_17.png",
+    "image": "img/Lizard_Road_Rage_FS_17.webp",
     "notes": "ZIP: FS17_lizardRoadRage.zip -> roadRage.xml",
     "images": {
-      "FS 17": "img/Lizard_Road_Rage_FS_17.png"
+      "FS 17": "img/Lizard_Road_Rage_FS_17.webp"
     }
   },
   {
@@ -11255,10 +11255,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Lizard Rumbler Van"
     ],
-    "image": "img/Lizard_Rumbler_Van_FS_17.png",
+    "image": "img/Lizard_Rumbler_Van_FS_17.webp",
     "notes": "ZIP: FS17_lizardRumblerVan.zip -> rumblerVan.xml",
     "images": {
-      "FS 17": "img/Lizard_Rumbler_Van_FS_17.png"
+      "FS 17": "img/Lizard_Rumbler_Van_FS_17.webp"
     }
   },
   {
@@ -11282,10 +11282,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Marshall ST1800"
     ],
-    "image": "img/Marshall_ST1800_FS_17.png",
+    "image": "img/Marshall_ST1800_FS_17.webp",
     "notes": "ZIP: FS17_marshallST1800.zip -> marshallST1800.xml",
     "images": {
-      "FS 17": "img/Marshall_ST1800_FS_17.png"
+      "FS 17": "img/Marshall_ST1800_FS_17.webp"
     }
   },
   {
@@ -11306,10 +11306,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Massey Ferguson 9030"
     ],
-    "image": "img/Massey_Ferguson_MF_9030_FS_17.png",
+    "image": "img/Massey_Ferguson_MF_9030_FS_17.webp",
     "notes": "ZIP: FS17_masseyFerguson9030.zip -> MF9030.xml",
     "images": {
-      "FS 17": "img/Massey_Ferguson_MF_9030_FS_17.png"
+      "FS 17": "img/Massey_Ferguson_MF_9030_FS_17.webp"
     }
   },
   {
@@ -11330,10 +11330,10 @@ const machines = [
     "dlcTags": [
       "FS 17: New Holland Baler Pack"
     ],
-    "image": "img/New_Holland_BigBaler_340_FS_17.png",
+    "image": "img/New_Holland_BigBaler_340_FS_17.webp",
     "notes": "ZIP: FS17_newHollandBalerPack.zip -> newHollandBB340.xml",
     "images": {
-      "FS 17": "img/New_Holland_BigBaler_340_FS_17.png"
+      "FS 17": "img/New_Holland_BigBaler_340_FS_17.webp"
     }
   },
   {
@@ -11354,10 +11354,10 @@ const machines = [
     "dlcTags": [
       "FS 17: New Holland Baler Pack"
     ],
-    "image": "img/New_Holland_Roll-belt_450_FS_17.png",
+    "image": "img/New_Holland_Roll-belt_450_FS_17.webp",
     "notes": "ZIP: FS17_newHollandBalerPack.zip -> newHollandRollBelt460.xml",
     "images": {
-      "FS 17": "img/New_Holland_Roll-belt_450_FS_17.png"
+      "FS 17": "img/New_Holland_Roll-belt_450_FS_17.webp"
     }
   },
   {
@@ -11378,10 +11378,10 @@ const machines = [
     "dlcTags": [
       "FS 17: New Holland W170C"
     ],
-    "image": "img/New_Holland_W170C_FS_17.png",
+    "image": "img/New_Holland_W170C_FS_17.webp",
     "notes": "ZIP: FS17_newHollandW170C.zip -> newHollandW170C.xml",
     "images": {
-      "FS 17": "img/New_Holland_W170C_FS_17.png"
+      "FS 17": "img/New_Holland_W170C_FS_17.webp"
     }
   },
   {
@@ -11403,11 +11403,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Rostselmash RSM 161"
     ],
-    "image": "img/Rostselmash_RSM_161_FS_19.png",
+    "image": "img/Rostselmash_RSM_161_FS_19.webp",
     "notes": "ZIP: FS17_rsmAgriPack.zip -> rsm/rostselmash161.xml",
     "images": {
-      "FS 19": "img/Rostselmash_RSM_161_FS_19.png",
-      "FS 17": "img/Rostselmash_RSM_161_FS_17.png"
+      "FS 19": "img/Rostselmash_RSM_161_FS_19.webp",
+      "FS 17": "img/Rostselmash_RSM_161_FS_17.webp"
     }
   },
   {
@@ -11429,11 +11429,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Rostselmash RSM 161"
     ],
-    "image": "img/Rostselmash_Draper_Stream_900_FS_19.png",
+    "image": "img/Rostselmash_Draper_Stream_900_FS_19.webp",
     "notes": "ZIP: FS17_rsmAgriPack.zip -> rsm/rsmDS900.xml",
     "images": {
-      "FS 19": "img/Rostselmash_Draper_Stream_900_FS_19.png",
-      "FS 17": "img/Rostselmash_Draper_Stream_900_FS_17.png"
+      "FS 19": "img/Rostselmash_Draper_Stream_900_FS_19.webp",
+      "FS 17": "img/Rostselmash_Draper_Stream_900_FS_17.webp"
     }
   },
   {
@@ -11454,10 +11454,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Stark Industries SCT 635 B"
     ],
-    "image": "img/Stark_Industries_SCT_635_B_FS_17.png",
+    "image": "img/Stark_Industries_SCT_635_B_FS_17.webp",
     "notes": "ZIP: FS17_starkIndustriesSCT635B.zip -> starkIndustriesSCT635B.xml",
     "images": {
-      "FS 17": "img/Stark_Industries_SCT_635_B_FS_17.png"
+      "FS 17": "img/Stark_Industries_SCT_635_B_FS_17.webp"
     }
   },
   {
@@ -11478,10 +11478,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Väderstad Top Down 500"
     ],
-    "image": "img/Väderstad_TOP_DOWN_500_FS_17.png",
+    "image": "img/Väderstad_TOP_DOWN_500_FS_17.webp",
     "notes": "ZIP: FS17_vaederstadTopDown500.zip -> vaederstadTopDown500.xml",
     "images": {
-      "FS 17": "img/Väderstad_TOP_DOWN_500_FS_17.png"
+      "FS 17": "img/Väderstad_TOP_DOWN_500_FS_17.webp"
     }
   },
   {
@@ -11502,10 +11502,10 @@ const machines = [
     "dlcTags": [
       "FS 17: N Series Suomi 100"
     ],
-    "image": "img/Valtra_N_Series_Suomi_100_FS_17.png",
+    "image": "img/Valtra_N_Series_Suomi_100_FS_17.webp",
     "notes": "ZIP: FS17_valtraNSeriesSuomi.zip -> valtraNSeriesSuomiEdition.xml",
     "images": {
-      "FS 17": "img/Valtra_N_Series_Suomi_100_FS_17.png"
+      "FS 17": "img/Valtra_N_Series_Suomi_100_FS_17.webp"
     }
   },
   {
@@ -11528,11 +11528,11 @@ const machines = [
       "FS 17: T Series COW Edition",
       "FS 19: Valtra T Series CowEdition"
     ],
-    "image": "img/Valtra_T_Series_Cow_Edition_FS_19.png",
+    "image": "img/Valtra_T_Series_Cow_Edition_FS_19.webp",
     "notes": "ZIP: FS17_valtraTSeriesCowEdition.zip -> valtraTSeriesCowEdition.xml",
     "images": {
-      "FS 19": "img/Valtra_T_Series_Cow_Edition_FS_19.png",
-      "FS 17": "img/Valtra_T_Series_COW_Edition_FS_17.png"
+      "FS 19": "img/Valtra_T_Series_Cow_Edition_FS_19.webp",
+      "FS 17": "img/Valtra_T_Series_COW_Edition_FS_17.webp"
     }
   },
   {
@@ -11553,10 +11553,10 @@ const machines = [
     "dlcTags": [
       "FS 17: T234 WR Edition"
     ],
-    "image": "img/Valtra_T234_WR_Edition_FS_17.png",
+    "image": "img/Valtra_T234_WR_Edition_FS_17.webp",
     "notes": "ZIP: FS17_valtraTSeriesWREdition.zip -> valtraTSeriesWREdition.xml",
     "images": {
-      "FS 17": "img/Valtra_T234_WR_Edition_FS_17.png"
+      "FS 17": "img/Valtra_T234_WR_Edition_FS_17.webp"
     }
   },
   {
@@ -11577,10 +11577,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Zetor Crystal 12045"
     ],
-    "image": "img/Zetor_Crystal_FS_17.png",
+    "image": "img/Zetor_Crystal_FS_17.webp",
     "notes": "ZIP: FS17_zetorCrystal12045.zip -> zetorCrystal.xml",
     "images": {
-      "FS 17": "img/Zetor_Crystal_FS_17.png"
+      "FS 17": "img/Zetor_Crystal_FS_17.webp"
     }
   },
   {
@@ -11605,12 +11605,12 @@ const machines = [
       "FS 19: Big Bud 450",
       "FS 22: BigBud 450"
     ],
-    "image": "img/Big_Bud_450_FS_22.png",
+    "image": "img/Big_Bud_450_FS_22.webp",
     "notes": "Ścieżka: vehicles/steerable/bigBud/bigBud450.xml",
     "images": {
-      "FS 22": "img/Big_Bud_450_FS_22.png",
-      "FS 17": "img/Big_Bud_450_FS_17.png",
-      "FS 19": "img/Big_Bud_450_FS_19.png"
+      "FS 22": "img/Big_Bud_450_FS_22.webp",
+      "FS 17": "img/Big_Bud_450_FS_17.webp",
+      "FS 19": "img/Big_Bud_450_FS_19.webp"
     }
   },
   {
@@ -11635,12 +11635,12 @@ const machines = [
       "FS 19: Big Bud 747",
       "FS 22: BigBud 747"
     ],
-    "image": "img/Big_Bud_747_FS_22.png",
+    "image": "img/Big_Bud_747_FS_22.webp",
     "notes": "Ścieżka: vehicles/steerable/bigBud/bigBud747.xml",
     "images": {
-      "FS 22": "img/Big_Bud_747_FS_22.png",
-      "FS 17": "img/Big_Bud_747_FS_17.png",
-      "FS 19": "img/Big_Bud_747_FS_19.png"
+      "FS 22": "img/Big_Bud_747_FS_22.webp",
+      "FS 17": "img/Big_Bud_747_FS_17.webp",
+      "FS 19": "img/Big_Bud_747_FS_19.webp"
     }
   },
   {
@@ -11663,16 +11663,16 @@ const machines = [
     "dlcTags": [
       "FS 17: BigBud"
     ],
-    "image": "img/Agrisem_Cultiplow_Platinum_8m_FS_22.png",
+    "image": "img/Agrisem_Cultiplow_Platinum_8m_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/agrisem/agrisemCultiplowPlatinum8m.xml",
     "mass": 7240,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Agrisem_Cultiplow_Platinum_8m_FS_22.png",
-      "FS 17": "img/AGRISEM_Cultiplow_Platinum_8m_FS_17.png",
-      "FS 19": "img/Agrisem_Cultiplow_Platinum_8m_FS_19.png"
+      "FS 22": "img/Agrisem_Cultiplow_Platinum_8m_FS_22.webp",
+      "FS 17": "img/AGRISEM_Cultiplow_Platinum_8m_FS_17.webp",
+      "FS 19": "img/Agrisem_Cultiplow_Platinum_8m_FS_19.webp"
     }
   },
   {
@@ -11696,12 +11696,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Bednar SWIFTER SM 18000"
     ],
-    "image": "img/Bednar_SWIFTER_SM_18000_FS_22.png",
+    "image": "img/Bednar_SWIFTER_SM_18000_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/bednar/bednarSM18000.xml",
     "images": {
-      "FS 22": "img/Bednar_SWIFTER_SM_18000_FS_22.png",
-      "FS 17": "img/Bednar_SWIFTER_SM_18000_FS_17.png",
-      "FS 19": "img/Bednar_SWIFTER_SM_18000_FS_19.png"
+      "FS 22": "img/Bednar_SWIFTER_SM_18000_FS_22.webp",
+      "FS 17": "img/Bednar_SWIFTER_SM_18000_FS_17.webp",
+      "FS 19": "img/Bednar_SWIFTER_SM_18000_FS_19.webp"
     }
   },
   {
@@ -11725,12 +11725,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Flexicoil ST820"
     ],
-    "image": "img/Flexi-Coil_ST820_FS_22.png",
+    "image": "img/Flexi-Coil_ST820_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/flexicoil/flexicoilST820.xml",
     "images": {
-      "FS 22": "img/Flexi-Coil_ST820_FS_22.png",
-      "FS 17": "img/Flexi-Coil_ST820_FS_17.png",
-      "FS 19": "img/Flexi-Coil_ST820_FS_19.png"
+      "FS 22": "img/Flexi-Coil_ST820_FS_22.webp",
+      "FS 17": "img/Flexi-Coil_ST820_FS_17.webp",
+      "FS 19": "img/Flexi-Coil_ST820_FS_19.webp"
     }
   },
   {
@@ -11752,11 +11752,11 @@ const machines = [
     "dlcTags": [
       "FS 17: BigBud"
     ],
-    "image": "img/Great_Plains_YP-2425A_FS_19.png",
+    "image": "img/Great_Plains_YP-2425A_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/greatPlains/greatPlainsYP2425A.xml",
     "images": {
-      "FS 19": "img/Great_Plains_YP-2425A_FS_19.png",
-      "FS 17": "img/Great_Plains_YP-2425A_FS_17.png"
+      "FS 19": "img/Great_Plains_YP-2425A_FS_19.webp",
+      "FS 17": "img/Great_Plains_YP-2425A_FS_17.webp"
     }
   },
   {
@@ -11780,12 +11780,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Gregoire Besson SPSL9"
     ],
-    "image": "img/Grégoire-Besson_SPSL_9_FS_22.png",
+    "image": "img/Grégoire-Besson_SPSL_9_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/gregoireBesson/gregoireBessonSPSL9.xml",
     "images": {
-      "FS 22": "img/Grégoire-Besson_SPSL_9_FS_22.png",
-      "FS 17": "img/Grégoire-Besson_SPSL_9_FS_17.png",
-      "FS 19": "img/Grégoire-Besson_SPSL_9_FS_19.png"
+      "FS 22": "img/Grégoire-Besson_SPSL_9_FS_22.webp",
+      "FS 17": "img/Grégoire-Besson_SPSL_9_FS_17.webp",
+      "FS 19": "img/Grégoire-Besson_SPSL_9_FS_19.webp"
     }
   },
   {
@@ -11809,12 +11809,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Hatzenbichler Terminator 18 / TH 1400"
     ],
-    "image": "img/Hatzenbichler_TERMINATOR_TH18_FS_22.png",
+    "image": "img/Hatzenbichler_TERMINATOR_TH18_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/hatzenbichler/hatzenbichlerTerminator18.xml",
     "images": {
-      "FS 22": "img/Hatzenbichler_TERMINATOR_TH18_FS_22.png",
-      "FS 17": "img/Hatzenbichler_TERMINATOR_TH18_FS_17.png",
-      "FS 19": "img/Hatzenbichler_TERMINATOR_TH18_FS_19.png"
+      "FS 22": "img/Hatzenbichler_TERMINATOR_TH18_FS_22.webp",
+      "FS 17": "img/Hatzenbichler_TERMINATOR_TH18_FS_17.webp",
+      "FS 19": "img/Hatzenbichler_TERMINATOR_TH18_FS_19.webp"
     }
   },
   {
@@ -11835,10 +11835,10 @@ const machines = [
     "dlcTags": [
       "FS 17: BigBud"
     ],
-    "image": "img/Seed_Hawk_XL_Toolbar_84FT_FS_17.png",
+    "image": "img/Seed_Hawk_XL_Toolbar_84FT_FS_17.webp",
     "notes": "Ścieżka: vehicles/tools/seedHawk/seedHawkXLAirDrill84.xml",
     "images": {
-      "FS 17": "img/Seed_Hawk_XL_Toolbar_84FT_FS_17.png"
+      "FS 17": "img/Seed_Hawk_XL_Toolbar_84FT_FS_17.webp"
     }
   },
   {
@@ -11861,11 +11861,11 @@ const machines = [
       "FS 17: BigBud",
       "FS 19: Brent Avalanche 1596"
     ],
-    "image": "img/Brent_Avalanche_1596_FS_19.png",
+    "image": "img/Brent_Avalanche_1596_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailer/brent/brentAvalanche1596.xml",
     "images": {
-      "FS 19": "img/Brent_Avalanche_1596_FS_19.png",
-      "FS 17": "img/Brent_Avalanche_1596_FS_17.png"
+      "FS 19": "img/Brent_Avalanche_1596_FS_19.webp",
+      "FS 17": "img/Brent_Avalanche_1596_FS_17.webp"
     }
   },
   {
@@ -11888,11 +11888,11 @@ const machines = [
       "FS 17: BigBud",
       "FS 19: Brochard EV 2200"
     ],
-    "image": "img/Brochard_EV2200-120WR_FS_19.png",
+    "image": "img/Brochard_EV2200-120WR_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailer/brochard/brochardEV2200.xml | ZIP: FS19_brochardEV2200.zip -> brochardEV2200.xml",
     "images": {
-      "FS 17": "img/Brochard_Constructeur_EV2200-120WR_FS_17.png",
-      "FS 19": "img/Brochard_EV2200-120WR_FS_19.png"
+      "FS 17": "img/Brochard_Constructeur_EV2200-120WR_FS_17.webp",
+      "FS 19": "img/Brochard_EV2200-120WR_FS_19.webp"
     }
   },
   {
@@ -11916,12 +11916,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Gregoire Besson SPSL9"
     ],
-    "image": "img/Grégoire-Besson_TRAILED_LIFTER_FS_22.png",
+    "image": "img/Grégoire-Besson_TRAILED_LIFTER_FS_22.webp",
     "notes": "Ścieżka: vehicles/trailer/gregoireBesson/trailedLifter.xml",
     "images": {
-      "FS 22": "img/Grégoire-Besson_TRAILED_LIFTER_FS_22.png",
-      "FS 17": "img/Grégoire-Besson_TRAILED_LIFTER_FS_17.png",
-      "FS 19": "img/Grégoire-Besson_TRAILED_LIFTER_FS_19.png"
+      "FS 22": "img/Grégoire-Besson_TRAILED_LIFTER_FS_22.webp",
+      "FS 17": "img/Grégoire-Besson_TRAILED_LIFTER_FS_17.webp",
+      "FS 19": "img/Grégoire-Besson_TRAILED_LIFTER_FS_19.webp"
     }
   },
   {
@@ -11945,12 +11945,12 @@ const machines = [
       "FS 17: BigBud",
       "FS 22: Hatzenbichler Terminator 18 / TH 1400"
     ],
-    "image": "img/Hatzenbichler_TH1400_FS_22.png",
+    "image": "img/Hatzenbichler_TH1400_FS_22.webp",
     "notes": "Ścieżka: vehicles/trailer/hatzenbichler/hatzenbichlerTH1400.xml",
     "images": {
-      "FS 22": "img/Hatzenbichler_TH1400_FS_22.png",
-      "FS 17": "img/Hatzenbichler_TH1400_FS_17.png",
-      "FS 19": "img/Hatzenbichler_TH1400_FS_19.png"
+      "FS 22": "img/Hatzenbichler_TH1400_FS_22.webp",
+      "FS 17": "img/Hatzenbichler_TH1400_FS_17.webp",
+      "FS 19": "img/Hatzenbichler_TH1400_FS_19.webp"
     }
   },
   {
@@ -11971,10 +11971,10 @@ const machines = [
     "dlcTags": [
       "FS 17: BigBud"
     ],
-    "image": "img/Seed_Hawk_980_Air_Cart_FS_17.png",
+    "image": "img/Seed_Hawk_980_Air_Cart_FS_17.webp",
     "notes": "Ścieżka: vehicles/trailer/seedHawk/seedHawk980AirCart.xml",
     "images": {
-      "FS 17": "img/Seed_Hawk_980_Air_Cart_FS_17.png"
+      "FS 17": "img/Seed_Hawk_980_Air_Cart_FS_17.webp"
     }
   },
   {
@@ -11996,11 +11996,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_AXIS_402_M-EMC-W_FS_19.png",
+    "image": "img/Kuhn_AXIS_402_M-EMC-W_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnAxis402.xml",
     "images": {
-      "FS 19": "img/Kuhn_AXIS_402_M-EMC-W_FS_19.png",
-      "FS 17": "img/Kuhn_AXIS_402_M-EMC-W_FS_17.png"
+      "FS 19": "img/Kuhn_AXIS_402_M-EMC-W_FS_19.webp",
+      "FS 17": "img/Kuhn_AXIS_402_M-EMC-W_FS_17.webp"
     }
   },
   {
@@ -12022,11 +12022,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_BTF_4000_FS_19.png",
+    "image": "img/Kuhn_BTF_4000_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnBTF4000.xml",
     "images": {
-      "FS 19": "img/Kuhn_BTF_4000_FS_19.png",
-      "FS 17": "img/Kuhn_BTF_4000_FS_17.png"
+      "FS 19": "img/Kuhn_BTF_4000_FS_19.webp",
+      "FS 17": "img/Kuhn_BTF_4000_FS_17.webp"
     }
   },
   {
@@ -12051,17 +12051,17 @@ const machines = [
       "FS 17: Kuhn",
       "FS 25: Kuhn DC 401"
     ],
-    "image": "img/Kuhn_DC_401_FS_25.png",
+    "image": "img/Kuhn_DC_401_FS_25.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnDC401.xml",
     "mass": 925,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_DC_401_FS_25.png",
-      "FS 17": "img/Kuhn_DC_401_FS_17.png",
-      "FS 19": "img/Kuhn_DC_401_FS_19.png",
-      "FS 22": "img/Kuhn_DC_401_FS_22.png"
+      "FS 25": "img/Kuhn_DC_401_FS_25.webp",
+      "FS 17": "img/Kuhn_DC_401_FS_17.webp",
+      "FS 19": "img/Kuhn_DC_401_FS_19.webp",
+      "FS 22": "img/Kuhn_DC_401_FS_22.webp"
     }
   },
   {
@@ -12082,10 +12082,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_DELTIS_1302_MEA3_FS_17.png",
+    "image": "img/Kuhn_DELTIS_1302_MEA3_FS_17.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnDeltis1302.xml",
     "images": {
-      "FS 17": "img/Kuhn_DELTIS_1302_MEA3_FS_17.png"
+      "FS 17": "img/Kuhn_DELTIS_1302_MEA3_FS_17.webp"
     }
   },
   {
@@ -12107,11 +12107,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_DISCOLANDER_XM_52_FS_19.png",
+    "image": "img/Kuhn_DISCOLANDER_XM_52_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnDiscolanderXM.xml",
     "images": {
-      "FS 19": "img/Kuhn_DISCOLANDER_XM_52_FS_19.png",
-      "FS 17": "img/Kuhn_DISCOLANDER_XM_52_FS_17.png"
+      "FS 19": "img/Kuhn_DISCOLANDER_XM_52_FS_19.webp",
+      "FS 17": "img/Kuhn_DISCOLANDER_XM_52_FS_17.webp"
     }
   },
   {
@@ -12134,11 +12134,11 @@ const machines = [
       "FS 17: Kuhn",
       "FS 19: Kuhn Espro 3000"
     ],
-    "image": "img/Kuhn_ESPRO_3000_FS_19.png",
+    "image": "img/Kuhn_ESPRO_3000_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnEspro3000.xml",
     "images": {
-      "FS 19": "img/Kuhn_ESPRO_3000_FS_19.png",
-      "FS 17": "img/Kuhn_ESPRO_3000_FS_17.png"
+      "FS 19": "img/Kuhn_ESPRO_3000_FS_19.webp",
+      "FS 17": "img/Kuhn_ESPRO_3000_FS_17.webp"
     }
   },
   {
@@ -12159,10 +12159,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_GF_8702_FS_17.png",
+    "image": "img/Kuhn_GF_8702_FS_17.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnGF8702.xml",
     "images": {
-      "FS 17": "img/Kuhn_GF_8702_FS_17.png"
+      "FS 17": "img/Kuhn_GF_8702_FS_17.webp"
     }
   },
   {
@@ -12187,17 +12187,17 @@ const machines = [
       "FS 17: Kuhn",
       "FS 25: Kuhn GMD 4411"
     ],
-    "image": "img/Kuhn_GMD_4411_FS_25.png",
+    "image": "img/Kuhn_GMD_4411_FS_25.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnGMD4411.xml",
     "mass": 1119,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GMD_4411_FS_25.png",
-      "FS 17": "img/Kuhn_GMD_4411_FS_17.png",
-      "FS 19": "img/Kuhn_GMD_4411_FS_19.png",
-      "FS 22": "img/Kuhn_GMD_4411_FS_22.png"
+      "FS 25": "img/Kuhn_GMD_4411_FS_25.webp",
+      "FS 17": "img/Kuhn_GMD_4411_FS_17.webp",
+      "FS 19": "img/Kuhn_GMD_4411_FS_19.webp",
+      "FS 22": "img/Kuhn_GMD_4411_FS_22.webp"
     }
   },
   {
@@ -12219,11 +12219,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_HR_4004_FS_19.png",
+    "image": "img/Kuhn_HR_4004_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnHR4004.xml",
     "images": {
-      "FS 19": "img/Kuhn_HR_4004_FS_19.png",
-      "FS 17": "img/Kuhn_HR_4004_FS_17.png"
+      "FS 19": "img/Kuhn_HR_4004_FS_19.webp",
+      "FS 17": "img/Kuhn_HR_4004_FS_17.webp"
     }
   },
   {
@@ -12245,11 +12245,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_MERGE_MAXX_902_FS_19.png",
+    "image": "img/Kuhn_MERGE_MAXX_902_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnMergeMaxx902.xml",
     "images": {
-      "FS 19": "img/Kuhn_MERGE_MAXX_902_FS_19.png",
-      "FS 17": "img/Kuhn_MERGE_MAXX_902_FS_17.png"
+      "FS 19": "img/Kuhn_MERGE_MAXX_902_FS_19.webp",
+      "FS 17": "img/Kuhn_MERGE_MAXX_902_FS_17.webp"
     }
   },
   {
@@ -12271,11 +12271,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_PERFORMER_4000_FS_19.png",
+    "image": "img/Kuhn_PERFORMER_4000_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnPerformer4000.xml",
     "images": {
-      "FS 19": "img/Kuhn_PERFORMER_4000_FS_19.png",
-      "FS 17": "img/Kuhn_PERFORMER_4000_FS_17.png"
+      "FS 19": "img/Kuhn_PERFORMER_4000_FS_19.webp",
+      "FS 17": "img/Kuhn_PERFORMER_4000_FS_17.webp"
     }
   },
   {
@@ -12297,11 +12297,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_PF_1500_FS_19.png",
+    "image": "img/Kuhn_PF_1500_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnPF1500.xml",
     "images": {
-      "FS 19": "img/Kuhn_PF_1500_FS_19.png",
-      "FS 17": "img/Kuhn_PF_1500_FS_17.png"
+      "FS 19": "img/Kuhn_PF_1500_FS_19.webp",
+      "FS 17": "img/Kuhn_PF_1500_FS_17.webp"
     }
   },
   {
@@ -12324,11 +12324,11 @@ const machines = [
       "FS 17: Kuhn",
       "FS 19: kuhnPlanter3R12Rows"
     ],
-    "image": "img/Kuhn_PLANTER_3_R_12_FS_19.png",
+    "image": "img/Kuhn_PLANTER_3_R_12_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnPlanter3R12Rows.xml",
     "images": {
-      "FS 19": "img/Kuhn_PLANTER_3_R_12_FS_19.png",
-      "FS 17": "img/Kuhn_PLANTER_3_R_12_FS_17.png"
+      "FS 19": "img/Kuhn_PLANTER_3_R_12_FS_19.webp",
+      "FS 17": "img/Kuhn_PLANTER_3_R_12_FS_17.webp"
     }
   },
   {
@@ -12349,10 +12349,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_TF_1500_FS_17.png",
+    "image": "img/Kuhn_TF_1500_FS_17.webp",
     "notes": "Ścieżka: vehicles/tools/kuhn/kuhnTF1500.xml",
     "images": {
-      "FS 17": "img/Kuhn_TF_1500_FS_17.png"
+      "FS 17": "img/Kuhn_TF_1500_FS_17.webp"
     }
   },
   {
@@ -12374,11 +12374,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_FBP_3135_FS_19.png",
+    "image": "img/Kuhn_FBP_3135_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailers/kuhn/kuhnFBP3135.xml",
     "images": {
-      "FS 19": "img/Kuhn_FBP_3135_FS_19.png",
-      "FS 17": "img/Kuhn_FBP_3135_FS_17.png"
+      "FS 19": "img/Kuhn_FBP_3135_FS_19.webp",
+      "FS 17": "img/Kuhn_FBP_3135_FS_17.webp"
     }
   },
   {
@@ -12400,11 +12400,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_LSB_1290_D_FS_19.png",
+    "image": "img/Kuhn_LSB_1290_D_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailers/kuhn/kuhnLSB1290D.xml",
     "images": {
-      "FS 19": "img/Kuhn_LSB_1290_D_FS_19.png",
-      "FS 17": "img/Kuhn_LSB_1290_D_FS_17.png"
+      "FS 19": "img/Kuhn_LSB_1290_D_FS_19.webp",
+      "FS 17": "img/Kuhn_LSB_1290_D_FS_17.webp"
     }
   },
   {
@@ -12426,11 +12426,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_METRIS_4102_FS_19.png",
+    "image": "img/Kuhn_METRIS_4102_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailers/kuhn/kuhnMetris4102.xml",
     "images": {
-      "FS 19": "img/Kuhn_METRIS_4102_FS_19.png",
-      "FS 17": "img/Kuhn_METRIS_4102_FS_17.png"
+      "FS 19": "img/Kuhn_METRIS_4102_FS_19.webp",
+      "FS 17": "img/Kuhn_METRIS_4102_FS_17.webp"
     }
   },
   {
@@ -12454,7 +12454,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Kuhn"
     ],
-    "image": "img/Kuhn_SW_4014_FS_25.png",
+    "image": "img/Kuhn_SW_4014_FS_25.webp",
     "notes": "Ścieżka: vehicles/trailers/kuhn/kuhnSW4014.xml",
     "mass": 2650,
     "fillTypes": [
@@ -12465,10 +12465,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_SW_4014_FS_25.png",
-      "FS 17": "img/Kuhn_SW_4014_FS_17.png",
-      "FS 19": "img/Kuhn_SW_4014_FS_19.png",
-      "FS 22": "img/Kuhn_SW_4014_FS_22.png"
+      "FS 25": "img/Kuhn_SW_4014_FS_25.webp",
+      "FS 17": "img/Kuhn_SW_4014_FS_17.webp",
+      "FS 19": "img/Kuhn_SW_4014_FS_19.webp",
+      "FS 22": "img/Kuhn_SW_4014_FS_22.webp"
     }
   },
   {
@@ -12490,11 +12490,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/FMŻ_Z056H_FS_19.png",
+    "image": "img/FMŻ_Z056H_FS_19.webp",
     "notes": "Ścieżka: vehicles/cutters/bizon/bizonZ056Header.xml",
     "images": {
-      "FS 19": "img/FMŻ_Z056H_FS_19.png",
-      "FS 17": "img/FMŻ_Z056H_FS_17.png"
+      "FS 19": "img/FMŻ_Z056H_FS_19.webp",
+      "FS 17": "img/FMŻ_Z056H_FS_17.webp"
     }
   },
   {
@@ -12516,11 +12516,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/FMŻ_BIZON_SUPER_Z056_FS_19.png",
+    "image": "img/FMŻ_BIZON_SUPER_Z056_FS_19.webp",
     "notes": "Ścieżka: vehicles/steerable/bizon/bizonZ056.xml",
     "images": {
-      "FS 19": "img/FMŻ_BIZON_SUPER_Z056_FS_19.png",
-      "FS 17": "img/FMŻ_BIZON_SUPER_Z056_FS_17.png"
+      "FS 19": "img/FMŻ_BIZON_SUPER_Z056_FS_19.webp",
+      "FS 17": "img/FMŻ_BIZON_SUPER_Z056_FS_17.webp"
     }
   },
   {
@@ -12541,10 +12541,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Case_IH_A8800_Multi-Row_FS_17.png",
+    "image": "img/Case_IH_A8800_Multi-Row_FS_17.webp",
     "notes": "Ścieżka: vehicles/steerable/caseIH/CaseIHA8800MR.xml",
     "images": {
-      "FS 17": "img/Case_IH_A8800_Multi-Row_FS_17.png"
+      "FS 17": "img/Case_IH_A8800_Multi-Row_FS_17.webp"
     }
   },
   {
@@ -12565,10 +12565,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Lizard_Convertible_FS_17.png",
+    "image": "img/Lizard_Convertible_FS_17.webp",
     "notes": "Ścieżka: vehicles/steerable/lizard/convertible.xml",
     "images": {
-      "FS 17": "img/Lizard_Convertible_FS_17.png"
+      "FS 17": "img/Lizard_Convertible_FS_17.webp"
     }
   },
   {
@@ -12589,10 +12589,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Massey_Ferguson_MF_4709_FS_17.png",
+    "image": "img/Massey_Ferguson_MF_4709_FS_17.webp",
     "notes": "Ścieżka: vehicles/steerable/masseyFerguson/MF4700.xml",
     "images": {
-      "FS 17": "img/Massey_Ferguson_MF_4709_FS_17.png"
+      "FS 17": "img/Massey_Ferguson_MF_4709_FS_17.webp"
     }
   },
   {
@@ -12618,13 +12618,13 @@ const machines = [
       "FS 22: Stara Imperador 3.0",
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Stara_Imperador_30_FS_25.png",
+    "image": "img/Stara_Imperador_30_FS_25.webp",
     "notes": "Ścieżka: vehicles/steerable/stara/staraImperador3.xml",
     "images": {
-      "FS 25": "img/Stara_Imperador_30_FS_25.png",
-      "FS 17": "img/Stara_Imperador_30_FS_17.png",
-      "FS 19": "img/Stara_Imperador_30_FS_19.png",
-      "FS 22": "img/Stara_Imperador_30_FS_22.png"
+      "FS 25": "img/Stara_Imperador_30_FS_25.webp",
+      "FS 17": "img/Stara_Imperador_30_FS_17.webp",
+      "FS 19": "img/Stara_Imperador_30_FS_19.webp",
+      "FS 22": "img/Stara_Imperador_30_FS_22.webp"
     }
   },
   {
@@ -12646,11 +12646,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_ST_MAX_105_FS_19.png",
+    "image": "img/Stara_ST_MAX_105_FS_19.webp",
     "notes": "Ścieżka: vehicles/steerable/stara/staraSTMax105.xml",
     "images": {
-      "FS 19": "img/Stara_ST_MAX_105_FS_19.png",
-      "FS 17": "img/Stara_ST_MAX_105_FS_17.png"
+      "FS 19": "img/Stara_ST_MAX_105_FS_19.webp",
+      "FS 17": "img/Stara_ST_MAX_105_FS_17.webp"
     }
   },
   {
@@ -12671,10 +12671,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_ST_MAX_150-180_FS_17.png",
+    "image": "img/Stara_ST_MAX_150-180_FS_17.webp",
     "notes": "Ścieżka: vehicles/steerable/stara/staraSTMax150.xml",
     "images": {
-      "FS 17": "img/Stara_ST_MAX_150-180_FS_17.png"
+      "FS 17": "img/Stara_ST_MAX_150-180_FS_17.webp"
     }
   },
   {
@@ -12698,12 +12698,12 @@ const machines = [
       "FS 17: Platinum",
       "FS 22: TT Big TT"
     ],
-    "image": "img/TT_Big_TT_FS_22.png",
+    "image": "img/TT_Big_TT_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/doblett/doblettBigTT.xml",
     "images": {
-      "FS 22": "img/TT_Big_TT_FS_22.png",
-      "FS 17": "img/TT_Big_TT_FS_17.png",
-      "FS 19": "img/TT_Big_TT_FS_19.png"
+      "FS 22": "img/TT_Big_TT_FS_22.webp",
+      "FS 17": "img/TT_Big_TT_FS_17.webp",
+      "FS 19": "img/TT_Big_TT_FS_19.webp"
     }
   },
   {
@@ -12727,7 +12727,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/TT_Colossus_10000_FS_25.png",
+    "image": "img/TT_Colossus_10000_FS_25.webp",
     "notes": "Ścieżka: vehicles/tools/doblett/doblettColosus10000.xml",
     "mass": 7300,
     "fillTypes": [
@@ -12737,10 +12737,10 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/TT_Colossus_10000_FS_25.png",
-      "FS 17": "img/TT_Colossus_10000_FS_17.png",
-      "FS 19": "img/TT_Colossus_10000_FS_19.png",
-      "FS 22": "img/TT_Colossus_10000_FS_22.png"
+      "FS 25": "img/TT_Colossus_10000_FS_25.webp",
+      "FS 17": "img/TT_Colossus_10000_FS_17.webp",
+      "FS 19": "img/TT_Colossus_10000_FS_19.webp",
+      "FS 22": "img/TT_Colossus_10000_FS_22.webp"
     }
   },
   {
@@ -12764,12 +12764,12 @@ const machines = [
       "FS 17: Platinum",
       "FS 22: TT Multicultivator 5-in-1"
     ],
-    "image": "img/TT_Multicultivator_5-in-1_FS_22.png",
+    "image": "img/TT_Multicultivator_5-in-1_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/doblett/doblettMulticultivator.xml",
     "images": {
-      "FS 22": "img/TT_Multicultivator_5-in-1_FS_22.png",
-      "FS 17": "img/TT_Multicultivator_5-in-1_FS_17.png",
-      "FS 19": "img/TT_Multicultivator_5-in-1_FS_19.png"
+      "FS 22": "img/TT_Multicultivator_5-in-1_FS_22.webp",
+      "FS 17": "img/TT_Multicultivator_5-in-1_FS_17.webp",
+      "FS 19": "img/TT_Multicultivator_5-in-1_FS_19.webp"
     }
   },
   {
@@ -12793,12 +12793,12 @@ const machines = [
       "FS 17: Platinum",
       "FS 22: TT8022 Drive-less"
     ],
-    "image": "img/TT_TT8022_Drive-less_FS_22.png",
+    "image": "img/TT_TT8022_Drive-less_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/doblett/doblettTT8022.xml",
     "images": {
-      "FS 22": "img/TT_TT8022_Drive-less_FS_22.png",
-      "FS 17": "img/TT_TT8022_Drive-less_FS_17.png",
-      "FS 19": "img/TT_TT8022_Drive-less_FS_19.png"
+      "FS 22": "img/TT_TT8022_Drive-less_FS_22.webp",
+      "FS 17": "img/TT_TT8022_Drive-less_FS_17.webp",
+      "FS 19": "img/TT_TT8022_Drive-less_FS_19.webp"
     }
   },
   {
@@ -12822,7 +12822,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Gessner_Single_Row_Billet_Planter_FS_25.png",
+    "image": "img/Gessner_Single_Row_Billet_Planter_FS_25.webp",
     "notes": "Ścieżka: vehicles/tools/gessner/gessnerSingleRow.xml | Ścieżka: data/vehicles/gessner/singleRow/singleRow.xml",
     "mass": 1700,
     "fillTypes": [
@@ -12835,10 +12835,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 17": "img/Gessner_Industries_Single_Row_Billet_Planter_FS_17.png",
-      "FS 19": "img/Gessner_Single_Row_Billet_Planter_FS_19.png",
-      "FS 22": "img/Gessner_Single_Row_Billet_Planter_FS_22.png",
-      "FS 25": "img/Gessner_Single_Row_Billet_Planter_FS_25.png"
+      "FS 17": "img/Gessner_Industries_Single_Row_Billet_Planter_FS_17.webp",
+      "FS 19": "img/Gessner_Single_Row_Billet_Planter_FS_19.webp",
+      "FS 22": "img/Gessner_Single_Row_Billet_Planter_FS_22.webp",
+      "FS 25": "img/Gessner_Single_Row_Billet_Planter_FS_25.webp"
     }
   },
   {
@@ -12862,7 +12862,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Gessner_Two_Row_Billet_Planter_FS_25.png",
+    "image": "img/Gessner_Two_Row_Billet_Planter_FS_25.webp",
     "notes": "Ścieżka: vehicles/tools/gessner/gessnerTwoRow.xml | Ścieżka: data/vehicles/gessner/twoRow/twoRow.xml",
     "mass": 1350,
     "fillTypes": [
@@ -12875,10 +12875,10 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 17": "img/Gessner_Industries_Two_Row_Billet_Planter_FS_17.png",
-      "FS 19": "img/Gessner_Two_Row_Billet_Planter_FS_19.png",
-      "FS 22": "img/Gessner_Two_Row_Billet_Planter_FS_22.png",
-      "FS 25": "img/Gessner_Two_Row_Billet_Planter_FS_25.png"
+      "FS 17": "img/Gessner_Industries_Two_Row_Billet_Planter_FS_17.webp",
+      "FS 19": "img/Gessner_Two_Row_Billet_Planter_FS_19.webp",
+      "FS 22": "img/Gessner_Two_Row_Billet_Planter_FS_22.webp",
+      "FS 25": "img/Gessner_Two_Row_Billet_Planter_FS_25.webp"
     }
   },
   {
@@ -12901,7 +12901,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Lizard_SWT_7_FS_22.png",
+    "image": "img/Lizard_SWT_7_FS_22.webp",
     "notes": "Ścieżka: vehicles/tools/lizard/lizardSWT7.xml",
     "mass": 3000,
     "fillTypes": [
@@ -12912,9 +12912,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Lizard_SWT_7_FS_22.png",
-      "FS 17": "img/Lizard_SWT_7_FS_17.png",
-      "FS 19": "img/Lizard_SWT_7_FS_19.png"
+      "FS 22": "img/Lizard_SWT_7_FS_22.webp",
+      "FS 17": "img/Lizard_SWT_7_FS_17.webp",
+      "FS 19": "img/Lizard_SWT_7_FS_19.webp"
     }
   },
   {
@@ -12936,11 +12936,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_Ceres_Master_3570_FS_19.png",
+    "image": "img/Stara_Ceres_Master_3570_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/stara/staraCeresMaster3570.xml",
     "images": {
-      "FS 19": "img/Stara_Ceres_Master_3570_FS_19.png",
-      "FS 17": "img/Stara_Ceres_Master_3570_FS_17.png"
+      "FS 19": "img/Stara_Ceres_Master_3570_FS_19.webp",
+      "FS 17": "img/Stara_Ceres_Master_3570_FS_17.webp"
     }
   },
   {
@@ -12962,11 +12962,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_Estrela_32_FS_19.png",
+    "image": "img/Stara_Estrela_32_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/stara/staraEstrela32.xml",
     "images": {
-      "FS 19": "img/Stara_Estrela_32_FS_19.png",
-      "FS 17": "img/Stara_Estrela_32_FS_17.png"
+      "FS 19": "img/Stara_Estrela_32_FS_19.webp",
+      "FS 17": "img/Stara_Estrela_32_FS_17.webp"
     }
   },
   {
@@ -12988,11 +12988,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_Fox_11_FS_19.png",
+    "image": "img/Stara_Fox_11_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/stara/staraFox11.xml",
     "images": {
-      "FS 19": "img/Stara_Fox_11_FS_19.png",
-      "FS 17": "img/Stara_Fox_11_FS_17.png"
+      "FS 19": "img/Stara_Fox_11_FS_19.webp",
+      "FS 17": "img/Stara_Fox_11_FS_17.webp"
     }
   },
   {
@@ -13014,11 +13014,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Stara_Asa_Laser_CR-DCR_13_FS_19.png",
+    "image": "img/Stara_Asa_Laser_CR-DCR_13_FS_19.webp",
     "notes": "Ścieżka: vehicles/tools/stara/stara_AsaLaser.xml",
     "images": {
-      "FS 19": "img/Stara_Asa_Laser_CR-DCR_13_FS_19.png",
-      "FS 17": "img/Stara_Asa_Laser_CR-DCR_13_FS_17.png"
+      "FS 19": "img/Stara_Asa_Laser_CR-DCR_13_FS_19.webp",
+      "FS 17": "img/Stara_Asa_Laser_CR-DCR_13_FS_17.webp"
     }
   },
   {
@@ -13040,11 +13040,11 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Lizard_Cana_Trans_600_FS_19.png",
+    "image": "img/Lizard_Cana_Trans_600_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailer/lizard/canaTrans600.xml",
     "images": {
-      "FS 19": "img/Lizard_Cana_Trans_600_FS_19.png",
-      "FS 17": "img/Lizard_Cana_Trans_600_FS_17.png"
+      "FS 19": "img/Lizard_Cana_Trans_600_FS_19.webp",
+      "FS 17": "img/Lizard_Cana_Trans_600_FS_17.webp"
     }
   },
   {
@@ -13068,7 +13068,7 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/Massey_Ferguson_MF_3012_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_3012_FS_25.webp",
     "notes": "Ścieżka: vehicles/trailer/masseyFerguson/mf3012.xml",
     "mass": 6600,
     "fillTypes": [
@@ -13078,10 +13078,10 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_3012_FS_25.png",
-      "FS 17": "img/Massey_Ferguson_MF_3012_FS_17.png",
-      "FS 19": "img/Massey_Ferguson_MF_3012_FS_19.png",
-      "FS 22": "img/Massey_Ferguson_MF_3012_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_3012_FS_25.webp",
+      "FS 17": "img/Massey_Ferguson_MF_3012_FS_17.webp",
+      "FS 19": "img/Massey_Ferguson_MF_3012_FS_19.webp",
+      "FS 22": "img/Massey_Ferguson_MF_3012_FS_22.webp"
     }
   },
   {
@@ -13102,10 +13102,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/RANDON_Przyczepa_na_trzcinę_cukrową_FS_17.png",
+    "image": "img/RANDON_Przyczepa_na_trzcinę_cukrową_FS_17.webp",
     "notes": "Ścieżka: vehicles/trailer/randon/randonCanavieiro.xml",
     "images": {
-      "FS 17": "img/RANDON_Przyczepa_na_trzcinę_cukrową_FS_17.png"
+      "FS 17": "img/RANDON_Przyczepa_na_trzcinę_cukrową_FS_17.webp"
     }
   },
   {
@@ -13126,10 +13126,10 @@ const machines = [
     "dlcTags": [
       "FS 17: Platinum"
     ],
-    "image": "img/RANDON_Naczepa_na_trzcinę_cukrową_FS_17.png",
+    "image": "img/RANDON_Naczepa_na_trzcinę_cukrową_FS_17.webp",
     "notes": "Ścieżka: vehicles/trailer/randon/randonCanavieiroSemi.xml",
     "images": {
-      "FS 17": "img/RANDON_Naczepa_na_trzcinę_cukrową_FS_17.png"
+      "FS 17": "img/RANDON_Naczepa_na_trzcinę_cukrową_FS_17.webp"
     }
   },
   {
@@ -13152,11 +13152,11 @@ const machines = [
       "FS 17: Platinum",
       "FS 19: Stara Reboke Ninja 33000"
     ],
-    "image": "img/Stara_Reboke_Ninja_33000_FS_19.png",
+    "image": "img/Stara_Reboke_Ninja_33000_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailer/stara/staraRebokeNinja33000.xml",
     "images": {
-      "FS 19": "img/Stara_Reboke_Ninja_33000_FS_19.png",
-      "FS 17": "img/Stara_Reboke_Ninja_33000_FS_17.png"
+      "FS 19": "img/Stara_Reboke_Ninja_33000_FS_19.webp",
+      "FS 17": "img/Stara_Reboke_Ninja_33000_FS_17.webp"
     }
   },
   {
@@ -13180,7 +13180,7 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_RR-XL_9x45_FS_25.png",
+    "image": "img/Ropa_RR-XL_9x45_FS_25.webp",
     "notes": "Ścieżka: vehicles/cutters/ropaRRXL9.xml | Ścieżka: data/vehicles/ropa/rrXLTrailer/rrXLTrailer.xml",
     "mass": 2500,
     "fillTypes": [
@@ -13190,10 +13190,10 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Ropa_RR-XL_9x45_FS_25.png",
-      "FS 17": "img/Ropa_RR-XL_9x45_FS_17.png",
-      "FS 19": "img/Ropa_RR-XL_9x45_FS_19.png",
-      "FS 22": "img/Ropa_RR-XL_9x45_FS_22.png"
+      "FS 25": "img/Ropa_RR-XL_9x45_FS_25.webp",
+      "FS 17": "img/Ropa_RR-XL_9x45_FS_17.webp",
+      "FS 19": "img/Ropa_RR-XL_9x45_FS_19.webp",
+      "FS 22": "img/Ropa_RR-XL_9x45_FS_22.webp"
     }
   },
   {
@@ -13217,17 +13217,17 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_Maus_5_FS_25.png",
+    "image": "img/Ropa_Maus_5_FS_25.webp",
     "notes": "Ścieżka: vehicles/steerable/ropaMaus5/ropaMaus5.xml",
     "mass": 27850,
     "fillTypes": [
       "sugarBeet"
     ],
     "images": {
-      "FS 25": "img/Ropa_Maus_5_FS_25.png",
-      "FS 17": "img/Ropa_Maus_5_FS_17.png",
-      "FS 19": "img/Ropa_Maus_5_FS_19.png",
-      "FS 22": "img/Ropa_Maus_5_FS_22.png"
+      "FS 25": "img/Ropa_Maus_5_FS_25.webp",
+      "FS 17": "img/Ropa_Maus_5_FS_17.webp",
+      "FS 19": "img/Ropa_Maus_5_FS_19.webp",
+      "FS 22": "img/Ropa_Maus_5_FS_22.webp"
     }
   },
   {
@@ -13251,17 +13251,17 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_NawaRo-Maus_FS_25.png",
+    "image": "img/Ropa_NawaRo-Maus_FS_25.webp",
     "notes": "Ścieżka: vehicles/steerable/ropaMaus5/ropaNawaRoMaus.xml",
     "mass": 27650,
     "fillTypes": [
       "loadingVehicle"
     ],
     "images": {
-      "FS 25": "img/Ropa_NawaRo-Maus_FS_25.png",
-      "FS 17": "img/Ropa_NawaRo-Maus_FS_17.png",
-      "FS 19": "img/Ropa_NawaRo-Maus_FS_19.png",
-      "FS 22": "img/Ropa_NawaRo-Maus_FS_22.png"
+      "FS 25": "img/Ropa_NawaRo-Maus_FS_25.webp",
+      "FS 17": "img/Ropa_NawaRo-Maus_FS_17.webp",
+      "FS 19": "img/Ropa_NawaRo-Maus_FS_19.webp",
+      "FS 22": "img/Ropa_NawaRo-Maus_FS_22.webp"
     }
   },
   {
@@ -13283,11 +13283,11 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_Tiger_6_XL_FS_19.png",
+    "image": "img/Ropa_Tiger_6_XL_FS_19.webp",
     "notes": "Ścieżka: vehicles/steerable/ropaTiger6/ropaTiger6.xml",
     "images": {
-      "FS 19": "img/Ropa_Tiger_6_XL_FS_19.png",
-      "FS 17": "img/Ropa_Tiger_6_XL_FS_17.png"
+      "FS 19": "img/Ropa_Tiger_6_XL_FS_19.webp",
+      "FS 17": "img/Ropa_Tiger_6_XL_FS_17.webp"
     }
   },
   {
@@ -13310,7 +13310,7 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_Keiler_2_FS_22.png",
+    "image": "img/Ropa_Keiler_2_FS_22.webp",
     "notes": "Ścieżka: vehicles/trailers/ropaKeiler2.xml",
     "mass": 12000,
     "fillTypes": [
@@ -13320,9 +13320,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Ropa_Keiler_2_FS_22.png",
-      "FS 17": "img/Ropa_Keiler_2_FS_17.png",
-      "FS 19": "img/Ropa_Keiler_2_FS_19.png"
+      "FS 22": "img/Ropa_Keiler_2_FS_22.webp",
+      "FS 17": "img/Ropa_Keiler_2_FS_17.webp",
+      "FS 19": "img/Ropa_Keiler_2_FS_19.webp"
     }
   },
   {
@@ -13344,11 +13344,11 @@ const machines = [
     "dlcTags": [
       "FS 17: ROPA"
     ],
-    "image": "img/Ropa_Transport_RR-XL_9x45_FS_19.png",
+    "image": "img/Ropa_Transport_RR-XL_9x45_FS_19.webp",
     "notes": "Ścieżka: vehicles/trailers/ropaRRXLTrailer.xml",
     "images": {
-      "FS 19": "img/Ropa_Transport_RR-XL_9x45_FS_19.png",
-      "FS 17": "img/Ropa_Transport_RR-XL_9x45_FS_17.png"
+      "FS 19": "img/Ropa_Transport_RR-XL_9x45_FS_19.webp",
+      "FS 17": "img/Ropa_Transport_RR-XL_9x45_FS_17.webp"
     }
   },
   {
@@ -13370,10 +13370,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Agco_DynaFlex_9255_FS_19.png",
+    "image": "img/Agco_DynaFlex_9255_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/agco/dynaFlex9255/dynaFlex9255.xml",
     "images": {
-      "FS 19": "img/Agco_DynaFlex_9255_FS_19.png"
+      "FS 19": "img/Agco_DynaFlex_9255_FS_19.webp"
     }
   },
   {
@@ -13392,10 +13392,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Agco_IDEAL_FS_19.png",
+    "image": "img/Agco_IDEAL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/agco/ideal9/IDEAL9.xml",
     "images": {
-      "FS 19": "img/Agco_IDEAL_FS_19.png"
+      "FS 19": "img/Agco_IDEAL_FS_19.webp"
     }
   },
   {
@@ -13417,10 +13417,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Agco_PowerFlow_FS_19.png",
+    "image": "img/Agco_PowerFlow_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/agco/powerFlow/powerFlow.xml",
     "images": {
-      "FS 19": "img/Agco_PowerFlow_FS_19.png"
+      "FS 19": "img/Agco_PowerFlow_FS_19.webp"
     }
   },
   {
@@ -13440,15 +13440,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Agrisem_Combiplow_Gold_3M_FS_22.png",
+    "image": "img/Agrisem_Combiplow_Gold_3M_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/agrisem/agrisemCombiplow3M/agrisemCombiplow3M.xml",
     "mass": 679,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Agrisem_Combiplow_Gold_3M_FS_22.png",
-      "FS 19": "img/Agrisem_Combiplow_Gold_3M_FS_19.png"
+      "FS 22": "img/Agrisem_Combiplow_Gold_3M_FS_22.webp",
+      "FS 19": "img/Agrisem_Combiplow_Gold_3M_FS_19.webp"
     }
   },
   {
@@ -13468,15 +13468,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Agrisem_Combiplow_Gold_4M_FS_22.png",
+    "image": "img/Agrisem_Combiplow_Gold_4M_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/agrisem/agrisemCombiplow4M/agrisemCombiplow4M.xml",
     "mass": 862,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Agrisem_Combiplow_Gold_4M_FS_22.png",
-      "FS 19": "img/Agrisem_Combiplow_Gold_4M_FS_19.png"
+      "FS 22": "img/Agrisem_Combiplow_Gold_4M_FS_22.webp",
+      "FS 19": "img/Agrisem_Combiplow_Gold_4M_FS_19.webp"
     }
   },
   {
@@ -13495,10 +13495,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_POH_5_FS_19.png",
+    "image": "img/Agro-Masz_POH_5_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/agromaszPOH5/agromaszPOH5.xml",
     "images": {
-      "FS 19": "img/Agro-Masz_POH_5_FS_19.png"
+      "FS 19": "img/Agro-Masz_POH_5_FS_19.webp"
     }
   },
   {
@@ -13517,10 +13517,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_Salvis_3800_FS_19.png",
+    "image": "img/Agro-Masz_Salvis_3800_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/agromaszSalvis3800/agromaszSalvis3800.xml",
     "images": {
-      "FS 19": "img/Agro-Masz_Salvis_3800_FS_19.png"
+      "FS 19": "img/Agro-Masz_Salvis_3800_FS_19.webp"
     }
   },
   {
@@ -13540,15 +13540,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_BTC_50H_FS_22.png",
+    "image": "img/Agro-Masz_BTC_50H_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/btc50h/btc50h.xml",
     "mass": 3770,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Agro-Masz_BTC_50H_FS_22.png",
-      "FS 19": "img/Agro-Masz_BTC_50H_FS_19.png"
+      "FS 22": "img/Agro-Masz_BTC_50H_FS_22.webp",
+      "FS 19": "img/Agro-Masz_BTC_50H_FS_19.webp"
     }
   },
   {
@@ -13567,10 +13567,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Cenius_8003-2TX_Super_FS_19.png",
+    "image": "img/Amazone_Cenius_8003-2TX_Super_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/amazone/cenius80032TXSuper/cenius80032TXSuper.xml",
     "images": {
-      "FS 19": "img/Amazone_Cenius_8003-2TX_Super_FS_19.png"
+      "FS 19": "img/Amazone_Cenius_8003-2TX_Super_FS_19.webp"
     }
   },
   {
@@ -13589,10 +13589,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_D8_30_FS_19.png",
+    "image": "img/Amazone_D8_30_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/amazone/D8_30/D8_30.xml",
     "images": {
-      "FS 19": "img/Amazone_D8_30_FS_19.png"
+      "FS 19": "img/Amazone_D8_30_FS_19.webp"
     }
   },
   {
@@ -13612,7 +13612,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_FieldLiner_HTS_3106_FS_22.png",
+    "image": "img/Annaburger_FieldLiner_HTS_3106_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/fieldLinerHTS31/fieldLinerHTS31.xml",
     "mass": 9600,
     "fillTypes": [
@@ -13622,8 +13622,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Annaburger_FieldLiner_HTS_3106_FS_22.png",
-      "FS 19": "img/Annaburger_FieldLiner_HTS_3106_FS_19.png"
+      "FS 22": "img/Annaburger_FieldLiner_HTS_3106_FS_22.webp",
+      "FS 19": "img/Annaburger_FieldLiner_HTS_3106_FS_19.webp"
     }
   },
   {
@@ -13645,11 +13645,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Armatrac 1104"
     ],
-    "image": "img/Armatrac_1104_FS_22.png",
+    "image": "img/Armatrac_1104_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/armaTrac/1104/1104.xml",
     "images": {
-      "FS 22": "img/Armatrac_1104_FS_22.png",
-      "FS 19": "img/Armatrac_1104_FS_19.png"
+      "FS 22": "img/Armatrac_1104_FS_22.webp",
+      "FS 19": "img/Armatrac_1104_FS_19.webp"
     }
   },
   {
@@ -13669,7 +13669,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Bednar_FB3000-TO6000-PT6000_FS_22.png",
+    "image": "img/Bednar_FB3000-TO6000-PT6000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/bednar/terraland/terraland.xml",
     "mass": 7780,
     "fillTypes": [
@@ -13679,8 +13679,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Bednar_FB3000-TO6000-PT6000_FS_22.png",
-      "FS 19": "img/Bednar_FB3000-TO6000-PT6000_FS_19.png"
+      "FS 22": "img/Bednar_FB3000-TO6000-PT6000_FS_22.webp",
+      "FS 19": "img/Bednar_FB3000-TO6000-PT6000_FS_19.webp"
     }
   },
   {
@@ -13700,7 +13700,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Böckmann_Big_Master_Western_WCF_FS_22.png",
+    "image": "img/Böckmann_Big_Master_Western_WCF_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/bockmann/bigMasterWesternWCF/bigMasterWesternWCF.xml",
     "mass": 810,
     "attacherTypes": [
@@ -13708,8 +13708,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Böckmann_Big_Master_Western_WCF_FS_22.png",
-      "FS 19": "img/Böckmann_Big_Master_Western_WCF_FS_19.png"
+      "FS 22": "img/Böckmann_Big_Master_Western_WCF_FS_22.webp",
+      "FS 19": "img/Böckmann_Big_Master_Western_WCF_FS_19.webp"
     }
   },
   {
@@ -13730,7 +13730,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bredal_K105_FS_25.png",
+    "image": "img/Bredal_K105_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bredal/K105/k105.xml",
     "mass": 2675,
     "fillTypes": [
@@ -13741,9 +13741,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bredal_K105_FS_25.png",
-      "FS 19": "img/Bredal_K105_FS_19.png",
-      "FS 22": "img/Bredal_K105_FS_22.png"
+      "FS 25": "img/Bredal_K105_FS_25.webp",
+      "FS 19": "img/Bredal_K105_FS_19.webp",
+      "FS 22": "img/Bredal_K105_FS_22.webp"
     }
   },
   {
@@ -13762,10 +13762,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Quasar_HS16_FS_19.png",
+    "image": "img/Capello_Quasar_HS16_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/capello/quasarHS16/quasarHS16.xml",
     "images": {
-      "FS 19": "img/Capello_Quasar_HS16_FS_19.png"
+      "FS 19": "img/Capello_Quasar_HS16_FS_19.webp"
     }
   },
   {
@@ -13786,7 +13786,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Austoft_8800_Multi-Row_FS_25.png",
+    "image": "img/Case_IH_Austoft_8800_Multi-Row_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/A8800MR/A8800MR.xml",
     "mass": 17430,
     "fillTypes": [
@@ -13796,9 +13796,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Case_IH_Austoft_8800_Multi-Row_FS_25.png",
-      "FS 19": "img/Case_IH_Austoft_8800_Multi-Row_FS_19.png",
-      "FS 22": "img/Case_IH_Austoft_8800_Multi-Row_FS_22.png"
+      "FS 25": "img/Case_IH_Austoft_8800_Multi-Row_FS_25.webp",
+      "FS 19": "img/Case_IH_Austoft_8800_Multi-Row_FS_19.webp",
+      "FS 22": "img/Case_IH_Austoft_8800_Multi-Row_FS_22.webp"
     }
   },
   {
@@ -13817,10 +13817,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_9240_FS_19.png",
+    "image": "img/Case_IH_Axial-Flow_9240_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/axial9240/axial9240.xml",
     "images": {
-      "FS 19": "img/Case_IH_Axial-Flow_9240_FS_19.png"
+      "FS 19": "img/Case_IH_Axial-Flow_9240_FS_19.webp"
     }
   },
   {
@@ -13843,7 +13843,7 @@ const machines = [
     "dlcTags": [
       "FS 25: New Holland CR10.90 Pack"
     ],
-    "image": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_25.png",
+    "image": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/draper3162/draper3162.xml",
     "mass": 4450,
     "fillTypes": [
@@ -13854,9 +13854,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_25.png",
-      "FS 19": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_19.png",
-      "FS 22": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_22.png"
+      "FS 25": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_25.webp",
+      "FS 19": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_19.webp",
+      "FS 22": "img/Case_IH_3162_TerraFlex_Draper_45FT_FS_22.webp"
     }
   },
   {
@@ -13876,11 +13876,11 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Magnum_Series_FS_25.png",
+    "image": "img/Case_IH_Magnum_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/magnum/magnum.xml",
     "images": {
-      "FS 25": "img/Case_IH_Magnum_Series_FS_25.png",
-      "FS 19": "img/Case_IH_Magnum_Series_FS_19.png"
+      "FS 25": "img/Case_IH_Magnum_Series_FS_25.webp",
+      "FS 19": "img/Case_IH_Magnum_Series_FS_19.webp"
     }
   },
   {
@@ -13902,11 +13902,11 @@ const machines = [
     "dlcTags": [
       "FS 22: CASE IH Magnum 7200 Pro Series"
     ],
-    "image": "img/Case_IH_7200_Pro_Series_FS_22.png",
+    "image": "img/Case_IH_7200_Pro_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/magnum7240Pro/magnum7240Pro.xml",
     "images": {
-      "FS 22": "img/Case_IH_7200_Pro_Series_FS_22.png",
-      "FS 19": "img/Case_IH_7200_Pro_Series_FS_19.png"
+      "FS 22": "img/Case_IH_7200_Pro_Series_FS_22.webp",
+      "FS 19": "img/Case_IH_7200_Pro_Series_FS_19.webp"
     }
   },
   {
@@ -13926,7 +13926,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Maxxum_Series_FS_22.png",
+    "image": "img/Case_IH_Maxxum_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/maxxum145CVX/maxxum145CVX.xml",
     "mass": 4280,
     "attacherTypes": [
@@ -13935,8 +13935,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Maxxum_Series_FS_22.png",
-      "FS 19": "img/Case_IH_Maxxum_Series_FS_19.png"
+      "FS 22": "img/Case_IH_Maxxum_Series_FS_22.webp",
+      "FS 19": "img/Case_IH_Maxxum_Series_FS_19.webp"
     }
   },
   {
@@ -13957,16 +13957,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Module_Express_635_FS_25.png",
+    "image": "img/Case_IH_Module_Express_635_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/moduleExpress635/moduleExpress635.xml",
     "mass": 22928,
     "fillTypes": [
       "cotton"
     ],
     "images": {
-      "FS 25": "img/Case_IH_Module_Express_635_FS_25.png",
-      "FS 19": "img/Case_IH_Module_Express_635_FS_19.png",
-      "FS 22": "img/Case_IH_Module_Express_635_FS_22.png"
+      "FS 25": "img/Case_IH_Module_Express_635_FS_25.webp",
+      "FS 19": "img/Case_IH_Module_Express_635_FS_19.webp",
+      "FS 22": "img/Case_IH_Module_Express_635_FS_22.webp"
     }
   },
   {
@@ -13985,10 +13985,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Optum_Series_FS_19.png",
+    "image": "img/Case_IH_Optum_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/optum/optum.xml",
     "images": {
-      "FS 19": "img/Case_IH_Optum_Series_FS_19.png"
+      "FS 19": "img/Case_IH_Optum_Series_FS_19.webp"
     }
   },
   {
@@ -14008,11 +14008,11 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Puma_Series_FS_25.png",
+    "image": "img/Case_IH_Puma_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/puma/puma.xml",
     "images": {
-      "FS 25": "img/Case_IH_Puma_Series_FS_25.png",
-      "FS 19": "img/Case_IH_Puma_Series_FS_19.png"
+      "FS 25": "img/Case_IH_Puma_Series_FS_25.webp",
+      "FS 19": "img/Case_IH_Puma_Series_FS_19.webp"
     }
   },
   {
@@ -14031,10 +14031,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Quadtrac_Series_FS_19.png",
+    "image": "img/Case_IH_Quadtrac_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/quadtrac/quadtrac.xml",
     "images": {
-      "FS 19": "img/Case_IH_Quadtrac_Series_FS_19.png"
+      "FS 19": "img/Case_IH_Quadtrac_Series_FS_19.webp"
     }
   },
   {
@@ -14054,7 +14054,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT700_Series_FS_22.png",
+    "image": "img/Challenger_MT700_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/challenger/mt700/mt700.xml",
     "mass": 12872,
     "attacherTypes": [
@@ -14062,8 +14062,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Challenger_MT700_Series_FS_22.png",
-      "FS 19": "img/Challenger_MT700_Series_FS_19.png"
+      "FS 22": "img/Challenger_MT700_Series_FS_22.webp",
+      "FS 19": "img/Challenger_MT700_Series_FS_19.webp"
     }
   },
   {
@@ -14082,10 +14082,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT800E_Series_FS_19.png",
+    "image": "img/Challenger_MT800E_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/challenger/mt800/mt800.xml",
     "images": {
-      "FS 19": "img/Challenger_MT800E_Series_FS_19.png"
+      "FS 19": "img/Challenger_MT800E_Series_FS_19.webp"
     }
   },
   {
@@ -14104,10 +14104,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT900E_Series_FS_19.png",
+    "image": "img/Challenger_MT900E_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/challenger/mt900/mt900E.xml",
     "images": {
-      "FS 19": "img/Challenger_MT900E_Series_FS_19.png"
+      "FS 19": "img/Challenger_MT900E_Series_FS_19.webp"
     }
   },
   {
@@ -14127,15 +14127,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Düvelsdorf_Meadow_Roller_Vario_FS_22.png",
+    "image": "img/Düvelsdorf_Meadow_Roller_Vario_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/duevelsdorf/meadowRollerVario/meadowRollerVario.xml",
     "mass": 3364,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Düvelsdorf_Meadow_Roller_Vario_FS_22.png",
-      "FS 19": "img/Düvelsdorf_Meadow_Roller_Vario_FS_19.png"
+      "FS 22": "img/Düvelsdorf_Meadow_Roller_Vario_FS_22.webp",
+      "FS 19": "img/Düvelsdorf_Meadow_Roller_Vario_FS_19.webp"
     }
   },
   {
@@ -14155,7 +14155,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Düvelsdorf_MSS_3000_FS_22.png",
+    "image": "img/Düvelsdorf_MSS_3000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/duevelsdorf/MSS3000/MSS3000.xml",
     "mass": 630,
     "fillTypes": [
@@ -14166,8 +14166,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Düvelsdorf_MSS_3000_FS_22.png",
-      "FS 19": "img/Düvelsdorf_MSS_3000_FS_19.png"
+      "FS 22": "img/Düvelsdorf_MSS_3000_FS_22.webp",
+      "FS 19": "img/Düvelsdorf_MSS_3000_FS_19.webp"
     }
   },
   {
@@ -14188,7 +14188,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Elmers_Mfg_HaulMaster_FS_25.png",
+    "image": "img/Elmers_Mfg_HaulMaster_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/elmersMfg/haulMaster/haulMaster.xml",
     "mass": 10100,
     "fillTypes": [
@@ -14198,9 +14198,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Elmers_Mfg_HaulMaster_FS_25.png",
-      "FS 19": "img/Elmers_Mfg_HaulMaster_FS_19.png",
-      "FS 22": "img/Elmers_Mfg_HaulMaster_FS_22.png"
+      "FS 25": "img/Elmers_Mfg_HaulMaster_FS_25.webp",
+      "FS 19": "img/Elmers_Mfg_HaulMaster_FS_19.webp",
+      "FS 22": "img/Elmers_Mfg_HaulMaster_FS_22.webp"
     }
   },
   {
@@ -14220,7 +14220,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_500_Favorit_FS_22.png",
+    "image": "img/Fendt_500_Favorit_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fendt/favorit500/favorit500.xml",
     "mass": 4770,
     "attacherTypes": [
@@ -14229,8 +14229,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Fendt_500_Favorit_FS_22.png",
-      "FS 19": "img/Fendt_500_Favorit_FS_19.png"
+      "FS 22": "img/Fendt_500_Favorit_FS_22.webp",
+      "FS 19": "img/Fendt_500_Favorit_FS_19.webp"
     }
   },
   {
@@ -14249,10 +14249,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_1100_MT_FS_19.png",
+    "image": "img/Fendt_1100_MT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/fendt/mt1100/mt1100.xml",
     "images": {
-      "FS 19": "img/Fendt_1100_MT_FS_19.png"
+      "FS 19": "img/Fendt_1100_MT_FS_19.webp"
     }
   },
   {
@@ -14272,7 +14272,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_900_Vario_MT_FS_22.png",
+    "image": "img/Fendt_900_Vario_MT_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fendt/mt900/mt900.xml",
     "mass": 12872,
     "attacherTypes": [
@@ -14280,8 +14280,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Fendt_900_Vario_MT_FS_22.png",
-      "FS 19": "img/Fendt_900_Vario_MT_FS_19.png"
+      "FS 22": "img/Fendt_900_Vario_MT_FS_22.webp",
+      "FS 19": "img/Fendt_900_Vario_MT_FS_19.webp"
     }
   },
   {
@@ -14300,10 +14300,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Tigo_XR_75_D_FS_19.png",
+    "image": "img/Fendt_Tigo_XR_75_D_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/fendt/tigoXR75/tigoXR75.xml",
     "images": {
-      "FS 19": "img/Fendt_Tigo_XR_75_D_FS_19.png"
+      "FS 19": "img/Fendt_Tigo_XR_75_D_FS_19.webp"
     }
   },
   {
@@ -14324,7 +14324,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_1000_Vario_FS_25.png",
+    "image": "img/Fendt_1000_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/vario1000/vario1000.xml",
     "mass": 11815,
     "attacherTypes": [
@@ -14332,9 +14332,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fendt_1000_Vario_FS_25.png",
-      "FS 19": "img/Fendt_1000_Vario_FS_19.png",
-      "FS 22": "img/Fendt_1000_Vario_FS_22.png"
+      "FS 25": "img/Fendt_1000_Vario_FS_25.webp",
+      "FS 19": "img/Fendt_1000_Vario_FS_19.webp",
+      "FS 22": "img/Fendt_1000_Vario_FS_22.webp"
     }
   },
   {
@@ -14355,16 +14355,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_3300_FS_25.png",
+    "image": "img/Fendt_3300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/weight3300/weight3300.xml",
     "mass": 3300,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Fendt_3300_FS_25.png",
-      "FS 19": "img/Fendt_3300_FS_19.png",
-      "FS 22": "img/Fendt_3300_FS_22.png"
+      "FS 25": "img/Fendt_3300_FS_25.webp",
+      "FS 19": "img/Fendt_3300_FS_19.webp",
+      "FS 22": "img/Fendt_3300_FS_22.webp"
     }
   },
   {
@@ -14386,11 +14386,11 @@ const machines = [
     "dlcTags": [
       "FS 22: FIAT 1300 DT"
     ],
-    "image": "img/Fiat_1300_DT_FS_22.png",
+    "image": "img/Fiat_1300_DT_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fiat/fiat1300dt/fiat1300dt.xml",
     "images": {
-      "FS 22": "img/Fiat_1300_DT_FS_22.png",
-      "FS 19": "img/Fiat_1300_DT_FS_19.png"
+      "FS 22": "img/Fiat_1300_DT_FS_22.webp",
+      "FS 19": "img/Fiat_1300_DT_FS_19.webp"
     }
   },
   {
@@ -14411,7 +14411,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Schmetterling_FS_25.png",
+    "image": "img/Fliegl_Schmetterling_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/butterfly/butterfly.xml",
     "mass": 400,
     "fillTypes": [
@@ -14422,9 +14422,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Fliegl_Schmetterling_FS_25.png",
-      "FS 19": "img/Fliegl_Schmetterling_FS_19.png",
-      "FS 22": "img/Fliegl_Schmetterling_FS_22.png"
+      "FS 25": "img/Fliegl_Schmetterling_FS_25.webp",
+      "FS 19": "img/Fliegl_Schmetterling_FS_19.webp",
+      "FS 22": "img/Fliegl_Schmetterling_FS_22.webp"
     }
   },
   {
@@ -14443,10 +14443,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_DPW_210_FS_19.png",
+    "image": "img/Fliegl_DPW_210_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/flieglDPW210/flieglDPW210.xml",
     "images": {
-      "FS 19": "img/Fliegl_DPW_210_FS_19.png"
+      "FS 19": "img/Fliegl_DPW_210_FS_19.webp"
     }
   },
   {
@@ -14465,10 +14465,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Long_Neck_Combi_Plus_FS_19.png",
+    "image": "img/Fliegl_Long_Neck_Combi_Plus_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/longNeckCombiPlus/longNeckCombiPlus.xml",
     "images": {
-      "FS 19": "img/Fliegl_Long_Neck_Combi_Plus_FS_19.png"
+      "FS 19": "img/Fliegl_Long_Neck_Combi_Plus_FS_19.webp"
     }
   },
   {
@@ -14487,10 +14487,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Fortschritt_HW_80_FS_19.png",
+    "image": "img/Fortschritt_HW_80_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/fortschritt/hw80/hw80.xml",
     "images": {
-      "FS 19": "img/Fortschritt_HW_80_FS_19.png"
+      "FS 19": "img/Fortschritt_HW_80_FS_19.webp"
     }
   },
   {
@@ -14512,11 +14512,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Grimme Varitron 470 Platinum Terra Trac"
     ],
-    "image": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_22.png",
+    "image": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/grimme/varitron470/varitron470.xml",
     "images": {
-      "FS 22": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_22.png",
-      "FS 19": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_19.png"
+      "FS 22": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_22.webp",
+      "FS 19": "img/Grimme_Varitron_470_Platinum_Terra_Trac_FS_19.webp"
     }
   },
   {
@@ -14535,10 +14535,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_Mega_2200_FS_19.png",
+    "image": "img/Hardi_Mega_2200_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/hardi/mega2200/mega2200.xml",
     "images": {
-      "FS 19": "img/Hardi_Mega_2200_FS_19.png"
+      "FS 19": "img/Hardi_Mega_2200_FS_19.webp"
     }
   },
   {
@@ -14557,10 +14557,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_Navigator_6000_FS_19.png",
+    "image": "img/Hardi_Navigator_6000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/hardi/navigator6000/navigator6000.xml",
     "images": {
-      "FS 19": "img/Hardi_Navigator_6000_FS_19.png"
+      "FS 19": "img/Hardi_Navigator_6000_FS_19.webp"
     }
   },
   {
@@ -14580,15 +14580,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_RUBICON_9000_FS_22.png",
+    "image": "img/Hardi_RUBICON_9000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/hardi/rubicon9000/rubicon9000.xml",
     "mass": 13015,
     "fillTypes": [
       "sprayer"
     ],
     "images": {
-      "FS 22": "img/Hardi_RUBICON_9000_FS_22.png",
-      "FS 19": "img/Hardi_Rubicon_9000_FS_19.png"
+      "FS 22": "img/Hardi_RUBICON_9000_FS_22.webp",
+      "FS 19": "img/Hardi_Rubicon_9000_FS_19.webp"
     }
   },
   {
@@ -14607,10 +14607,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Holaras_Stego_485_FS_19.png",
+    "image": "img/Holaras_Stego_485_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/holaras/stego485/stego485.xml",
     "images": {
-      "FS 19": "img/Holaras_Stego_485_FS_19.png"
+      "FS 19": "img/Holaras_Stego_485_FS_19.webp"
     }
   },
   {
@@ -14632,11 +14632,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Terra Dos T4-40"
     ],
-    "image": "img/Holmer_HR_12_FS_22.png",
+    "image": "img/Holmer_HR_12_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/holmer/holmerHR12/holmerHR12.xml | ZIP: FS22_terraDosT4_40.zip -> hr12Trailer/hr12Trailer.xml",
     "images": {
-      "FS 22": "img/Holmer_HR_12_FS_22.png",
-      "FS 19": "img/Holmer_HR_12_FS_19.png"
+      "FS 22": "img/Holmer_HR_12_FS_22.webp",
+      "FS 19": "img/Holmer_HR_12_FS_19.webp"
     }
   },
   {
@@ -14655,10 +14655,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Holmer_Transport_HR_12_FS_19.png",
+    "image": "img/Holmer_Transport_HR_12_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/holmer/holmerHR12Trailer/holmerHR12Trailer.xml",
     "images": {
-      "FS 19": "img/Holmer_Transport_HR_12_FS_19.png"
+      "FS 19": "img/Holmer_Transport_HR_12_FS_19.webp"
     }
   },
   {
@@ -14680,11 +14680,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Terra Felis 3 Evo"
     ],
-    "image": "img/Holmer_Terra_Felis_3_FS_22.png",
+    "image": "img/Holmer_Terra_Felis_3_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/holmer/terraFelis2/terraFelis2.xml",
     "images": {
-      "FS 22": "img/Holmer_Terra_Felis_3_FS_22.png",
-      "FS 19": "img/Holmer_Terra_Felis_3_FS_19.png"
+      "FS 22": "img/Holmer_Terra_Felis_3_FS_22.webp",
+      "FS 19": "img/Holmer_Terra_Felis_3_FS_19.webp"
     }
   },
   {
@@ -14704,7 +14704,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/JCB_Fastrac_4220_FS_22.png",
+    "image": "img/JCB_Fastrac_4220_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/jcb/fastrac4220/fastrac4220.xml",
     "mass": 7770,
     "attacherTypes": [
@@ -14713,8 +14713,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/JCB_Fastrac_4220_FS_22.png",
-      "FS 19": "img/JCB_Fastrac_4220_FS_19.png"
+      "FS 22": "img/JCB_Fastrac_4220_FS_22.webp",
+      "FS 19": "img/JCB_Fastrac_4220_FS_19.webp"
     }
   },
   {
@@ -14734,7 +14734,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/JCB_Fastrac_8330_FS_22.png",
+    "image": "img/JCB_Fastrac_8330_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/jcb/fastrac8330/fastrac8330.xml",
     "mass": 10100,
     "attacherTypes": [
@@ -14742,8 +14742,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/JCB_Fastrac_8330_FS_22.png",
-      "FS 19": "img/JCB_Fastrac_8330_FS_19.png"
+      "FS 22": "img/JCB_Fastrac_8330_FS_22.webp",
+      "FS 19": "img/JCB_Fastrac_8330_FS_19.webp"
     }
   },
   {
@@ -14762,10 +14762,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_625_X_FS_19.png",
+    "image": "img/John_Deere_625_X_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/625X/625X.xml",
     "images": {
-      "FS 19": "img/John_Deere_625_X_FS_19.png"
+      "FS 19": "img/John_Deere_625_X_FS_19.webp"
     }
   },
   {
@@ -14788,7 +14788,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_643R_FS_22.png",
+    "image": "img/John_Deere_643R_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/643R/643R.xml",
     "mass": 1100,
     "attacherTypes": [
@@ -14796,8 +14796,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 22": "img/John_Deere_643R_FS_22.png",
-      "FS 19": "img/John_Deere_643R_FS_19.png"
+      "FS 22": "img/John_Deere_643R_FS_22.webp",
+      "FS 19": "img/John_Deere_643R_FS_19.webp"
     }
   },
   {
@@ -14816,10 +14816,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_645_FD_FS_19.png",
+    "image": "img/John_Deere_645_FD_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/645FD/645FD.xml",
     "images": {
-      "FS 19": "img/John_Deere_645_FD_FS_19.png"
+      "FS 19": "img/John_Deere_645_FD_FS_19.webp"
     }
   },
   {
@@ -14842,7 +14842,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere T560 Pack"
     ],
-    "image": "img/John_Deere_608C_FS_25.png",
+    "image": "img/John_Deere_608C_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/header608C/header608C.xml",
     "mass": 2635,
     "fillTypes": [
@@ -14852,9 +14852,9 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/John_Deere_608C_FS_25.png",
-      "FS 19": "img/John_Deere_608C_FS_19.png",
-      "FS 22": "img/John_Deere_608C_FS_22.png"
+      "FS 25": "img/John_Deere_608C_FS_25.webp",
+      "FS 19": "img/John_Deere_608C_FS_19.webp",
+      "FS 22": "img/John_Deere_608C_FS_22.webp"
     }
   },
   {
@@ -14876,11 +14876,11 @@ const machines = [
     "dlcTags": [
       "FS 22: John Deere S790"
     ],
-    "image": "img/John_Deere_618C_FS_22.png",
+    "image": "img/John_Deere_618C_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/header618C/header618C.xml",
     "images": {
-      "FS 22": "img/John_Deere_618C_FS_22.png",
-      "FS 19": "img/John_Deere_618C_FS_19.png"
+      "FS 22": "img/John_Deere_618C_FS_22.webp",
+      "FS 19": "img/John_Deere_618C_FS_19.webp"
     }
   },
   {
@@ -14901,7 +14901,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_PickUp_1150_FS_25.png",
+    "image": "img/John_Deere_PickUp_1150_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/pickUp1150/pickUp1150.xml",
     "mass": 1150,
     "attacherTypes": [
@@ -14909,9 +14909,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_PickUp_1150_FS_25.png",
-      "FS 19": "img/John_Deere_PickUp_1150_FS_19.png",
-      "FS 22": "img/John_Deere_PickUp_1150_FS_22.png"
+      "FS 25": "img/John_Deere_PickUp_1150_FS_25.webp",
+      "FS 19": "img/John_Deere_PickUp_1150_FS_19.webp",
+      "FS 22": "img/John_Deere_PickUp_1150_FS_22.webp"
     }
   },
   {
@@ -14932,7 +14932,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_PickUp_1800_FS_25.png",
+    "image": "img/John_Deere_PickUp_1800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/pickUp1800/pickUp1800.xml",
     "mass": 1800,
     "attacherTypes": [
@@ -14940,9 +14940,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_PickUp_1800_FS_25.png",
-      "FS 19": "img/John_Deere_PickUp_1800_FS_19.png",
-      "FS 22": "img/John_Deere_PickUp_1800_FS_22.png"
+      "FS 25": "img/John_Deere_PickUp_1800_FS_25.webp",
+      "FS 19": "img/John_Deere_PickUp_1800_FS_19.webp",
+      "FS 22": "img/John_Deere_PickUp_1800_FS_22.webp"
     }
   },
   {
@@ -14963,7 +14963,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_PickUp_900_FS_25.png",
+    "image": "img/John_Deere_PickUp_900_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/pickUp900/pickUp900.xml",
     "mass": 900,
     "attacherTypes": [
@@ -14971,9 +14971,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_PickUp_900_FS_25.png",
-      "FS 19": "img/John_Deere_PickUp_900_FS_19.png",
-      "FS 22": "img/John_Deere_PickUp_900_FS_22.png"
+      "FS 25": "img/John_Deere_PickUp_900_FS_25.webp",
+      "FS 19": "img/John_Deere_PickUp_900_FS_19.webp",
+      "FS 22": "img/John_Deere_PickUp_900_FS_22.webp"
     }
   },
   {
@@ -14995,11 +14995,11 @@ const machines = [
     "dlcTags": [
       "FS 22: John Deere S790"
     ],
-    "image": "img/John_Deere_S790_FS_22.png",
+    "image": "img/John_Deere_S790_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/S790/S790.xml",
     "images": {
-      "FS 22": "img/John_Deere_S790_FS_22.png",
-      "FS 19": "img/John_Deere_S790_FS_19.png"
+      "FS 22": "img/John_Deere_S790_FS_22.webp",
+      "FS 19": "img/John_Deere_S790_FS_19.webp"
     }
   },
   {
@@ -15021,7 +15021,7 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere 6M Series"
     ],
-    "image": "img/John_Deere_6M_Series_FS_22.png",
+    "image": "img/John_Deere_6M_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series6M/series6M.xml",
     "mass": 4910,
     "attacherTypes": [
@@ -15030,8 +15030,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/John_Deere_6M_Series_FS_22.png",
-      "FS 19": "img/John_Deere_6M_Series_FS_19.png"
+      "FS 22": "img/John_Deere_6M_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_6M_Series_FS_19.webp"
     }
   },
   {
@@ -15051,7 +15051,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_6R_Series_FS_22.png",
+    "image": "img/John_Deere_6R_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series6R/series6R.xml",
     "mass": 8080,
     "attacherTypes": [
@@ -15060,8 +15060,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/John_Deere_6R_Series_FS_22.png",
-      "FS 19": "img/John_Deere_6R_Series_FS_19.png"
+      "FS 22": "img/John_Deere_6R_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_6R_Series_FS_19.webp"
     }
   },
   {
@@ -15081,7 +15081,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_7R_Series_FS_22.png",
+    "image": "img/John_Deere_7R_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series7R/series7R.xml",
     "mass": 9770,
     "attacherTypes": [
@@ -15090,8 +15090,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/John_Deere_7R_Series_FS_22.png",
-      "FS 19": "img/John_Deere_7R_Series_FS_19.png"
+      "FS 22": "img/John_Deere_7R_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_7R_Series_FS_19.webp"
     }
   },
   {
@@ -15111,7 +15111,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_8R_Series_FS_22.png",
+    "image": "img/John_Deere_8R_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8R/series8R.xml",
     "mass": 11965,
     "attacherTypes": [
@@ -15119,8 +15119,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/John_Deere_8R_Series_FS_22.png",
-      "FS 19": "img/John_Deere_8R_Series_FS_19.png"
+      "FS 22": "img/John_Deere_8R_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_8R_Series_FS_19.webp"
     }
   },
   {
@@ -15140,7 +15140,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_8RT_Series_FS_22.png",
+    "image": "img/John_Deere_8RT_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8RT/series8RT.xml",
     "mass": 13505,
     "attacherTypes": [
@@ -15148,8 +15148,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/John_Deere_8RT_Series_FS_22.png",
-      "FS 19": "img/John_Deere_8RT_Series_FS_19.png"
+      "FS 22": "img/John_Deere_8RT_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_8RT_Series_FS_19.webp"
     }
   },
   {
@@ -15172,7 +15172,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere T560 Pack"
     ],
-    "image": "img/John_Deere_T560_FS_25.png",
+    "image": "img/John_Deere_T560_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/T560/T560.xml",
     "mass": 13200,
     "fillTypes": [
@@ -15183,9 +15183,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_T560_FS_25.png",
-      "FS 19": "img/John_Deere_T560_FS_19.png",
-      "FS 22": "img/John_Deere_T560_FS_22.png"
+      "FS 25": "img/John_Deere_T560_FS_25.webp",
+      "FS 19": "img/John_Deere_T560_FS_19.webp",
+      "FS 22": "img/John_Deere_T560_FS_22.webp"
     }
   },
   {
@@ -15208,7 +15208,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/Kemper_360_Plus_FS_25.png",
+    "image": "img/Kemper_360_Plus_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kemper/plus360/plus360.xml",
     "mass": 2535,
     "fillTypes": [
@@ -15219,9 +15219,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kemper_360_Plus_FS_25.png",
-      "FS 19": "img/Kemper_360_Plus_FS_19.png",
-      "FS 22": "img/Kemper_360_Plus_FS_22.png"
+      "FS 25": "img/Kemper_360_Plus_FS_25.webp",
+      "FS 19": "img/Kemper_360_Plus_FS_19.webp",
+      "FS 22": "img/Kemper_360_Plus_FS_22.webp"
     }
   },
   {
@@ -15243,11 +15243,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kinze Wagon Pack"
     ],
-    "image": "img/Kinze_1051_Grain_Cart_FS_22.png",
+    "image": "img/Kinze_1051_Grain_Cart_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kinze/wagon1051/wagon1051.xml",
     "images": {
-      "FS 22": "img/Kinze_1051_Grain_Cart_FS_22.png",
-      "FS 19": "img/Kinze_1051_Grain_Cart_FS_19.png"
+      "FS 22": "img/Kinze_1051_Grain_Cart_FS_22.webp",
+      "FS 19": "img/Kinze_1051_Grain_Cart_FS_19.webp"
     }
   },
   {
@@ -15269,11 +15269,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kinze Wagon Pack"
     ],
-    "image": "img/Kinze_851_Grain_Cart_FS_22.png",
+    "image": "img/Kinze_851_Grain_Cart_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kinze/wagon851/wagon851.xml",
     "images": {
-      "FS 22": "img/Kinze_851_Grain_Cart_FS_22.png",
-      "FS 19": "img/Kinze_851_Grain_Cart_FS_19.png"
+      "FS 22": "img/Kinze_851_Grain_Cart_FS_22.webp",
+      "FS 19": "img/Kinze_851_Grain_Cart_FS_19.webp"
     }
   },
   {
@@ -15293,15 +15293,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Komatsu_875_FS_22.png",
+    "image": "img/Komatsu_875_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/komatsu/forwarder875/forwarder875.xml",
     "mass": 18680,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Komatsu_875_FS_22.png",
-      "FS 19": "img/Komatsu_875_FS_19.png"
+      "FS 22": "img/Komatsu_875_FS_22.webp",
+      "FS 19": "img/Komatsu_875_FS_19.webp"
     }
   },
   {
@@ -15321,12 +15321,12 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Komatsu_931XC_FS_22.png",
+    "image": "img/Komatsu_931XC_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/komatsu/xc931/xc931.xml",
     "mass": 19470,
     "images": {
-      "FS 22": "img/Komatsu_931XC_FS_22.png",
-      "FS 19": "img/Komatsu_931XC_FS_19.png"
+      "FS 22": "img/Komatsu_931XC_FS_22.webp",
+      "FS 19": "img/Komatsu_931XC_FS_19.webp"
     }
   },
   {
@@ -15347,7 +15347,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_Dolly_10_L_FS_25.png",
+    "image": "img/Krampe_Dolly_10_L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krampe/dolly10L/dolly10L.xml",
     "mass": 4500,
     "attacherTypes": [
@@ -15355,9 +15355,9 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Krampe_Dolly_10_L_FS_25.png",
-      "FS 19": "img/Krampe_Dolly_10_L_FS_19.png",
-      "FS 22": "img/Krampe_Dolly_10_L_FS_22.png"
+      "FS 25": "img/Krampe_Dolly_10_L_FS_25.webp",
+      "FS 19": "img/Krampe_Dolly_10_L_FS_19.webp",
+      "FS 22": "img/Krampe_Dolly_10_L_FS_22.webp"
     }
   },
   {
@@ -15376,10 +15376,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_KS_950_FS_19.png",
+    "image": "img/Krampe_KS_950_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/krampe/KS950/KS950.xml",
     "images": {
-      "FS 19": "img/Krampe_KS_950_FS_19.png"
+      "FS 19": "img/Krampe_KS_950_FS_19.webp"
     }
   },
   {
@@ -15401,11 +15401,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Krampe SB II 30/1070"
     ],
-    "image": "img/Krampe_SB_II_30-1070_FS_22.png",
+    "image": "img/Krampe_SB_II_30-1070_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/krampe/SB3060/SB3060.xml",
     "images": {
-      "FS 22": "img/Krampe_SB_II_30-1070_FS_22.png",
-      "FS 19": "img/Krampe_SB_II_30-1070_FS_19.png"
+      "FS 22": "img/Krampe_SB_II_30-1070_FS_22.webp",
+      "FS 19": "img/Krampe_SB_II_30-1070_FS_19.webp"
     }
   },
   {
@@ -15426,16 +15426,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_BiG_M_450_FS_25.png",
+    "image": "img/Krone_BiG_M_450_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/bigM450/bigM450.xml",
     "mass": 13700,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Krone_BiG_M_450_FS_25.png",
-      "FS 19": "img/Krone_BiG_M_450_FS_19.png",
-      "FS 22": "img/Krone_BiG_M_450_FS_22.png"
+      "FS 25": "img/Krone_BiG_M_450_FS_25.webp",
+      "FS 19": "img/Krone_BiG_M_450_FS_19.webp",
+      "FS 22": "img/Krone_BiG_M_450_FS_22.webp"
     }
   },
   {
@@ -15456,7 +15456,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_BiG_X_1180_FS_25.png",
+    "image": "img/Krone_BiG_X_1180_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/bigX1180/bigX1180.xml",
     "mass": 14480,
     "fillTypes": [
@@ -15469,9 +15469,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Krone_BiG_X_1180_FS_25.png",
-      "FS 19": "img/Krone_BiG_X_1180_FS_19.png",
-      "FS 22": "img/Krone_BiG_X_1180_FS_22.png"
+      "FS 25": "img/Krone_BiG_X_1180_FS_25.webp",
+      "FS 19": "img/Krone_BiG_X_1180_FS_19.webp",
+      "FS 22": "img/Krone_BiG_X_1180_FS_22.webp"
     }
   },
   {
@@ -15492,7 +15492,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_X-Collect_900-3_FS_25.png",
+    "image": "img/Krone_X-Collect_900-3_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/collect900_3/collect900_3.xml",
     "mass": 3973,
     "fillTypes": [
@@ -15502,9 +15502,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Krone_X-Collect_900-3_FS_25.png",
-      "FS 19": "img/Krone_X-Collect_900-3_FS_19.png",
-      "FS 22": "img/Krone_X-Collect_900-3_FS_22.png"
+      "FS 25": "img/Krone_X-Collect_900-3_FS_25.webp",
+      "FS 19": "img/Krone_X-Collect_900-3_FS_19.webp",
+      "FS 22": "img/Krone_X-Collect_900-3_FS_22.webp"
     }
   },
   {
@@ -15526,11 +15526,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Krone ZX 560 GD"
     ],
-    "image": "img/Krone_ZX_560_GD_FS_22.png",
+    "image": "img/Krone_ZX_560_GD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/krone/zx560GD/zx560GD.xml",
     "images": {
-      "FS 22": "img/Krone_ZX_560_GD_FS_22.png",
-      "FS 19": "img/Krone_ZX_560_GD_FS_19.png"
+      "FS 22": "img/Krone_ZX_560_GD_FS_22.webp",
+      "FS 19": "img/Krone_ZX_560_GD_FS_19.webp"
     }
   },
   {
@@ -15549,10 +15549,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_DELTIS_1302_MTA3_FS_19.png",
+    "image": "img/Kuhn_DELTIS_1302_MTA3_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnDeltis1302/kuhnDeltis1302.xml",
     "images": {
-      "FS 19": "img/Kuhn_DELTIS_1302_MTA3_FS_19.png"
+      "FS 19": "img/Kuhn_DELTIS_1302_MTA3_FS_19.webp"
     }
   },
   {
@@ -15575,16 +15575,16 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn GF 8712"
     ],
-    "image": "img/Kuhn_GF_8712_FS_25.png",
+    "image": "img/Kuhn_GF_8712_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnGF8702/kuhnGF8702.xml",
     "mass": 640,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GF_8712_FS_25.png",
-      "FS 19": "img/Kuhn_GF_8712_FS_19.png",
-      "FS 22": "img/Kuhn_GF_8712_FS_22.png"
+      "FS 25": "img/Kuhn_GF_8712_FS_25.webp",
+      "FS 19": "img/Kuhn_GF_8712_FS_19.webp",
+      "FS 22": "img/Kuhn_GF_8712_FS_22.webp"
     }
   },
   {
@@ -15606,10 +15606,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_Knight_RA_142_FS_19.png",
+    "image": "img/Kuhn_Knight_RA_142_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnRA142/kuhnRA142.xml",
     "images": {
-      "FS 19": "img/Kuhn_Knight_RA_142_FS_19.png"
+      "FS 19": "img/Kuhn_Knight_RA_142_FS_19.webp"
     }
   },
   {
@@ -15632,7 +15632,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn SLC 141"
     ],
-    "image": "img/Kuhn_SLC_141_FS_25.png",
+    "image": "img/Kuhn_SLC_141_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnSLC141/kuhnSLC141.xml",
     "mass": 6550,
     "fillTypes": [
@@ -15642,9 +15642,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kuhn_SLC_141_FS_25.png",
-      "FS 19": "img/Kuhn_SLC_141_FS_19.png",
-      "FS 22": "img/Kuhn_SLC_141_FS_22.png"
+      "FS 25": "img/Kuhn_SLC_141_FS_25.webp",
+      "FS 19": "img/Kuhn_SLC_141_FS_19.webp",
+      "FS 22": "img/Kuhn_SLC_141_FS_22.webp"
     }
   },
   {
@@ -15666,11 +15666,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kuhn SR 314"
     ],
-    "image": "img/Kuhn_SR_314_FS_22.png",
+    "image": "img/Kuhn_SR_314_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnSR314/kuhnSR314.xml",
     "images": {
-      "FS 22": "img/Kuhn_SR_314_FS_22.png",
-      "FS 19": "img/Kuhn_SR_314_FS_19.png"
+      "FS 22": "img/Kuhn_SR_314_FS_22.webp",
+      "FS 19": "img/Kuhn_SR_314_FS_19.webp"
     }
   },
   {
@@ -15691,7 +15691,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_TF_1512_FS_25.png",
+    "image": "img/Kuhn_TF_1512_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/kuhnTF1500/kuhnTF1500.xml",
     "mass": 1000,
     "fillTypes": [
@@ -15702,9 +15702,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_TF_1512_FS_25.png",
-      "FS 19": "img/Kuhn_TF_1512_FS_19.png",
-      "FS 22": "img/Kuhn_TF_1512_FS_22.png"
+      "FS 25": "img/Kuhn_TF_1512_FS_25.webp",
+      "FS 19": "img/Kuhn_TF_1512_FS_19.webp",
+      "FS 22": "img/Kuhn_TF_1512_FS_22.webp"
     }
   },
   {
@@ -15723,10 +15723,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Gigant_12_S_1600_FS_19.png",
+    "image": "img/Lemken_Gigant_12_S_1600_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lemken/heliodor12S/heliodor12S.xml",
     "images": {
-      "FS 19": "img/Lemken_Gigant_12_S_1600_FS_19.png"
+      "FS 19": "img/Lemken_Gigant_12_S_1600_FS_19.webp"
     }
   },
   {
@@ -15746,7 +15746,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Azurit_9_FS_22.png",
+    "image": "img/Lemken_Azurit_9_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/lemken/lemkenAzurit9/lemkenAzurit9.xml",
     "mass": 2600,
     "fillTypes": [
@@ -15758,8 +15758,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Lemken_Azurit_9_FS_22.png",
-      "FS 19": "img/Lemken_Azurit_9_FS_19.png"
+      "FS 22": "img/Lemken_Azurit_9_FS_22.webp",
+      "FS 19": "img/Lemken_Azurit_9_FS_19.webp"
     }
   },
   {
@@ -15779,7 +15779,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Solitair_23_FS_22.png",
+    "image": "img/Lemken_Solitair_23_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/lemken/lemkenSolitair23/lemkenSolitair23.xml",
     "mass": 800,
     "fillTypes": [
@@ -15789,8 +15789,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Lemken_Solitair_23_FS_22.png",
-      "FS 19": "img/Lemken_Solitair_23_FS_19.png"
+      "FS 22": "img/Lemken_Solitair_23_FS_22.webp",
+      "FS 19": "img/Lemken_Solitair_23_FS_19.webp"
     }
   },
   {
@@ -15811,16 +15811,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Titan_18_FS_25.png",
+    "image": "img/Lemken_Titan_18_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lemken/titan11/titan11.xml",
     "mass": 4233,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Lemken_Titan_18_FS_25.png",
-      "FS 19": "img/Lemken_Titan_18_FS_19.png",
-      "FS 22": "img/Lemken_Titan_18_FS_22.png"
+      "FS 25": "img/Lemken_Titan_18_FS_25.webp",
+      "FS 19": "img/Lemken_Titan_18_FS_19.webp",
+      "FS 22": "img/Lemken_Titan_18_FS_22.webp"
     }
   },
   {
@@ -15841,7 +15841,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_MKS_32_FS_25.png",
+    "image": "img/Lizard_MKS_32_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/mks32/mks32.xml",
     "mass": 6800,
     "fillTypes": [
@@ -15854,9 +15854,9 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lizard_MKS_32_FS_25.png",
-      "FS 19": "img/Lizard_MKS_32_FS_19.png",
-      "FS 22": "img/Lizard_MKS_32_FS_22.png"
+      "FS 25": "img/Lizard_MKS_32_FS_25.webp",
+      "FS 19": "img/Lizard_MKS_32_FS_19.webp",
+      "FS 22": "img/Lizard_MKS_32_FS_22.webp"
     }
   },
   {
@@ -15877,7 +15877,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_MKS_8_FS_25.png",
+    "image": "img/Lizard_MKS_8_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/mks8/mks8.xml",
     "mass": 4450,
     "fillTypes": [
@@ -15890,9 +15890,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Lizard_MKS_8_FS_25.png",
-      "FS 19": "img/Lizard_MKS_8_FS_19.png",
-      "FS 22": "img/Lizard_MKS_8_FS_22.png"
+      "FS 25": "img/Lizard_MKS_8_FS_25.webp",
+      "FS 19": "img/Lizard_MKS_8_FS_19.webp",
+      "FS 22": "img/Lizard_MKS_8_FS_22.webp"
     }
   },
   {
@@ -15913,7 +15913,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Module_4_FS_25.png",
+    "image": "img/Lizard_Module_4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/module4/module4.xml",
     "mass": 2630,
     "fillTypes": [
@@ -15924,9 +15924,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Lizard_Module_4_FS_25.png",
-      "FS 19": "img/Lizard_Module_4_FS_19.png",
-      "FS 22": "img/Lizard_Module_4_FS_22.png"
+      "FS 25": "img/Lizard_Module_4_FS_25.webp",
+      "FS 19": "img/Lizard_Module_4_FS_19.webp",
+      "FS 22": "img/Lizard_Module_4_FS_22.webp"
     }
   },
   {
@@ -15945,10 +15945,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Module_X_FS_19.png",
+    "image": "img/Lizard_Module_X_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/moduleX/moduleX.xml",
     "images": {
-      "FS 19": "img/Lizard_Module_X_FS_19.png"
+      "FS 19": "img/Lizard_Module_X_FS_19.webp"
     }
   },
   {
@@ -15967,10 +15967,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_1978_FS_19.png",
+    "image": "img/Lizard_Pickup_1978_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/pickup1978/pickup1978.xml",
     "images": {
-      "FS 19": "img/Lizard_Pickup_1978_FS_19.png"
+      "FS 19": "img/Lizard_Pickup_1978_FS_19.webp"
     }
   },
   {
@@ -15989,10 +15989,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_2014_FS_19.png",
+    "image": "img/Lizard_Pickup_2014_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/pickup2014/pickup2014.xml",
     "images": {
-      "FS 19": "img/Lizard_Pickup_2014_FS_19.png"
+      "FS 19": "img/Lizard_Pickup_2014_FS_19.webp"
     }
   },
   {
@@ -16011,10 +16011,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Roadrunner_FS_19.png",
+    "image": "img/Lizard_Roadrunner_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/truckL/truckL.xml",
     "images": {
-      "FS 19": "img/Lizard_Roadrunner_FS_19.png"
+      "FS 19": "img/Lizard_Roadrunner_FS_19.webp"
     }
   },
   {
@@ -16033,10 +16033,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Hulk_FS_19.png",
+    "image": "img/Lizard_Hulk_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/truckM/truckM.xml",
     "images": {
-      "FS 19": "img/Lizard_Hulk_FS_19.png"
+      "FS 19": "img/Lizard_Hulk_FS_19.webp"
     }
   },
   {
@@ -16055,10 +16055,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Warrior_FS_19.png",
+    "image": "img/Lizard_Warrior_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lizard/truckS/truckS.xml",
     "images": {
-      "FS 19": "img/Lizard_Warrior_FS_19.png"
+      "FS 19": "img/Lizard_Warrior_FS_19.webp"
     }
   },
   {
@@ -16077,10 +16077,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Lodeking_Distinction_FS_19.png",
+    "image": "img/Lodeking_Distinction_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/distinction/distinction.xml",
     "images": {
-      "FS 19": "img/Lodeking_Distinction_FS_19.png"
+      "FS 19": "img/Lodeking_Distinction_FS_19.webp"
     }
   },
   {
@@ -16100,7 +16100,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/MAN_TGS_18500_4x4_FS_22.png",
+    "image": "img/MAN_TGS_18500_4x4_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/man/tgs18500/tgs18500.xml",
     "mass": 3905,
     "attacherTypes": [
@@ -16109,8 +16109,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/MAN_TGS_18500_4x4_FS_22.png",
-      "FS 19": "img/MAN_TGS_18500_4x4_FS_19.png"
+      "FS 22": "img/MAN_TGS_18500_4x4_FS_22.webp",
+      "FS 19": "img/MAN_TGS_18500_4x4_FS_19.webp"
     }
   },
   {
@@ -16130,15 +16130,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/MAN_TGX_26640_FS_22.png",
+    "image": "img/MAN_TGX_26640_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/man/tgx26640/tgx26640.xml",
     "mass": 8880,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/MAN_TGX_26640_FS_22.png",
-      "FS 19": "img/MAN_TGX_26640_FS_19.png"
+      "FS 22": "img/MAN_TGX_26640_FS_22.webp",
+      "FS 19": "img/MAN_TGX_26640_FS_19.webp"
     }
   },
   {
@@ -16158,15 +16158,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MC_18-4_FS_22.png",
+    "image": "img/Manitou_MC_18-4_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/manitou/MC18/MC18.xml",
     "mass": 3800,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Manitou_MC_18-4_FS_22.png",
-      "FS 19": "img/Manitou_MC_18-4_FS_19.png"
+      "FS 22": "img/Manitou_MC_18-4_FS_22.webp",
+      "FS 19": "img/Manitou_MC_18-4_FS_19.webp"
     }
   },
   {
@@ -16188,11 +16188,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Manitou MLA-T 533-145 V+"
     ],
-    "image": "img/Manitou_MLA-T_533-145_V_FS_22.png",
+    "image": "img/Manitou_MLA-T_533-145_V_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/manitou/MLAT533/MLAT533.xml",
     "images": {
-      "FS 22": "img/Manitou_MLA-T_533-145_V_FS_22.png",
-      "FS 19": "img/Manitou_MLA-T_533-145_V_FS_19.png"
+      "FS 22": "img/Manitou_MLA-T_533-145_V_FS_22.webp",
+      "FS 19": "img/Manitou_MLA-T_533-145_V_FS_19.webp"
     }
   },
   {
@@ -16212,7 +16212,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MLT_737-130_PS_FS_22.png",
+    "image": "img/Manitou_MLT_737-130_PS_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/manitou/MLT737/MLT737.xml",
     "mass": 7120,
     "attacherTypes": [
@@ -16220,8 +16220,8 @@ const machines = [
       "telehandler"
     ],
     "images": {
-      "FS 22": "img/Manitou_MLT_737-130_PS_FS_22.png",
-      "FS 19": "img/Manitou_MLT_737-130_PS_FS_19.png"
+      "FS 22": "img/Manitou_MLT_737-130_PS_FS_22.webp",
+      "FS 19": "img/Manitou_MLT_737-130_PS_FS_19.webp"
     }
   },
   {
@@ -16240,10 +16240,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_9407_S_FS_19.png",
+    "image": "img/Massey_Ferguson_9407_S_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/MF9407S/MF9407S.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_9407_S_FS_19.png"
+      "FS 19": "img/Massey_Ferguson_9407_S_FS_19.webp"
     }
   },
   {
@@ -16262,10 +16262,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_C232_FS_19.png",
+    "image": "img/New_Holland_C232_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/C232/C232.xml",
     "images": {
-      "FS 19": "img/New_Holland_C232_FS_19.png"
+      "FS 19": "img/New_Holland_C232_FS_19.webp"
     }
   },
   {
@@ -16287,11 +16287,11 @@ const machines = [
     "dlcTags": [
       "FS 25: New Holland CR10.90 Pack"
     ],
-    "image": "img/New_Holland_CR1090_Revelation_FS_25.png",
+    "image": "img/New_Holland_CR1090_Revelation_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/cr1090/cr1090.xml",
     "images": {
-      "FS 25": "img/New_Holland_CR1090_Revelation_FS_25.png",
-      "FS 19": "img/New_Holland_CR1090_Revelation_FS_19.png"
+      "FS 25": "img/New_Holland_CR1090_Revelation_FS_25.webp",
+      "FS 19": "img/New_Holland_CR1090_Revelation_FS_19.webp"
     }
   },
   {
@@ -16310,10 +16310,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_L218_FS_19.png",
+    "image": "img/New_Holland_L218_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/L218/L218.xml",
     "images": {
-      "FS 19": "img/New_Holland_L218_FS_19.png"
+      "FS 19": "img/New_Holland_L218_FS_19.webp"
     }
   },
   {
@@ -16334,7 +16334,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_FR_780_FS_25.png",
+    "image": "img/New_Holland_FR_780_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/newHollandFR780/newHollandFR780.xml",
     "mass": 11210,
     "fillTypes": [
@@ -16347,9 +16347,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/New_Holland_FR_780_FS_25.png",
-      "FS 19": "img/New_Holland_FR_780_FS_19.png",
-      "FS 22": "img/New_Holland_FR_780_FS_22.png"
+      "FS 25": "img/New_Holland_FR_780_FS_25.webp",
+      "FS 19": "img/New_Holland_FR_780_FS_19.webp",
+      "FS 22": "img/New_Holland_FR_780_FS_22.webp"
     }
   },
   {
@@ -16368,10 +16368,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_3162_Draper_45FT_FS_19.png",
+    "image": "img/New_Holland_3162_Draper_45FT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/superflexDraper45ft/superflexDraper45ft.xml",
     "images": {
-      "FS 19": "img/New_Holland_3162_Draper_45FT_FS_19.png"
+      "FS 19": "img/New_Holland_3162_Draper_45FT_FS_19.webp"
     }
   },
   {
@@ -16390,10 +16390,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T5_Series_FS_19.png",
+    "image": "img/New_Holland_T5_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/T5/T5.xml",
     "images": {
-      "FS 19": "img/New_Holland_T5_Series_FS_19.png"
+      "FS 19": "img/New_Holland_T5_Series_FS_19.webp"
     }
   },
   {
@@ -16413,7 +16413,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T6_Series_FS_22.png",
+    "image": "img/New_Holland_T6_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/T6/T6.xml",
     "mass": 5325,
     "attacherTypes": [
@@ -16422,8 +16422,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/New_Holland_T6_Series_FS_22.png",
-      "FS 19": "img/New_Holland_T6_Series_FS_19.png"
+      "FS 22": "img/New_Holland_T6_Series_FS_22.webp",
+      "FS 19": "img/New_Holland_T6_Series_FS_19.webp"
     }
   },
   {
@@ -16442,10 +16442,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T7_Series_FS_19.png",
+    "image": "img/New_Holland_T7_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/T7/T7.xml",
     "images": {
-      "FS 19": "img/New_Holland_T7_Series_FS_19.png"
+      "FS 19": "img/New_Holland_T7_Series_FS_19.webp"
     }
   },
   {
@@ -16464,10 +16464,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T8_Series_FS_19.png",
+    "image": "img/New_Holland_T8_Series_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/T8/T8.xml",
     "images": {
-      "FS 19": "img/New_Holland_T8_Series_FS_19.png"
+      "FS 19": "img/New_Holland_T8_Series_FS_19.webp"
     }
   },
   {
@@ -16487,7 +16487,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T9_Series_FS_22.png",
+    "image": "img/New_Holland_T9_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/T9/T9.xml",
     "mass": 15030,
     "attacherTypes": [
@@ -16495,8 +16495,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/New_Holland_T9_Series_FS_22.png",
-      "FS 19": "img/New_Holland_T9_Series_FS_19.png"
+      "FS 22": "img/New_Holland_T9_Series_FS_22.webp",
+      "FS 19": "img/New_Holland_T9_Series_FS_19.webp"
     }
   },
   {
@@ -16518,11 +16518,11 @@ const machines = [
     "dlcTags": [
       "FS 22: New Holland TX 32"
     ],
-    "image": "img/New_Holland_TX_32_FS_22.png",
+    "image": "img/New_Holland_TX_32_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/TX32/TX32.xml | ZIP: FS22_newHollandTX32.zip -> tx32Header/tx32Header.xml",
     "images": {
-      "FS 22": "img/New_Holland_TX_32_FS_22.png",
-      "FS 19": "img/New_Holland_TX_32_FS_19.png"
+      "FS 22": "img/New_Holland_TX_32_FS_22.webp",
+      "FS 19": "img/New_Holland_TX_32_FS_19.webp"
     }
   },
   {
@@ -16541,10 +16541,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_TX_32_Header_FS_19.png",
+    "image": "img/New_Holland_TX_32_Header_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/TX32Header/TX32Header.xml",
     "images": {
-      "FS 19": "img/New_Holland_TX_32_Header_FS_19.png"
+      "FS 19": "img/New_Holland_TX_32_Header_FS_19.webp"
     }
   },
   {
@@ -16563,10 +16563,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_TX32_Header_Trailer_FS_19.png",
+    "image": "img/New_Holland_TX32_Header_Trailer_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/TX32Trailer/TX32Trailer.xml",
     "images": {
-      "FS 19": "img/New_Holland_TX32_Header_Trailer_FS_19.png"
+      "FS 19": "img/New_Holland_TX32_Header_Trailer_FS_19.webp"
     }
   },
   {
@@ -16588,11 +16588,11 @@ const machines = [
     "dlcTags": [
       "FS 22: New Holland W190D"
     ],
-    "image": "img/New_Holland_W190D_FS_22.png",
+    "image": "img/New_Holland_W190D_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/W190D/W190D.xml",
     "images": {
-      "FS 22": "img/New_Holland_W190D_FS_22.png",
-      "FS 19": "img/New_Holland_W190D_FS_19.png"
+      "FS 22": "img/New_Holland_W190D_FS_22.webp",
+      "FS 19": "img/New_Holland_W190D_FS_19.webp"
     }
   },
   {
@@ -16613,16 +16613,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_baleHugger_FS_25.png",
+    "image": "img/Paladin_baleHugger_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/baleHugger/baleHugger.xml",
     "mass": 225,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_baleHugger_FS_25.png",
-      "FS 19": "img/Paladin_baleHugger_FS_19.png",
-      "FS 22": "img/Paladin_baleHugger_FS_22.png"
+      "FS 25": "img/Paladin_baleHugger_FS_25.webp",
+      "FS 19": "img/Paladin_baleHugger_FS_19.webp",
+      "FS 22": "img/Paladin_baleHugger_FS_22.webp"
     }
   },
   {
@@ -16643,16 +16643,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_baleSpear_FS_25.png",
+    "image": "img/Paladin_baleSpear_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/baleSpear/baleSpear.xml",
     "mass": 94,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_baleSpear_FS_25.png",
-      "FS 19": "img/Paladin_baleSpear_FS_19.png",
-      "FS 22": "img/Paladin_baleSpear_FS_22.png"
+      "FS 25": "img/Paladin_baleSpear_FS_25.webp",
+      "FS 19": "img/Paladin_baleSpear_FS_19.webp",
+      "FS 22": "img/Paladin_baleSpear_FS_22.webp"
     }
   },
   {
@@ -16673,7 +16673,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_highDumpBucket_FS_25.png",
+    "image": "img/Paladin_highDumpBucket_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/highDumpBucket/highDumpBucket.xml",
     "mass": 612,
     "fillTypes": [
@@ -16683,9 +16683,9 @@ const machines = [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_highDumpBucket_FS_25.png",
-      "FS 19": "img/Paladin_highDumpBucket_FS_19.png",
-      "FS 22": "img/Paladin_highDumpBucket_FS_22.png"
+      "FS 25": "img/Paladin_highDumpBucket_FS_25.webp",
+      "FS 19": "img/Paladin_highDumpBucket_FS_19.webp",
+      "FS 22": "img/Paladin_highDumpBucket_FS_22.webp"
     }
   },
   {
@@ -16706,7 +16706,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_manureFork_FS_25.png",
+    "image": "img/Paladin_manureFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/manureFork/manureFork.xml",
     "mass": 484,
     "fillTypes": [
@@ -16716,9 +16716,9 @@ const machines = [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_manureFork_FS_25.png",
-      "FS 19": "img/Paladin_manureFork_FS_19.png",
-      "FS 22": "img/Paladin_manureFork_FS_22.png"
+      "FS 25": "img/Paladin_manureFork_FS_25.webp",
+      "FS 19": "img/Paladin_manureFork_FS_19.webp",
+      "FS 22": "img/Paladin_manureFork_FS_22.webp"
     }
   },
   {
@@ -16739,16 +16739,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_palletFork_FS_25.png",
+    "image": "img/Paladin_palletFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/palletFork/palletFork.xml",
     "mass": 250,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_palletFork_FS_25.png",
-      "FS 19": "img/Paladin_palletFork_FS_19.png",
-      "FS 22": "img/Paladin_palletFork_FS_22.png"
+      "FS 25": "img/Paladin_palletFork_FS_25.webp",
+      "FS 19": "img/Paladin_palletFork_FS_19.webp",
+      "FS 22": "img/Paladin_palletFork_FS_22.webp"
     }
   },
   {
@@ -16769,16 +16769,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_stumpGrinder_FS_25.png",
+    "image": "img/Paladin_stumpGrinder_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/stumpGrinder/stumpGrinder.xml",
     "mass": 930,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_stumpGrinder_FS_25.png",
-      "FS 19": "img/Paladin_stumpGrinder_FS_19.png",
-      "FS 22": "img/Paladin_stumpGrinder_FS_22.png"
+      "FS 25": "img/Paladin_stumpGrinder_FS_25.webp",
+      "FS 19": "img/Paladin_stumpGrinder_FS_19.webp",
+      "FS 22": "img/Paladin_stumpGrinder_FS_22.webp"
     }
   },
   {
@@ -16799,16 +16799,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Paladin_utilityGrapple_FS_25.png",
+    "image": "img/Paladin_utilityGrapple_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/paladin/utilityGrapple/utilityGrapple.xml",
     "mass": 385,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/Paladin_utilityGrapple_FS_25.png",
-      "FS 19": "img/Paladin_utilityGrapple_FS_19.png",
-      "FS 22": "img/Paladin_utilityGrapple_FS_22.png"
+      "FS 25": "img/Paladin_utilityGrapple_FS_25.webp",
+      "FS 19": "img/Paladin_utilityGrapple_FS_19.webp",
+      "FS 22": "img/Paladin_utilityGrapple_FS_22.webp"
     }
   },
   {
@@ -16827,10 +16827,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Rabe_MKE_300_FS_19.png",
+    "image": "img/Rabe_MKE_300_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/rabe/MKE300/mke300.xml",
     "images": {
-      "FS 19": "img/Rabe_MKE_300_FS_19.png"
+      "FS 19": "img/Rabe_MKE_300_FS_19.webp"
     }
   },
   {
@@ -16854,12 +16854,12 @@ const machines = [
       "FS 22: Randon Canavieiro",
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Randon_Canavieiro_FS_25.png",
+    "image": "img/Randon_Canavieiro_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/randon/canavieiro/canavieiro.xml | Ścieżka: vehicles/randon/canavieiroRSemi/canavieiroRSemi.xml",
     "images": {
-      "FS 25": "img/Randon_Canavieiro_FS_25.png",
-      "FS 19": "img/Randon_canavieiro_FS_19.png",
-      "FS 22": "img/Randon_canavieiro_FS_22.png"
+      "FS 25": "img/Randon_Canavieiro_FS_25.webp",
+      "FS 19": "img/Randon_canavieiro_FS_19.webp",
+      "FS 22": "img/Randon_canavieiro_FS_22.webp"
     }
   },
   {
@@ -16881,11 +16881,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Randon Canavieiro"
     ],
-    "image": "img/Randon_canavieiroSemi_FS_22.png",
+    "image": "img/Randon_canavieiroSemi_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/randon/canavieiroSemi/canavieiroSemi.xml",
     "images": {
-      "FS 22": "img/Randon_canavieiroSemi_FS_22.png",
-      "FS 19": "img/Randon_canavieiroSemi_FS_19.png"
+      "FS 22": "img/Randon_canavieiroSemi_FS_22.webp",
+      "FS 19": "img/Randon_canavieiroSemi_FS_19.webp"
     }
   },
   {
@@ -16904,10 +16904,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Rau_Polymag_300_FS_19.png",
+    "image": "img/Rau_Polymag_300_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/rau/polymag300/polymag300.xml",
     "images": {
-      "FS 19": "img/Rau_Polymag_300_FS_19.png"
+      "FS 19": "img/Rau_Polymag_300_FS_19.webp"
     }
   },
   {
@@ -16927,7 +16927,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_Panther_2_FS_22.png",
+    "image": "img/Ropa_Panther_2_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ropa/panther2/panther2.xml",
     "mass": 18600,
     "fillTypes": [
@@ -16938,8 +16938,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Ropa_Panther_2_FS_22.png",
-      "FS 19": "img/Ropa_Panther_2_FS_19.png"
+      "FS 22": "img/Ropa_Panther_2_FS_22.webp",
+      "FS 19": "img/Ropa_Panther_2_FS_19.webp"
     }
   },
   {
@@ -16959,7 +16959,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_RR_6x45_FS_22.png",
+    "image": "img/Ropa_RR_6x45_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ropa/rr6x45/rr6x45.xml",
     "mass": 2500,
     "fillTypes": [
@@ -16969,8 +16969,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Ropa_RR_6x45_FS_22.png",
-      "FS 19": "img/Ropa_RR_6x45_FS_19.png"
+      "FS 22": "img/Ropa_RR_6x45_FS_22.webp",
+      "FS 19": "img/Ropa_RR_6x45_FS_19.webp"
     }
   },
   {
@@ -16989,10 +16989,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_F_2650_FS_19.png",
+    "image": "img/Rostselmash_F_2650_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/F2650/F2650.xml",
     "images": {
-      "FS 19": "img/Rostselmash_F_2650_FS_19.png"
+      "FS 19": "img/Rostselmash_F_2650_FS_19.webp"
     }
   },
   {
@@ -17012,7 +17012,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_NOVA_330_FS_22.png",
+    "image": "img/Rostselmash_NOVA_330_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/nova330/nova330.xml",
     "mass": 8910,
     "fillTypes": [
@@ -17023,8 +17023,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Rostselmash_NOVA_330_FS_22.png",
-      "FS 19": "img/Rostselmash_Nova_330_FS_19.png"
+      "FS 22": "img/Rostselmash_NOVA_330_FS_22.webp",
+      "FS 19": "img/Rostselmash_Nova_330_FS_19.webp"
     }
   },
   {
@@ -17043,10 +17043,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_PowerStream500_FS_19.png",
+    "image": "img/Rostselmash_PowerStream500_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/powerStream500/powerStream500.xml",
     "images": {
-      "FS 19": "img/Rostselmash_PowerStream500_FS_19.png"
+      "FS 19": "img/Rostselmash_PowerStream500_FS_19.webp"
     }
   },
   {
@@ -17066,7 +17066,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_FLEX_23_FS_22.png",
+    "image": "img/Samson_Agro_FLEX_23_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/flex2023/flex2023.xml",
     "mass": 7200,
     "fillTypes": [
@@ -17076,8 +17076,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Samson_Agro_FLEX_23_FS_22.png",
-      "FS 19": "img/Samson_Agro_FLEX_23_FS_19.png"
+      "FS 22": "img/Samson_Agro_FLEX_23_FS_22.webp",
+      "FS 19": "img/Samson_Agro_FLEX_23_FS_19.webp"
     }
   },
   {
@@ -17102,11 +17102,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Samson Agro PG II 20"
     ],
-    "image": "img/Samson_Agro_PG_II_20_FS_22.png",
+    "image": "img/Samson_Agro_PG_II_20_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/pgII20/pgII20.xml",
     "images": {
-      "FS 22": "img/Samson_Agro_PG_II_20_FS_22.png",
-      "FS 19": "img/Samson_Agro_PG_II_20_FS_19.png"
+      "FS 22": "img/Samson_Agro_PG_II_20_FS_22.webp",
+      "FS 19": "img/Samson_Agro_PG_II_20_FS_19.webp"
     }
   },
   {
@@ -17128,11 +17128,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Samson Agro PG II 25"
     ],
-    "image": "img/Samson_Agro_PG_II_25_FS_22.png",
+    "image": "img/Samson_Agro_PG_II_25_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/pgII25m/pgII25m.xml",
     "images": {
-      "FS 22": "img/Samson_Agro_PG_II_25_FS_22.png",
-      "FS 19": "img/Samson_Agro_PG_II_25_FS_19.png"
+      "FS 22": "img/Samson_Agro_PG_II_25_FS_22.webp",
+      "FS 19": "img/Samson_Agro_PG_II_25_FS_19.webp"
     }
   },
   {
@@ -17155,7 +17155,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_PG_II_35_FS_22.png",
+    "image": "img/Samson_Agro_PG_II_35_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/pgII35m/pgII35m.xml",
     "mass": 11300,
     "fillTypes": [
@@ -17166,8 +17166,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Samson_Agro_PG_II_35_FS_22.png",
-      "FS 19": "img/Samson_Agro_PG_II_35_FS_19.png"
+      "FS 22": "img/Samson_Agro_PG_II_35_FS_22.webp",
+      "FS 19": "img/Samson_Agro_PG_II_35_FS_19.webp"
     }
   },
   {
@@ -17191,7 +17191,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_SBH4_36_FS_25.png",
+    "image": "img/Samson_Agro_SBH4_36_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/sbh4_36/sbh4_36.xml",
     "mass": 3800,
     "fillTypes": [
@@ -17201,9 +17201,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Samson_Agro_SBH4_36_FS_25.png",
-      "FS 19": "img/Samson_Agro_SBH4_36_FS_19.png",
-      "FS 22": "img/Samson_Agro_SBH4_36_FS_22.png"
+      "FS 25": "img/Samson_Agro_SBH4_36_FS_25.webp",
+      "FS 19": "img/Samson_Agro_SBH4_36_FS_19.webp",
+      "FS 22": "img/Samson_Agro_SBH4_36_FS_22.webp"
     }
   },
   {
@@ -17227,7 +17227,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_SD_700_FS_25.png",
+    "image": "img/Samson_Agro_SD_700_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/sd700/sd700.xml",
     "mass": 3600,
     "fillTypes": [
@@ -17237,9 +17237,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Samson_Agro_SD_700_FS_25.png",
-      "FS 19": "img/Samson_Agro_SD_700_FS_19.png",
-      "FS 22": "img/Samson_Agro_SD_700_FS_22.png"
+      "FS 25": "img/Samson_Agro_SD_700_FS_25.webp",
+      "FS 19": "img/Samson_Agro_SD_700_FS_19.webp",
+      "FS 22": "img/Samson_Agro_SD_700_FS_22.webp"
     }
   },
   {
@@ -17258,10 +17258,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_SP_14-17_FS_19.png",
+    "image": "img/Samson_Agro_SP_14-17_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/sp1417/sp1417.xml",
     "images": {
-      "FS 19": "img/Samson_Agro_SP_14-17_FS_19.png"
+      "FS 19": "img/Samson_Agro_SP_14-17_FS_19.webp"
     }
   },
   {
@@ -17283,10 +17283,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_TD_12_FS_19.png",
+    "image": "img/Samson_Agro_TD_12_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/td12/td12.xml",
     "images": {
-      "FS 19": "img/Samson_Agro_TD_12_FS_19.png"
+      "FS 19": "img/Samson_Agro_TD_12_FS_19.webp"
     }
   },
   {
@@ -17307,7 +17307,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Schuitemaker_Rapide_580V_FS_25.png",
+    "image": "img/Schuitemaker_Rapide_580V_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/schuitemaker/rapide580V/rapide580V.xml",
     "mass": 7900,
     "fillTypes": [
@@ -17318,9 +17318,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Schuitemaker_Rapide_580V_FS_25.png",
-      "FS 19": "img/Schuitemaker_Rapide_580V_FS_19.png",
-      "FS 22": "img/Schuitemaker_Rapide_580V_FS_22.png"
+      "FS 25": "img/Schuitemaker_Rapide_580V_FS_25.webp",
+      "FS 19": "img/Schuitemaker_Rapide_580V_FS_19.webp",
+      "FS 22": "img/Schuitemaker_Rapide_580V_FS_22.webp"
     }
   },
   {
@@ -17339,10 +17339,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Schuitemaker_Rapide_8400W_FS_19.png",
+    "image": "img/Schuitemaker_Rapide_8400W_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/schuitemaker/rapide8400W/rapide8400W.xml",
     "images": {
-      "FS 19": "img/Schuitemaker_Rapide_8400W_FS_19.png"
+      "FS 19": "img/Schuitemaker_Rapide_8400W_FS_19.webp"
     }
   },
   {
@@ -17361,10 +17361,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Schuitemaker_SIWA_720_FS_19.png",
+    "image": "img/Schuitemaker_SIWA_720_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/schuitemaker/siwa720/siwa720.xml",
     "images": {
-      "FS 19": "img/Schuitemaker_SIWA_720_FS_19.png"
+      "FS 19": "img/Schuitemaker_SIWA_720_FS_19.webp"
     }
   },
   {
@@ -17383,10 +17383,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Seed_Hawk_980_Air_Cart_FS_19.png",
+    "image": "img/Väderstad_Seed_Hawk_980_Air_Cart_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/seedHawk/980AirCart/980AirCart.xml",
     "images": {
-      "FS 19": "img/Väderstad_Seed_Hawk_980_Air_Cart_FS_19.png"
+      "FS 19": "img/Väderstad_Seed_Hawk_980_Air_Cart_FS_19.webp"
     }
   },
   {
@@ -17405,10 +17405,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Seed_Hawk_XL_Toolbar_84FT_FS_19.png",
+    "image": "img/Väderstad_Seed_Hawk_XL_Toolbar_84FT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/seedHawk/xlAirDrill84/xlAirDrill84.xml",
     "images": {
-      "FS 19": "img/Väderstad_Seed_Hawk_XL_Toolbar_84FT_FS_19.png"
+      "FS 19": "img/Väderstad_Seed_Hawk_XL_Toolbar_84FT_FS_19.webp"
     }
   },
   {
@@ -17427,10 +17427,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stara_Ninja_19000_FS_19.png",
+    "image": "img/Stara_Ninja_19000_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/stara/ninja19000/ninja19000.xml",
     "images": {
-      "FS 19": "img/Stara_Ninja_19000_FS_19.png"
+      "FS 19": "img/Stara_Ninja_19000_FS_19.webp"
     }
   },
   {
@@ -17449,10 +17449,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Stara_ST_MAX_180_FS_19.png",
+    "image": "img/Stara_ST_MAX_180_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/stara/stMax150/stMax150.xml",
     "images": {
-      "FS 19": "img/Stara_ST_MAX_180_FS_19.png"
+      "FS 19": "img/Stara_ST_MAX_180_FS_19.webp"
     }
   },
   {
@@ -17471,10 +17471,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_Profi_CVT_FS_19.png",
+    "image": "img/Steyr_Profi_CVT_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/steyr/profiCVT/profiCVT.xml",
     "images": {
-      "FS 19": "img/Steyr_Profi_CVT_FS_19.png"
+      "FS 19": "img/Steyr_Profi_CVT_FS_19.webp"
     }
   },
   {
@@ -17494,7 +17494,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_Aperion_3401_FS_22.png",
+    "image": "img/Strautmann_Aperion_3401_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/strautmann/aperion3401/aperion3401.xml",
     "mass": 8988,
     "fillTypes": [
@@ -17504,8 +17504,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Strautmann_Aperion_3401_FS_22.png",
-      "FS 19": "img/Strautmann_Aperion_3401_FS_19.png"
+      "FS 22": "img/Strautmann_Aperion_3401_FS_22.webp",
+      "FS 19": "img/Strautmann_Aperion_3401_FS_19.webp"
     }
   },
   {
@@ -17527,11 +17527,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Strautmann SEK 802"
     ],
-    "image": "img/Strautmann_SEK_802_FS_22.png",
+    "image": "img/Strautmann_SEK_802_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/strautmann/SEK802/SEK802.xml",
     "images": {
-      "FS 22": "img/Strautmann_SEK_802_FS_22.png",
-      "FS 19": "img/Strautmann_SEK_802_FS_19.png"
+      "FS 22": "img/Strautmann_SEK_802_FS_22.webp",
+      "FS 19": "img/Strautmann_SEK_802_FS_19.webp"
     }
   },
   {
@@ -17554,15 +17554,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_VM_1702_Double_SF_FS_22.png",
+    "image": "img/Strautmann_VM_1702_Double_SF_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/strautmann/vertiMix1702/vertiMix1702.xml",
     "mass": 12310,
     "fillTypes": [
       "MIXERWAGON"
     ],
     "images": {
-      "FS 22": "img/Strautmann_VM_1702_Double_SF_FS_22.png",
-      "FS 19": "img/Strautmann_VM_1702_Double_SF_FS_19.png"
+      "FS 22": "img/Strautmann_VM_1702_Double_SF_FS_22.webp",
+      "FS 19": "img/Strautmann_VM_1702_Double_SF_FS_19.webp"
     }
   },
   {
@@ -17582,7 +17582,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_ZELON_CFS_2501_DO_FS_22.png",
+    "image": "img/Strautmann_ZELON_CFS_2501_DO_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/strautmann/zelonCFS2501DO/zelonCFS2501DO.xml",
     "mass": 5845,
     "fillTypes": [
@@ -17593,8 +17593,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Strautmann_ZELON_CFS_2501_DO_FS_22.png",
-      "FS 19": "img/Strautmann_ZELON_CFS_2501_DO_FS_19.png"
+      "FS 22": "img/Strautmann_ZELON_CFS_2501_DO_FS_22.webp",
+      "FS 19": "img/Strautmann_ZELON_CFS_2501_DO_FS_19.webp"
     }
   },
   {
@@ -17614,15 +17614,15 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Treffler_TS_1520-M3_FS_22.png",
+    "image": "img/Treffler_TS_1520-M3_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/treffler/TS1520/TS1520.xml",
     "mass": 1045,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Treffler_TS_1520-M3_FS_22.png",
-      "FS 19": "img/Treffler_TS_1520-M3_FS_19.png"
+      "FS 22": "img/Treffler_TS_1520-M3_FS_22.webp",
+      "FS 19": "img/Treffler_TS_1520-M3_FS_19.webp"
     }
   },
   {
@@ -17641,10 +17641,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Unverferth_Seed_Runner_3755_XL_FS_19.png",
+    "image": "img/Unverferth_Seed_Runner_3755_XL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/unverferth/seedRunner3755xl/seedRunner3755xl.xml",
     "images": {
-      "FS 19": "img/Unverferth_Seed_Runner_3755_XL_FS_19.png"
+      "FS 19": "img/Unverferth_Seed_Runner_3755_XL_FS_19.webp"
     }
   },
   {
@@ -17668,12 +17668,12 @@ const machines = [
       "FS 22: Väderstad Tempo VTP V8 / FH 2200",
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Väderstad_FH_2200_FS_25.png",
+    "image": "img/Väderstad_FH_2200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/fh2200/fh2200.xml",
     "images": {
-      "FS 25": "img/Väderstad_FH_2200_FS_25.png",
-      "FS 19": "img/Väderstad_FH_2200_FS_19.png",
-      "FS 22": "img/Väderstad_FH_2200_FS_22.png"
+      "FS 25": "img/Väderstad_FH_2200_FS_25.webp",
+      "FS 19": "img/Väderstad_FH_2200_FS_19.webp",
+      "FS 22": "img/Väderstad_FH_2200_FS_22.webp"
     }
   },
   {
@@ -17695,11 +17695,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Väderstad Spirit R 300S"
     ],
-    "image": "img/Väderstad_Spirit_R_300S_FS_22.png",
+    "image": "img/Väderstad_Spirit_R_300S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/spiritR300S/spiritR300S.xml",
     "images": {
-      "FS 22": "img/Väderstad_Spirit_R_300S_FS_22.png",
-      "FS 19": "img/Väderstad_Spirit_R_300S_FS_19.png"
+      "FS 22": "img/Väderstad_Spirit_R_300S_FS_22.webp",
+      "FS 19": "img/Väderstad_Spirit_R_300S_FS_19.webp"
     }
   },
   {
@@ -17719,7 +17719,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Tempo_L_16_FS_22.png",
+    "image": "img/Väderstad_Tempo_L_16_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/tempoL16/tempoL16.xml",
     "mass": 8500,
     "fillTypes": [
@@ -17731,8 +17731,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Väderstad_Tempo_L_16_FS_22.png",
-      "FS 19": "img/Väderstad_Tempo_L_16_FS_19.png"
+      "FS 22": "img/Väderstad_Tempo_L_16_FS_22.webp",
+      "FS 19": "img/Väderstad_Tempo_L_16_FS_19.webp"
     }
   },
   {
@@ -17754,11 +17754,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Väderstad Tempo VTP V8 / FH 2200"
     ],
-    "image": "img/Väderstad_Tempo_V_8_FS_22.png",
+    "image": "img/Väderstad_Tempo_V_8_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/tempoVTPV8/tempoVTPV8.xml",
     "images": {
-      "FS 22": "img/Väderstad_Tempo_V_8_FS_22.png",
-      "FS 19": "img/Väderstad_Tempo_V_8_FS_19.png"
+      "FS 22": "img/Väderstad_Tempo_V_8_FS_22.webp",
+      "FS 19": "img/Väderstad_Tempo_V_8_FS_19.webp"
     }
   },
   {
@@ -17778,7 +17778,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Valtra_A_Series_FS_22.png",
+    "image": "img/Valtra_A_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/valtra/ASeries/ASeries.xml",
     "mass": 3920,
     "attacherTypes": [
@@ -17787,8 +17787,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Valtra_A_Series_FS_22.png",
-      "FS 19": "img/Valtra_A_Series_FS_19.png"
+      "FS 22": "img/Valtra_A_Series_FS_22.webp",
+      "FS 19": "img/Valtra_A_Series_FS_19.webp"
     }
   },
   {
@@ -17807,10 +17807,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_DE250_SSL_FS_19.png",
+    "image": "img/Warzee_DE250_SSL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/de250/de250.xml",
     "images": {
-      "FS 19": "img/Warzee_DE250_SSL_FS_19.png"
+      "FS 19": "img/Warzee_DE250_SSL_FS_19.webp"
     }
   },
   {
@@ -17829,10 +17829,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_DE551_FL_FS_19.png",
+    "image": "img/Warzee_DE551_FL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/de551/de551.xml",
     "images": {
-      "FS 19": "img/Warzee_DE551_FL_FS_19.png"
+      "FS 19": "img/Warzee_DE551_FL_FS_19.webp"
     }
   },
   {
@@ -17851,10 +17851,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_DE551_TL_FS_19.png",
+    "image": "img/Warzee_DE551_TL_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/de551/de551_telehandler.xml",
     "images": {
-      "FS 19": "img/Warzee_DE551_TL_FS_19.png"
+      "FS 19": "img/Warzee_DE551_TL_FS_19.webp"
     }
   },
   {
@@ -17873,10 +17873,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_spike1_FS_19.png",
+    "image": "img/Warzee_spike1_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/spike1/spike1.xml",
     "images": {
-      "FS 19": "img/Warzee_spike1_FS_19.png"
+      "FS 19": "img/Warzee_spike1_FS_19.webp"
     }
   },
   {
@@ -17895,10 +17895,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_spike2_FS_19.png",
+    "image": "img/Warzee_spike2_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/spike2/spike2.xml",
     "images": {
-      "FS 19": "img/Warzee_spike2_FS_19.png"
+      "FS 19": "img/Warzee_spike2_FS_19.webp"
     }
   },
   {
@@ -17917,10 +17917,10 @@ const machines = [
       "FS 19"
     ],
     "dlcTags": [],
-    "image": "img/Warzee_spike3_FS_19.png",
+    "image": "img/Warzee_spike3_FS_19.webp",
     "notes": "Ścieżka: data/vehicles/warzee/spike3/spike3.xml",
     "images": {
-      "FS 19": "img/Warzee_spike3_FS_19.png"
+      "FS 19": "img/Warzee_spike3_FS_19.webp"
     }
   },
   {
@@ -17940,7 +17940,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Wilson_Pacesetter_FS_22.png",
+    "image": "img/Wilson_Pacesetter_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/wilsonTrailer/pacesetter/pacesetter.xml",
     "mass": 6736,
     "fillTypes": [
@@ -17950,8 +17950,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 22": "img/Wilson_Pacesetter_FS_22.png",
-      "FS 19": "img/Wilson_Pacesetter_FS_19.png"
+      "FS 22": "img/Wilson_Pacesetter_FS_22.webp",
+      "FS 19": "img/Wilson_Pacesetter_FS_19.webp"
     }
   },
   {
@@ -17972,16 +17972,16 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Wilson_Silverstar_FS_25.png",
+    "image": "img/Wilson_Silverstar_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/wilsonTrailer/silverstar/silverstar.xml",
     "mass": 7100,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Wilson_Silverstar_FS_25.png",
-      "FS 19": "img/Wilson_Silverstar_FS_19.png",
-      "FS 22": "img/Wilson_Silverstar_FS_22.png"
+      "FS 25": "img/Wilson_Silverstar_FS_25.webp",
+      "FS 19": "img/Wilson_Silverstar_FS_19.webp",
+      "FS 22": "img/Wilson_Silverstar_FS_22.webp"
     }
   },
   {
@@ -18001,7 +18001,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Ziegler_Corn_Champion_5R_FS_22.png",
+    "image": "img/Ziegler_Corn_Champion_5R_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ziegler/zieglerCornChampion5R/zieglerCornChampion5R.xml",
     "mass": 1650,
     "fillTypes": [
@@ -18011,8 +18011,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Ziegler_Corn_Champion_5R_FS_22.png",
-      "FS 19": "img/Ziegler_Corn_Champion_5R_FS_19.png"
+      "FS 22": "img/Ziegler_Corn_Champion_5R_FS_22.webp",
+      "FS 19": "img/Ziegler_Corn_Champion_5R_FS_19.webp"
     }
   },
   {
@@ -18033,10 +18033,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Fliegl_DHKA_390_FS_19.png",
+    "image": "img/Fliegl_DHKA_390_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> fliegl/dHKA390/dHKA390.xml",
     "images": {
-      "FS 19": "img/Fliegl_DHKA_390_FS_19.png"
+      "FS 19": "img/Fliegl_DHKA_390_FS_19.webp"
     }
   },
   {
@@ -18057,10 +18057,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Wąż_wleczony_36_FS_19.png",
+    "image": "img/Horsch_Wąż_wleczony_36_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/dragHose36/dragHose36.xml",
     "images": {
-      "FS 19": "img/Horsch_Wąż_wleczony_36_FS_19.png"
+      "FS 19": "img/Horsch_Wąż_wleczony_36_FS_19.webp"
     }
   },
   {
@@ -18084,10 +18084,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Wtryskiwacz_12_FS_19.png",
+    "image": "img/Horsch_Wtryskiwacz_12_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/injector/injector.xml",
     "images": {
-      "FS 19": "img/Horsch_Wtryskiwacz_12_FS_19.png"
+      "FS 19": "img/Horsch_Wtryskiwacz_12_FS_19.webp"
     }
   },
   {
@@ -18108,10 +18108,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Maestro_SW_1675_FS_19.png",
+    "image": "img/Horsch_Maestro_SW_1675_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/maestroSW1675/maestroSW1675.xml",
     "images": {
-      "FS 19": "img/Horsch_Maestro_SW_1675_FS_19.png"
+      "FS 19": "img/Horsch_Maestro_SW_1675_FS_19.webp"
     }
   },
   {
@@ -18132,10 +18132,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Maestro_SW_2475_FS_19.png",
+    "image": "img/Horsch_Maestro_SW_2475_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/maestroSW2475/maestroSW2475.xml",
     "images": {
-      "FS 19": "img/Horsch_Maestro_SW_2475_FS_19.png"
+      "FS 19": "img/Horsch_Maestro_SW_2475_FS_19.webp"
     }
   },
   {
@@ -18156,10 +18156,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Rozrzutnik_nawozu_10_000_FS_19.png",
+    "image": "img/Horsch_Rozrzutnik_nawozu_10_000_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/rauch10000/rauch10000.xml",
     "images": {
-      "FS 19": "img/Horsch_Rozrzutnik_nawozu_10_000_FS_19.png"
+      "FS 19": "img/Horsch_Rozrzutnik_nawozu_10_000_FS_19.webp"
     }
   },
   {
@@ -18180,10 +18180,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Shuttle_2000_FS_19.png",
+    "image": "img/Horsch_Shuttle_2000_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/seedShuttle/seedShuttle.xml",
     "images": {
-      "FS 19": "img/Horsch_Shuttle_2000_FS_19.png"
+      "FS 19": "img/Horsch_Shuttle_2000_FS_19.webp"
     }
   },
   {
@@ -18204,10 +18204,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Serto_12SC_FS_19.png",
+    "image": "img/Horsch_Serto_12SC_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/serto12SC/serto12SC.xml",
     "images": {
-      "FS 19": "img/Horsch_Serto_12SC_FS_19.png"
+      "FS 19": "img/Horsch_Serto_12SC_FS_19.webp"
     }
   },
   {
@@ -18231,10 +18231,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Zbiornik_gnojówki_21_000_gąsienice_FS_19.png",
+    "image": "img/Horsch_Zbiornik_gnojówki_21_000_gąsienice_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/slurryTank21000/slurryTank21000.xml",
     "images": {
-      "FS 19": "img/Horsch_Zbiornik_gnojówki_21_000_gąsienice_FS_19.png"
+      "FS 19": "img/Horsch_Zbiornik_gnojówki_21_000_gąsienice_FS_19.webp"
     }
   },
   {
@@ -18258,10 +18258,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Cysterna_na_gnojówkę_21_000_FS_19.png",
+    "image": "img/Horsch_Cysterna_na_gnojówkę_21_000_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/slurryTender21000/slurryTender21000.xml",
     "images": {
-      "FS 19": "img/Horsch_Cysterna_na_gnojówkę_21_000_FS_19.png"
+      "FS 19": "img/Horsch_Cysterna_na_gnojówkę_21_000_FS_19.webp"
     }
   },
   {
@@ -18282,10 +18282,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Trailer_Lift_FS_19.png",
+    "image": "img/Horsch_Trailer_Lift_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/trackLifter/trackLifter.xml",
     "images": {
-      "FS 19": "img/Horsch_Trailer_Lift_FS_19.png"
+      "FS 19": "img/Horsch_Trailer_Lift_FS_19.webp"
     }
   },
   {
@@ -18306,10 +18306,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Horsch Pack"
     ],
-    "image": "img/Horsch_Przyczepa_transportowa_FS_19.png",
+    "image": "img/Horsch_Przyczepa_transportowa_FS_19.webp",
     "notes": "ZIP: FS19_horschPack.zip -> horsch/transportTrailer/transportTrailer.xml",
     "images": {
-      "FS 19": "img/Horsch_Przyczepa_transportowa_FS_19.png"
+      "FS 19": "img/Horsch_Przyczepa_transportowa_FS_19.webp"
     }
   },
   {
@@ -18332,7 +18332,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Bergmann TSW 6240W"
     ],
-    "image": "img/Bergmann_TSW_6240_W_FS_25.png",
+    "image": "img/Bergmann_TSW_6240_W_FS_25.webp",
     "notes": "ZIP: FS19_bergmannTSW6240W.zip -> vehicles/bergmann/tsw6240w/tsw6240w.xml",
     "mass": 8492,
     "fillTypes": [
@@ -18342,9 +18342,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bergmann_TSW_6240_W_FS_25.png",
-      "FS 19": "img/Bergmann_TSW_6240_W_FS_19.png",
-      "FS 22": "img/Bergmann_TSW_6240_W_FS_22.png"
+      "FS 25": "img/Bergmann_TSW_6240_W_FS_25.webp",
+      "FS 19": "img/Bergmann_TSW_6240_W_FS_19.webp",
+      "FS 22": "img/Bergmann_TSW_6240_W_FS_22.webp"
     }
   },
   {
@@ -18365,10 +18365,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Brantner TA 23065"
     ],
-    "image": "img/Brantner_TA_23065-2_POWER_TUBE_FS_19.png",
+    "image": "img/Brantner_TA_23065-2_POWER_TUBE_FS_19.webp",
     "notes": "ZIP: FS19_brantnerTA23065.zip -> vehicles/brantner/ta23065/ta23065.xml",
     "images": {
-      "FS 19": "img/Brantner_TA_23065-2_POWER_TUBE_FS_19.png"
+      "FS 19": "img/Brantner_TA_23065-2_POWER_TUBE_FS_19.webp"
     }
   },
   {
@@ -18389,10 +18389,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Brantner TA 23071"
     ],
-    "image": "img/Brantner_TA_23071_FS_19.png",
+    "image": "img/Brantner_TA_23071_FS_19.webp",
     "notes": "ZIP: FS19_brantnerTA23071.zip -> TA23071.xml",
     "images": {
-      "FS 19": "img/Brantner_TA_23071_FS_19.png"
+      "FS 19": "img/Brantner_TA_23071_FS_19.webp"
     }
   },
   {
@@ -18417,7 +18417,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Briri Field Master 20"
     ],
-    "image": "img/Briri_Field_Master_20_FS_22.png",
+    "image": "img/Briri_Field_Master_20_FS_22.webp",
     "notes": "ZIP: FS19_bririFieldMaster20.zip -> vehicles/briri/fieldMaster20/fieldMaster20.xml",
     "mass": 6780,
     "fillTypes": [
@@ -18428,8 +18428,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Briri_Field_Master_20_FS_22.png",
-      "FS 19": "img/Briri_Field_Master_20_FS_19.png"
+      "FS 22": "img/Briri_Field_Master_20_FS_22.webp",
+      "FS 19": "img/Briri_Field_Master_20_FS_19.webp"
     }
   },
   {
@@ -18450,10 +18450,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Challenger MT700E"
     ],
-    "image": "img/Challenger_MT700E_Series_FS_19.png",
+    "image": "img/Challenger_MT700E_Series_FS_19.webp",
     "notes": "ZIP: FS19_challengerMT700E.zip -> challengerMT700E.xml",
     "images": {
-      "FS 19": "img/Challenger_MT700E_Series_FS_19.png"
+      "FS 19": "img/Challenger_MT700E_Series_FS_19.webp"
     }
   },
   {
@@ -18474,10 +18474,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Challenger MT700E Field Viper"
     ],
-    "image": "img/Challenger_MT700E_Series_Field_Viper_FS_19.png",
+    "image": "img/Challenger_MT700E_Series_Field_Viper_FS_19.webp",
     "notes": "ZIP: FS19_challengerMT700EFieldViper.zip -> challengerMT700EFieldViper.xml",
     "images": {
-      "FS 19": "img/Challenger_MT700E_Series_Field_Viper_FS_19.png"
+      "FS 19": "img/Challenger_MT700E_Series_Field_Viper_FS_19.webp"
     }
   },
   {
@@ -18498,10 +18498,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Challenger MT700E Stealth"
     ],
-    "image": "img/Challenger_MT700E_Series_Stealth_FS_19.png",
+    "image": "img/Challenger_MT700E_Series_Stealth_FS_19.webp",
     "notes": "ZIP: FS19_challengerMT700EStealth.zip -> challengerMT700EStealth.xml",
     "images": {
-      "FS 19": "img/Challenger_MT700E_Series_Stealth_FS_19.png"
+      "FS 19": "img/Challenger_MT700E_Series_Stealth_FS_19.webp"
     }
   },
   {
@@ -18522,10 +18522,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Challenger MT800E Field Python"
     ],
-    "image": "img/Challenger_MT800E_Series_Field_Python_FS_19.png",
+    "image": "img/Challenger_MT800E_Series_Field_Python_FS_19.webp",
     "notes": "ZIP: FS19_challengerMT800EFieldPython.zip -> challengerMT800FieldPython.xml",
     "images": {
-      "FS 19": "img/Challenger_MT800E_Series_Field_Python_FS_19.png"
+      "FS 19": "img/Challenger_MT800E_Series_Field_Python_FS_19.webp"
     }
   },
   {
@@ -18546,10 +18546,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Challenger MT900E Field Anaconda"
     ],
-    "image": "img/Challenger_MT900E_Series_Field_Anaconda_FS_19.png",
+    "image": "img/Challenger_MT900E_Series_Field_Anaconda_FS_19.webp",
     "notes": "ZIP: FS19_challengerMT900EFieldAnaconda.zip -> mt900EFieldAnaconda.xml",
     "images": {
-      "FS 19": "img/Challenger_MT900E_Series_Field_Anaconda_FS_19.png"
+      "FS 19": "img/Challenger_MT900E_Series_Field_Anaconda_FS_19.webp"
     }
   },
   {
@@ -18573,7 +18573,7 @@ const machines = [
       "FS 19: AXION 960-930 TERRA TRAC",
       "FS 25: Claas AXION 960-930 TERRA TRAC"
     ],
-    "image": "img/Claas_AXION_960-930_TERRA_TRAC_FS_25.png",
+    "image": "img/Claas_AXION_960-930_TERRA_TRAC_FS_25.webp",
     "notes": "ZIP: FS19_claasAxion900TT.zip -> vehicles/claas/axion960TT/axion960TT.xml",
     "mass": 14525,
     "attacherTypes": [
@@ -18581,9 +18581,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Claas_AXION_960-930_TERRA_TRAC_FS_25.png",
-      "FS 19": "img/Claas_AXION_960-930_TERRA_TRAC_FS_19.png",
-      "FS 22": "img/Claas_AXION_960-930_TERRA_TRAC_FS_22.png"
+      "FS 25": "img/Claas_AXION_960-930_TERRA_TRAC_FS_25.webp",
+      "FS 19": "img/Claas_AXION_960-930_TERRA_TRAC_FS_19.webp",
+      "FS 22": "img/Claas_AXION_960-930_TERRA_TRAC_FS_22.webp"
     }
   },
   {
@@ -18604,10 +18604,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS DOMINATOR 108 SL MAXI"
     ],
-    "image": "img/Claas_C510_Trailer_FS_19.png",
+    "image": "img/Claas_C510_Trailer_FS_19.webp",
     "notes": "ZIP: FS19_claasDominator108SL.zip -> vehicles/claas/c510Trailer/c510Trailer.xml",
     "images": {
-      "FS 19": "img/Claas_C510_Trailer_FS_19.png"
+      "FS 19": "img/Claas_C510_Trailer_FS_19.webp"
     }
   },
   {
@@ -18630,11 +18630,11 @@ const machines = [
       "FS 19: CLAAS DOMINATOR 108 SL MAXI",
       "FS 22: CLAAS DOMINATOR 108 SL MAXI"
     ],
-    "image": "img/Claas_C510_FS_22.png",
+    "image": "img/Claas_C510_FS_22.webp",
     "notes": "ZIP: FS19_claasDominator108SL.zip -> vehicles/claas/c510/c510.xml | ZIP: FS22_claasDominator108SL.zip -> c510Trailer/c510Trailer.xml",
     "images": {
-      "FS 22": "img/Claas_C510_FS_22.png",
-      "FS 19": "img/Claas_C510_FS_19.png"
+      "FS 22": "img/Claas_C510_FS_22.webp",
+      "FS 19": "img/Claas_C510_FS_19.webp"
     }
   },
   {
@@ -18657,11 +18657,11 @@ const machines = [
       "FS 19: CLAAS DOMINATOR 108 SL MAXI",
       "FS 22: CLAAS DOMINATOR 108 SL MAXI"
     ],
-    "image": "img/Claas_DOMINATOR_108_SL_MAXI_FS_22.png",
+    "image": "img/Claas_DOMINATOR_108_SL_MAXI_FS_22.webp",
     "notes": "ZIP: FS19_claasDominator108SL.zip -> vehicles/claas/dominator108SL/dominator108SL.xml",
     "images": {
-      "FS 22": "img/Claas_DOMINATOR_108_SL_MAXI_FS_22.png",
-      "FS 19": "img/Claas_DOMINATOR_108_SL_MAXI_FS_19.png"
+      "FS 22": "img/Claas_DOMINATOR_108_SL_MAXI_FS_22.webp",
+      "FS 19": "img/Claas_DOMINATOR_108_SL_MAXI_FS_19.webp"
     }
   },
   {
@@ -18682,10 +18682,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS TORION 1914 Dev Mule"
     ],
-    "image": "img/Claas_TORION_1914_Dev_Mule_FS_19.png",
+    "image": "img/Claas_TORION_1914_Dev_Mule_FS_19.webp",
     "notes": "ZIP: FS19_claasTorion1914DevMule.zip -> vehicles/claas/torion1914DevMule/torion1914DevMule.xml",
     "images": {
-      "FS 19": "img/Claas_TORION_1914_Dev_Mule_FS_19.png"
+      "FS 19": "img/Claas_TORION_1914_Dev_Mule_FS_19.webp"
     }
   },
   {
@@ -18708,11 +18708,11 @@ const machines = [
       "FS 19: Fortuna FTM 200 / 7.5",
       "FS 22: Fortuna FTM 200 / 7.5"
     ],
-    "image": "img/Fortuna_FTM_200_-_75_FS_22.png",
+    "image": "img/Fortuna_FTM_200_-_75_FS_22.webp",
     "notes": "ZIP: FS19_fortunaFTM200.zip -> vehicles/fortuna/ftm200/ftm200.xml",
     "images": {
-      "FS 22": "img/Fortuna_FTM_200_-_75_FS_22.png",
-      "FS 19": "img/Fortuna_FTM_200_-_75_FS_19.png"
+      "FS 22": "img/Fortuna_FTM_200_-_75_FS_22.webp",
+      "FS 19": "img/Fortuna_FTM_200_-_75_FS_19.webp"
     }
   },
   {
@@ -18733,10 +18733,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Hauer SGS2600"
     ],
-    "image": "img/Hauer_hauerSGS2600_FS_19.png",
+    "image": "img/Hauer_hauerSGS2600_FS_19.webp",
     "notes": "ZIP: FS19_hauerSGS2600.zip -> hauerSGS2600.xml",
     "images": {
-      "FS 19": "img/Hauer_hauerSGS2600_FS_19.png"
+      "FS 19": "img/Hauer_hauerSGS2600_FS_19.webp"
     }
   },
   {
@@ -18757,10 +18757,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Hauer Snow Pack"
     ],
-    "image": "img/Hauer_SRS3_FS_19.png",
+    "image": "img/Hauer_SRS3_FS_19.webp",
     "notes": "ZIP: FS19_hauerSnowPack.zip -> hauer/SRS3/SRS3.xml",
     "images": {
-      "FS 19": "img/Hauer_SRS3_FS_19.png"
+      "FS 19": "img/Hauer_SRS3_FS_19.webp"
     }
   },
   {
@@ -18781,10 +18781,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Hauer Snow Pack"
     ],
-    "image": "img/Hauer_TS215_FS_19.png",
+    "image": "img/Hauer_TS215_FS_19.webp",
     "notes": "ZIP: FS19_hauerSnowPack.zip -> hauer/TS215/TS215.xml",
     "images": {
-      "FS 19": "img/Hauer_TS215_FS_19.png"
+      "FS 19": "img/Hauer_TS215_FS_19.webp"
     }
   },
   {
@@ -18810,7 +18810,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Hauer XB"
     ],
-    "image": "img/Hauer_XB_150_FS_25.png",
+    "image": "img/Hauer_XB_150_FS_25.webp",
     "notes": "ZIP: FS19_hauerXB150.zip -> hauerXB150.xml",
     "mass": 810,
     "attacherTypes": [
@@ -18818,9 +18818,9 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Hauer_XB_150_FS_25.png",
-      "FS 19": "img/Hauer_XB_150_FS_19.png",
-      "FS 22": "img/Hauer_XB_150_FS_22.png"
+      "FS 25": "img/Hauer_XB_150_FS_25.webp",
+      "FS 19": "img/Hauer_XB_150_FS_19.webp",
+      "FS 22": "img/Hauer_XB_150_FS_22.webp"
     }
   },
   {
@@ -18846,7 +18846,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Hauer XB"
     ],
-    "image": "img/Hauer_XB_190_FS_25.png",
+    "image": "img/Hauer_XB_190_FS_25.webp",
     "notes": "ZIP: FS19_hauerXB150.zip -> hauerXB190.xml",
     "mass": 855,
     "attacherTypes": [
@@ -18854,9 +18854,9 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Hauer_XB_190_FS_25.png",
-      "FS 19": "img/Hauer_XB_190_FS_19.png",
-      "FS 22": "img/Hauer_XB_190_FS_22.png"
+      "FS 25": "img/Hauer_XB_190_FS_25.webp",
+      "FS 19": "img/Hauer_XB_190_FS_19.webp",
+      "FS 22": "img/Hauer_XB_190_FS_22.webp"
     }
   },
   {
@@ -18880,10 +18880,10 @@ const machines = [
     "dlcTags": [
       "FS 19: HOLMER Terra Variant DLC"
     ],
-    "image": "img/Annaburger_Rozrzutnik_obornika_XM3_FS_19.png",
+    "image": "img/Annaburger_Rozrzutnik_obornika_XM3_FS_19.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> annaburger/XM3/XM3.xml",
     "images": {
-      "FS 19": "img/Annaburger_Rozrzutnik_obornika_XM3_FS_19.png"
+      "FS 19": "img/Annaburger_Rozrzutnik_obornika_XM3_FS_19.webp"
     }
   },
   {
@@ -18904,10 +18904,10 @@ const machines = [
     "dlcTags": [
       "FS 19: HOLMER Terra Variant DLC"
     ],
-    "image": "img/Holmer_Zbiornik_multi_tank_MB35_FS_19.png",
+    "image": "img/Holmer_Zbiornik_multi_tank_MB35_FS_19.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> holmer/MB35/MB35.xml",
     "images": {
-      "FS 19": "img/Holmer_Zbiornik_multi_tank_MB35_FS_19.png"
+      "FS 19": "img/Holmer_Zbiornik_multi_tank_MB35_FS_19.webp"
     }
   },
   {
@@ -18930,11 +18930,11 @@ const machines = [
       "FS 19: HOLMER Terra Variant DLC",
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Holmer_Terra_Variant_435_FS_22.png",
+    "image": "img/Holmer_Terra_Variant_435_FS_22.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> holmer/terraVariant435/terraVariant435.xml",
     "images": {
-      "FS 22": "img/Holmer_Terra_Variant_435_FS_22.png",
-      "FS 19": "img/Holmer_Terra_Variant_435_FS_19.png"
+      "FS 22": "img/Holmer_Terra_Variant_435_FS_22.webp",
+      "FS 19": "img/Holmer_Terra_Variant_435_FS_19.webp"
     }
   },
   {
@@ -18957,11 +18957,11 @@ const machines = [
       "FS 19: HOLMER Terra Variant DLC",
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Holmer_Terra_Variant_585_FS_22.png",
+    "image": "img/Holmer_Terra_Variant_585_FS_22.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> holmer/terraVariant585/terraVariant585.xml",
     "images": {
-      "FS 22": "img/Holmer_Terra_Variant_585_FS_22.png",
-      "FS 19": "img/Holmer_Terra_Variant_585_FS_19.png"
+      "FS 22": "img/Holmer_Terra_Variant_585_FS_22.webp",
+      "FS 19": "img/Holmer_Terra_Variant_585_FS_19.webp"
     }
   },
   {
@@ -18987,11 +18987,11 @@ const machines = [
       "FS 19: HOLMER Terra Variant DLC",
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Zunhammer_Glide-Fix_15_FS_22.png",
+    "image": "img/Zunhammer_Glide-Fix_15_FS_22.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> zunhammer/glideFix15/glideFix15.xml",
     "images": {
-      "FS 22": "img/Zunhammer_Glide-Fix_15_FS_22.png",
-      "FS 19": "img/Zunhammer_Glide-Fix_15_FS_19.png"
+      "FS 22": "img/Zunhammer_Glide-Fix_15_FS_22.webp",
+      "FS 19": "img/Zunhammer_Glide-Fix_15_FS_19.webp"
     }
   },
   {
@@ -19015,10 +19015,10 @@ const machines = [
     "dlcTags": [
       "FS 19: HOLMER Terra Variant DLC"
     ],
-    "image": "img/Zunhammer_Zbiornik_asenizacyjny_TV585_FS_19.png",
+    "image": "img/Zunhammer_Zbiornik_asenizacyjny_TV585_FS_19.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> zunhammer/TV585/TV585.xml",
     "images": {
-      "FS 19": "img/Zunhammer_Zbiornik_asenizacyjny_TV585_FS_19.png"
+      "FS 19": "img/Zunhammer_Zbiornik_asenizacyjny_TV585_FS_19.webp"
     }
   },
   {
@@ -19042,10 +19042,10 @@ const machines = [
     "dlcTags": [
       "FS 19: HOLMER Terra Variant DLC"
     ],
-    "image": "img/Zunhammer_Vibro-Grubber_FS_19.png",
+    "image": "img/Zunhammer_Vibro-Grubber_FS_19.webp",
     "notes": "ZIP: FS19_holmerPack.zip -> zunhammer/vibro/vibro.xml",
     "images": {
-      "FS 19": "img/Zunhammer_Vibro-Grubber_FS_19.png"
+      "FS 19": "img/Zunhammer_Vibro-Grubber_FS_19.webp"
     }
   },
   {
@@ -19066,10 +19066,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_Skidsteer_FS_19.png",
+    "image": "img/JCB_Skidsteer_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> 325T.xml",
     "images": {
-      "FS 19": "img/JCB_Skidsteer_FS_19.png"
+      "FS 19": "img/JCB_Skidsteer_FS_19.webp"
     }
   },
   {
@@ -19090,10 +19090,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_baleFork_FS_19.png",
+    "image": "img/JCB_baleFork_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> baleFork.xml",
     "images": {
-      "FS 19": "img/JCB_baleFork_FS_19.png"
+      "FS 19": "img/JCB_baleFork_FS_19.webp"
     }
   },
   {
@@ -19114,10 +19114,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_logFork_FS_19.png",
+    "image": "img/JCB_logFork_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> logFork.xml",
     "images": {
-      "FS 19": "img/JCB_logFork_FS_19.png"
+      "FS 19": "img/JCB_logFork_FS_19.webp"
     }
   },
   {
@@ -19138,10 +19138,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_manureFork_FS_19.png",
+    "image": "img/JCB_manureFork_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> manureFork.xml",
     "images": {
-      "FS 19": "img/JCB_manureFork_FS_19.png"
+      "FS 19": "img/JCB_manureFork_FS_19.webp"
     }
   },
   {
@@ -19162,10 +19162,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_palletFork_FS_19.png",
+    "image": "img/JCB_palletFork_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> palletFork.xml",
     "images": {
-      "FS 19": "img/JCB_palletFork_FS_19.png"
+      "FS 19": "img/JCB_palletFork_FS_19.webp"
     }
   },
   {
@@ -19186,10 +19186,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_shovel_FS_19.png",
+    "image": "img/JCB_shovel_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> shovel.xml",
     "images": {
-      "FS 19": "img/JCB_shovel_FS_19.png"
+      "FS 19": "img/JCB_shovel_FS_19.webp"
     }
   },
   {
@@ -19210,10 +19210,10 @@ const machines = [
     "dlcTags": [
       "FS 19: JCB 325 T"
     ],
-    "image": "img/JCB_stumpCutter_FS_19.png",
+    "image": "img/JCB_stumpCutter_FS_19.webp",
     "notes": "ZIP: FS19_jcbSkidSteer.zip -> stumpCutter.xml",
     "images": {
-      "FS 19": "img/JCB_stumpCutter_FS_19.png"
+      "FS 19": "img/JCB_stumpCutter_FS_19.webp"
     }
   },
   {
@@ -19238,7 +19238,7 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere 6M Series"
     ],
-    "image": "img/John_Deere_603R_FS_22.png",
+    "image": "img/John_Deere_603R_FS_22.webp",
     "notes": "ZIP: FS19_johnDeere6MSeries.zip -> vehicles/johnDeere/frontloader603R/frontloader603R.xml",
     "mass": 950,
     "attacherTypes": [
@@ -19246,8 +19246,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 22": "img/John_Deere_603R_FS_22.png",
-      "FS 19": "img/John_Deere_603R_FS_19.png"
+      "FS 22": "img/John_Deere_603R_FS_22.webp",
+      "FS 19": "img/John_Deere_603R_FS_19.webp"
     }
   },
   {
@@ -19271,7 +19271,7 @@ const machines = [
       "FS 19: Precision Farming DLC",
       "FS 25: John Deere XUV865M"
     ],
-    "image": "img/John_Deere_XUV865M_FS_25.png",
+    "image": "img/John_Deere_XUV865M_FS_25.webp",
     "notes": "ZIP: FS19_johnDeereXUV865M.zip -> XUV865M.xml",
     "mass": 929,
     "fillTypes": [
@@ -19282,9 +19282,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/John_Deere_XUV865M_FS_25.png",
-      "FS 19": "img/John_Deere_XUV865M_FS_19.png",
-      "FS 22": "img/John_Deere_XUV865M_FS_22.png"
+      "FS 25": "img/John_Deere_XUV865M_FS_25.webp",
+      "FS 19": "img/John_Deere_XUV865M_FS_19.webp",
+      "FS 22": "img/John_Deere_XUV865M_FS_22.webp"
     }
   },
   {
@@ -19307,7 +19307,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/New_Holland_600_SFI_FS_25.png",
+    "image": "img/New_Holland_600_SFI_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_360CNH.xml",
     "mass": 2535,
     "fillTypes": [
@@ -19318,9 +19318,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/New_Holland_600_SFI_FS_25.png",
-      "FS 19": "img/New_Holland_600_SFI_FS_19.png",
-      "FS 22": "img/New_Holland_600_SFI_FS_22.png"
+      "FS 25": "img/New_Holland_600_SFI_FS_25.webp",
+      "FS 19": "img/New_Holland_600_SFI_FS_19.webp",
+      "FS 22": "img/New_Holland_600_SFI_FS_22.webp"
     }
   },
   {
@@ -19343,7 +19343,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/John_Deere_360_Plus_FS_25.png",
+    "image": "img/John_Deere_360_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_360JohnDeere.xml",
     "mass": 2535,
     "fillTypes": [
@@ -19354,9 +19354,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/John_Deere_360_Plus_FS_25.png",
-      "FS 19": "img/John_Deere_360_Plus_FS_19.png",
-      "FS 22": "img/John_Deere_360_Plus_FS_22.png"
+      "FS 25": "img/John_Deere_360_Plus_FS_25.webp",
+      "FS 19": "img/John_Deere_360_Plus_FS_19.webp",
+      "FS 22": "img/John_Deere_360_Plus_FS_22.webp"
     }
   },
   {
@@ -19379,7 +19379,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/Kemper_375_Plus_FS_25.png",
+    "image": "img/Kemper_375_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_375Claas.xml",
     "mass": 3250,
     "fillTypes": [
@@ -19390,9 +19390,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kemper_375_Plus_FS_25.png",
-      "FS 19": "img/Kemper_375_Plus_FS_19.png",
-      "FS 22": "img/Kemper_375_Plus_FS_22.png"
+      "FS 25": "img/Kemper_375_Plus_FS_25.webp",
+      "FS 19": "img/Kemper_375_Plus_FS_19.webp",
+      "FS 22": "img/Kemper_375_Plus_FS_22.webp"
     }
   },
   {
@@ -19415,7 +19415,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/New_Holland_750_SFI_FS_25.png",
+    "image": "img/New_Holland_750_SFI_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_375CNH.xml",
     "mass": 3250,
     "fillTypes": [
@@ -19426,9 +19426,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/New_Holland_750_SFI_FS_25.png",
-      "FS 19": "img/New_Holland_750_SFI_FS_19.png",
-      "FS 22": "img/New_Holland_750_SFI_FS_22.png"
+      "FS 25": "img/New_Holland_750_SFI_FS_25.webp",
+      "FS 19": "img/New_Holland_750_SFI_FS_19.webp",
+      "FS 22": "img/New_Holland_750_SFI_FS_22.webp"
     }
   },
   {
@@ -19451,7 +19451,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/John_Deere_375_Plus_FS_25.png",
+    "image": "img/John_Deere_375_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_375JohnDeere.xml",
     "mass": 3250,
     "fillTypes": [
@@ -19462,9 +19462,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/John_Deere_375_Plus_FS_25.png",
-      "FS 19": "img/John_Deere_375_Plus_FS_19.png",
-      "FS 22": "img/John_Deere_375_Plus_FS_22.png"
+      "FS 25": "img/John_Deere_375_Plus_FS_25.webp",
+      "FS 19": "img/John_Deere_375_Plus_FS_19.webp",
+      "FS 22": "img/John_Deere_375_Plus_FS_22.webp"
     }
   },
   {
@@ -19487,7 +19487,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/New_Holland_900_SFI_FS_25.png",
+    "image": "img/New_Holland_900_SFI_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_390CNH.xml",
     "mass": 4000,
     "fillTypes": [
@@ -19498,9 +19498,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/New_Holland_900_SFI_FS_25.png",
-      "FS 19": "img/New_Holland_900_SFI_FS_19.png",
-      "FS 22": "img/New_Holland_900_SFI_FS_22.png"
+      "FS 25": "img/New_Holland_900_SFI_FS_25.webp",
+      "FS 19": "img/New_Holland_900_SFI_FS_19.webp",
+      "FS 22": "img/New_Holland_900_SFI_FS_22.webp"
     }
   },
   {
@@ -19523,7 +19523,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/John_Deere_390_Plus_FS_25.png",
+    "image": "img/John_Deere_390_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/bundle_390JohnDeere.xml",
     "mass": 4000,
     "fillTypes": [
@@ -19534,9 +19534,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/John_Deere_390_Plus_FS_25.png",
-      "FS 19": "img/John_Deere_390_Plus_FS_19.png",
-      "FS 22": "img/John_Deere_390_Plus_FS_22.png"
+      "FS 25": "img/John_Deere_390_Plus_FS_25.webp",
+      "FS 19": "img/John_Deere_390_Plus_FS_19.webp",
+      "FS 22": "img/John_Deere_390_Plus_FS_22.webp"
     }
   },
   {
@@ -19558,7 +19558,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/John_Deere_9000_Series_FS_22.png",
+    "image": "img/John_Deere_9000_Series_FS_22.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/johnDeere/series9000/series9000.xml",
     "mass": 12000,
     "fillTypes": [
@@ -19571,8 +19571,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/John_Deere_9000_Series_FS_22.png",
-      "FS 19": "img/John_Deere_9000_Series_FS_19.png"
+      "FS 22": "img/John_Deere_9000_Series_FS_22.webp",
+      "FS 19": "img/John_Deere_9000_Series_FS_19.webp"
     }
   },
   {
@@ -19593,10 +19593,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/Kemper_Comfort_Support_Wheel_FS_19.png",
+    "image": "img/Kemper_Comfort_Support_Wheel_FS_19.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/kemper/comfortSupportWheel/comfortSupportWheel.xml",
     "images": {
-      "FS 19": "img/Kemper_Comfort_Support_Wheel_FS_19.png"
+      "FS 19": "img/Kemper_Comfort_Support_Wheel_FS_19.webp"
     }
   },
   {
@@ -19619,7 +19619,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/Kemper_345_Plus_FS_25.png",
+    "image": "img/Kemper_345_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/kemper/plus345/plus345Claas.xml",
     "mass": 2050,
     "fillTypes": [
@@ -19629,9 +19629,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Kemper_345_Plus_FS_25.png",
-      "FS 19": "img/Kemper_345_Plus_FS_19.png",
-      "FS 22": "img/Kemper_345_Plus_FS_22.png"
+      "FS 25": "img/Kemper_345_Plus_FS_25.webp",
+      "FS 19": "img/Kemper_345_Plus_FS_19.webp",
+      "FS 22": "img/Kemper_345_Plus_FS_22.webp"
     }
   },
   {
@@ -19654,7 +19654,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/New_Holland_450_SFI_FS_25.png",
+    "image": "img/New_Holland_450_SFI_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/kemper/plus345/plus345CNH.xml",
     "mass": 2050,
     "fillTypes": [
@@ -19664,9 +19664,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/New_Holland_450_SFI_FS_25.png",
-      "FS 19": "img/New_Holland_450_SFI_FS_19.png",
-      "FS 22": "img/New_Holland_450_SFI_FS_22.png"
+      "FS 25": "img/New_Holland_450_SFI_FS_25.webp",
+      "FS 19": "img/New_Holland_450_SFI_FS_19.webp",
+      "FS 22": "img/New_Holland_450_SFI_FS_22.webp"
     }
   },
   {
@@ -19689,7 +19689,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kemper Pack"
     ],
-    "image": "img/John_Deere_345_Plus_FS_25.png",
+    "image": "img/John_Deere_345_Plus_FS_25.webp",
     "notes": "ZIP: FS19_kemperPack.zip -> vehicles/kemper/plus345/plus345JohnDeere.xml",
     "mass": 2050,
     "fillTypes": [
@@ -19699,9 +19699,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/John_Deere_345_Plus_FS_25.png",
-      "FS 19": "img/John_Deere_345_Plus_FS_19.png",
-      "FS 22": "img/John_Deere_345_Plus_FS_22.png"
+      "FS 25": "img/John_Deere_345_Plus_FS_25.webp",
+      "FS 19": "img/John_Deere_345_Plus_FS_19.webp",
+      "FS 22": "img/John_Deere_345_Plus_FS_22.webp"
     }
   },
   {
@@ -19722,10 +19722,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Massey Ferguson 2270 XD"
     ],
-    "image": "img/Massey_Ferguson_2270_XD_FS_19.png",
+    "image": "img/Massey_Ferguson_2270_XD_FS_19.webp",
     "notes": "ZIP: FS19_masseyFerguson2270.zip -> mf2270xd.xml",
     "images": {
-      "FS 19": "img/Massey_Ferguson_2270_XD_FS_19.png"
+      "FS 19": "img/Massey_Ferguson_2270_XD_FS_19.webp"
     }
   },
   {
@@ -19750,12 +19750,12 @@ const machines = [
       "FS 22: Precision Farming DLC",
       "FS 25: Precision Farming"
     ],
-    "image": "img/ISARIA_SCOUT_FS_25.png",
+    "image": "img/ISARIA_SCOUT_FS_25.webp",
     "notes": "ZIP: FS19_precisionFarming.zip -> vehicles/fritzmeier/isariaScout/isariaScout.xml",
     "images": {
-      "FS 25": "img/ISARIA_SCOUT_FS_25.png",
-      "FS 19": "img/ISARIA_SCOUT_FS_19.png",
-      "FS 22": "img/ISARIA_SCOUT_FS_22.png"
+      "FS 25": "img/ISARIA_SCOUT_FS_25.webp",
+      "FS 19": "img/ISARIA_SCOUT_FS_19.webp",
+      "FS 22": "img/ISARIA_SCOUT_FS_22.webp"
     }
   },
   {
@@ -19776,10 +19776,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Rostselmash Pack"
     ],
-    "image": "img/Rostselmash_PowerStream900_FS_19.png",
+    "image": "img/Rostselmash_PowerStream900_FS_19.webp",
     "notes": "ZIP: FS19_rostselmashPack.zip -> vehicles/rostselmash/ps900/ps900.xml",
     "images": {
-      "FS 19": "img/Rostselmash_PowerStream900_FS_19.png"
+      "FS 19": "img/Rostselmash_PowerStream900_FS_19.webp"
     }
   },
   {
@@ -19800,10 +19800,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Rostselmash Pack"
     ],
-    "image": "img/Rostselmash_Torum_770_FS_19.png",
+    "image": "img/Rostselmash_Torum_770_FS_19.webp",
     "notes": "ZIP: FS19_rostselmashPack.zip -> vehicles/rostselmash/rsm770/rsmTorum770.xml",
     "images": {
-      "FS 19": "img/Rostselmash_Torum_770_FS_19.png"
+      "FS 19": "img/Rostselmash_Torum_770_FS_19.webp"
     }
   },
   {
@@ -19824,10 +19824,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Rostselmash 1403 Pack"
     ],
-    "image": "img/Rostselmash_PF_307_FS_19.png",
+    "image": "img/Rostselmash_PF_307_FS_19.webp",
     "notes": "ZIP: FS19_rsm1403Pack.zip -> rsmPF307.xml",
     "images": {
-      "FS 19": "img/Rostselmash_PF_307_FS_19.png"
+      "FS 19": "img/Rostselmash_PF_307_FS_19.webp"
     }
   },
   {
@@ -19848,10 +19848,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Schlüter 2500 VL"
     ],
-    "image": "img/Schlüter_2500_VL_FS_19.png",
+    "image": "img/Schlüter_2500_VL_FS_19.webp",
     "notes": "ZIP: FS19_schlueter2500.zip -> schlueter2500VL.xml",
     "images": {
-      "FS 19": "img/Schlüter_2500_VL_FS_19.png"
+      "FS 19": "img/Schlüter_2500_VL_FS_19.webp"
     }
   },
   {
@@ -19872,10 +19872,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Treffler TG 615"
     ],
-    "image": "img/Treffler_TG_615_FS_19.png",
+    "image": "img/Treffler_TG_615_FS_19.webp",
     "notes": "ZIP: FS19_trefflerTG615.zip -> vehicles/treffler/TG615/TG615.xml",
     "images": {
-      "FS 19": "img/Treffler_TG_615_FS_19.png"
+      "FS 19": "img/Treffler_TG_615_FS_19.webp"
     }
   },
   {
@@ -19897,7 +19897,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Valtra G Series"
     ],
-    "image": "img/Valtra_G_Series_FS_22.png",
+    "image": "img/Valtra_G_Series_FS_22.webp",
     "notes": "ZIP: FS19_valtraGSeries.zip -> vehicles/valtra/gSeries/gSeries.xml",
     "mass": 4205,
     "attacherTypes": [
@@ -19906,8 +19906,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Valtra_G_Series_FS_22.png",
-      "FS 19": "img/Valtra_G_Series_FS_19.png"
+      "FS 22": "img/Valtra_G_Series_FS_22.webp",
+      "FS 19": "img/Valtra_G_Series_FS_19.webp"
     }
   },
   {
@@ -19928,10 +19928,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Valtra N Series CowEdition"
     ],
-    "image": "img/Valtra_N_Series_Cow_Edition_FS_19.png",
+    "image": "img/Valtra_N_Series_Cow_Edition_FS_19.webp",
     "notes": "ZIP: FS19_valtraNSeriesCowEdition.zip -> valtraNSeriesCowEdition.xml",
     "images": {
-      "FS 19": "img/Valtra_N_Series_Cow_Edition_FS_19.png"
+      "FS 19": "img/Valtra_N_Series_Cow_Edition_FS_19.webp"
     }
   },
   {
@@ -19952,10 +19952,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Valtra S Series CowEdition"
     ],
-    "image": "img/Valtra_S_Series_Cow_Edition_FS_19.png",
+    "image": "img/Valtra_S_Series_Cow_Edition_FS_19.webp",
     "notes": "ZIP: FS19_valtraSSeriesCowEdition.zip -> valtraSSeriesCowEdition.xml",
     "images": {
-      "FS 19": "img/Valtra_S_Series_Cow_Edition_FS_19.png"
+      "FS 19": "img/Valtra_S_Series_Cow_Edition_FS_19.webp"
     }
   },
   {
@@ -19976,10 +19976,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Valtra T 234 WR Edition"
     ],
-    "image": "img/Valtra_T_234_WR_Edition_FS_19.png",
+    "image": "img/Valtra_T_234_WR_Edition_FS_19.webp",
     "notes": "ZIP: FS19_valtraTSeriesWREdition.zip -> valtraTSeriesWREdition.xml",
     "images": {
-      "FS 19": "img/Valtra_T_234_WR_Edition_FS_19.png"
+      "FS 19": "img/Valtra_T_234_WR_Edition_FS_19.webp"
     }
   },
   {
@@ -20001,12 +20001,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Aebi_CC_66_FS_22.png",
+    "image": "img/Aebi_CC_66_FS_22.webp",
     "notes": "Ścieżka: vehicles/aebi/cc66/cc66.xml",
     "mass": 183,
     "images": {
-      "FS 22": "img/Aebi_CC_66_FS_22.png",
-      "FS 19": "img/Aebi_CC_66_FS_19.png"
+      "FS 22": "img/Aebi_CC_66_FS_22.webp",
+      "FS 19": "img/Aebi_CC_66_FS_19.webp"
     }
   },
   {
@@ -20029,11 +20029,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: AEBI TT 281+"
     ],
-    "image": "img/Aebi_TT_281_FS_22.png",
+    "image": "img/Aebi_TT_281_FS_22.webp",
     "notes": "Ścieżka: vehicles/aebi/tt281/tt281.xml",
     "images": {
-      "FS 22": "img/Aebi_TT_281_FS_22.png",
-      "FS 19": "img/Aebi_TT_281_FS_19.png"
+      "FS 22": "img/Aebi_TT_281_FS_22.webp",
+      "FS 19": "img/Aebi_TT_281_FS_19.webp"
     }
   },
   {
@@ -20061,12 +20061,12 @@ const machines = [
       "FS 22: Lindner Unitrac Pack",
       "FS 25: Lindner Unitrac Pack"
     ],
-    "image": "img/Agrar_ADF_3200_FS_25.png",
+    "image": "img/Agrar_ADF_3200_FS_25.webp",
     "notes": "Ścieżka: vehicles/agrarLandtechnik/df3200/df3200.xml",
     "images": {
-      "FS 25": "img/Agrar_ADF_3200_FS_25.png",
-      "FS 19": "img/Agrar_ADF_3200_FS_19.png",
-      "FS 22": "img/Agrar_ADF_3200_FS_22.png"
+      "FS 25": "img/Agrar_ADF_3200_FS_25.webp",
+      "FS 19": "img/Agrar_ADF_3200_FS_19.webp",
+      "FS 22": "img/Agrar_ADF_3200_FS_22.webp"
     }
   },
   {
@@ -20088,7 +20088,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Böckmann_MH-AL_4320-35_FS_22.png",
+    "image": "img/Böckmann_MH-AL_4320-35_FS_22.webp",
     "notes": "Ścieżka: vehicles/boeckmann/mhal4320/mhal4320.xml",
     "mass": 805,
     "attacherTypes": [
@@ -20096,8 +20096,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Böckmann_MH-AL_4320-35_FS_22.png",
-      "FS 19": "img/Böckmann_MH-AL_4320-35_FS_19.png"
+      "FS 22": "img/Böckmann_MH-AL_4320-35_FS_22.webp",
+      "FS 19": "img/Böckmann_MH-AL_4320-35_FS_19.webp"
     }
   },
   {
@@ -20119,7 +20119,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Bührer_6105_FS_22.png",
+    "image": "img/Bührer_6105_FS_22.webp",
     "notes": "Ścieżka: vehicles/buehrer/series6105/series6105.xml",
     "mass": 3100,
     "attacherTypes": [
@@ -20127,8 +20127,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Bührer_6105_FS_22.png",
-      "FS 19": "img/Bührer_6105_FS_19.png"
+      "FS 22": "img/Bührer_6105_FS_22.webp",
+      "FS 19": "img/Bührer_6105_FS_19.webp"
     }
   },
   {
@@ -20151,7 +20151,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Lindner_Lintrac_130_FS_25.png",
+    "image": "img/Lindner_Lintrac_130_FS_25.webp",
     "notes": "Ścieżka: vehicles/lindner/lintrac130/lintrac130.xml",
     "mass": 3745,
     "attacherTypes": [
@@ -20160,9 +20160,9 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Lindner_Lintrac_130_FS_25.png",
-      "FS 19": "img/Lindner_Lintrac_130_FS_19.png",
-      "FS 22": "img/Lindner_Lintrac_130_FS_22.png"
+      "FS 25": "img/Lindner_Lintrac_130_FS_25.webp",
+      "FS 19": "img/Lindner_Lintrac_130_FS_19.webp",
+      "FS 22": "img/Lindner_Lintrac_130_FS_22.webp"
     }
   },
   {
@@ -20187,12 +20187,12 @@ const machines = [
       "FS 22: Lindner Unitrac Pack",
       "FS 25: Lindner Unitrac Pack"
     ],
-    "image": "img/Lindner_Unitrac_122_LDrive_FS_25.png",
+    "image": "img/Lindner_Unitrac_122_LDrive_FS_25.webp",
     "notes": "Ścieżka: vehicles/lindner/unitrac122LDrive/unitrac122LDrive.xml",
     "images": {
-      "FS 25": "img/Lindner_Unitrac_122_LDrive_FS_25.png",
-      "FS 19": "img/Lindner_Unitrac_122_LDrive_FS_19.png",
-      "FS 22": "img/Lindner_Unitrac_122_LDrive_FS_22.png"
+      "FS 25": "img/Lindner_Unitrac_122_LDrive_FS_25.webp",
+      "FS 19": "img/Lindner_Unitrac_122_LDrive_FS_19.webp",
+      "FS 22": "img/Lindner_Unitrac_122_LDrive_FS_22.webp"
     }
   },
   {
@@ -20217,12 +20217,12 @@ const machines = [
       "FS 22: Lindner Unitrac Pack",
       "FS 25: Lindner Unitrac Pack"
     ],
-    "image": "img/Lindner_Platform_FS_25.png",
+    "image": "img/Lindner_Platform_FS_25.webp",
     "notes": "Ścieżka: vehicles/lindner/unitrac122LDrivePlatform/unitrac122LDrivePlatform.xml",
     "images": {
-      "FS 25": "img/Lindner_Platform_FS_25.png",
-      "FS 19": "img/Lindner_Platform_FS_19.png",
-      "FS 22": "img/Lindner_Platform_FS_22.png"
+      "FS 25": "img/Lindner_Platform_FS_25.webp",
+      "FS 19": "img/Lindner_Platform_FS_19.webp",
+      "FS 22": "img/Lindner_Platform_FS_22.webp"
     }
   },
   {
@@ -20247,12 +20247,12 @@ const machines = [
       "FS 22: Lindner Unitrac Pack",
       "FS 25: Lindner Unitrac Pack"
     ],
-    "image": "img/Lüönd_Swiss-Elite_S_31_FS_25.png",
+    "image": "img/Lüönd_Swiss-Elite_S_31_FS_25.webp",
     "notes": "Ścieżka: vehicles/luond/swissElite31/swissElite31.xml",
     "images": {
-      "FS 25": "img/Lüönd_Swiss-Elite_S_31_FS_25.png",
-      "FS 19": "img/Lüönd_Swiss-Elite_S_31_FS_19.png",
-      "FS 22": "img/Lüönd_Swiss-Elite_S_31_FS_22.png"
+      "FS 25": "img/Lüönd_Swiss-Elite_S_31_FS_25.webp",
+      "FS 19": "img/Lüönd_Swiss-Elite_S_31_FS_19.webp",
+      "FS 22": "img/Lüönd_Swiss-Elite_S_31_FS_22.webp"
     }
   },
   {
@@ -20275,11 +20275,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger Aerosem 3002/Lion303"
     ],
-    "image": "img/Pöttinger_AEROSEM_3002_FS_22.png",
+    "image": "img/Pöttinger_AEROSEM_3002_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/aerosem3002/aerosem3002.xml",
     "images": {
-      "FS 22": "img/Pöttinger_AEROSEM_3002_FS_22.png",
-      "FS 19": "img/Pöttinger_AEROSEM_3002_FS_19.png"
+      "FS 22": "img/Pöttinger_AEROSEM_3002_FS_22.webp",
+      "FS 19": "img/Pöttinger_AEROSEM_3002_FS_19.webp"
     }
   },
   {
@@ -20302,11 +20302,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger Aerosem 3002/Lion303"
     ],
-    "image": "img/Pöttinger_LION_303__AEROSEM_3002_FS_22.png",
+    "image": "img/Pöttinger_LION_303__AEROSEM_3002_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/aerosem3002/aerosem3002_bundle.xml",
     "images": {
-      "FS 22": "img/Pöttinger_LION_303__AEROSEM_3002_FS_22.png",
-      "FS 19": "img/Pöttinger_LION_303__AEROSEM_3002_FS_19.png"
+      "FS 22": "img/Pöttinger_LION_303__AEROSEM_3002_FS_22.webp",
+      "FS 19": "img/Pöttinger_LION_303__AEROSEM_3002_FS_19.webp"
     }
   },
   {
@@ -20329,16 +20329,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_ALPINHIT_44_H_FS_25.png",
+    "image": "img/Pöttinger_ALPINHIT_44_H_FS_25.webp",
     "notes": "Ścieżka: vehicles/poettinger/alpinHit44/alpinHit44.xml",
     "mass": 260,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_ALPINHIT_44_H_FS_25.png",
-      "FS 19": "img/Pöttinger_ALPINHIT_44_H_FS_19.png",
-      "FS 22": "img/Pöttinger_ALPINHIT_44_H_FS_22.png"
+      "FS 25": "img/Pöttinger_ALPINHIT_44_H_FS_25.webp",
+      "FS 19": "img/Pöttinger_ALPINHIT_44_H_FS_19.webp",
+      "FS 22": "img/Pöttinger_ALPINHIT_44_H_FS_22.webp"
     }
   },
   {
@@ -20361,7 +20361,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_BOSS_ALPIN_251_FS_25.png",
+    "image": "img/Pöttinger_BOSS_ALPIN_251_FS_25.webp",
     "notes": "Ścieżka: vehicles/poettinger/bossAlpin251/bossAlpin251.xml",
     "mass": 2140,
     "fillTypes": [
@@ -20371,9 +20371,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_BOSS_ALPIN_251_FS_25.png",
-      "FS 19": "img/Pöttinger_BOSS_ALPIN_251_FS_19.png",
-      "FS 22": "img/Pöttinger_BOSS_ALPIN_251_FS_22.png"
+      "FS 25": "img/Pöttinger_BOSS_ALPIN_251_FS_25.webp",
+      "FS 19": "img/Pöttinger_BOSS_ALPIN_251_FS_19.webp",
+      "FS 22": "img/Pöttinger_BOSS_ALPIN_251_FS_22.webp"
     }
   },
   {
@@ -20394,10 +20394,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_EUROBOSS_330_D-T_FS_19.png",
+    "image": "img/Pöttinger_EUROBOSS_330_D-T_FS_19.webp",
     "notes": "Ścieżka: vehicles/poettinger/euroBoss330T/euroBoss330T.xml",
     "images": {
-      "FS 19": "img/Pöttinger_EUROBOSS_330_D-T_FS_19.png"
+      "FS 19": "img/Pöttinger_EUROBOSS_330_D-T_FS_19.webp"
     }
   },
   {
@@ -20420,7 +20420,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_FARO_4010_D_FS_25.png",
+    "image": "img/Pöttinger_FARO_4010_D_FS_25.webp",
     "notes": "Ścieżka: vehicles/poettinger/faro4010D/faro4010D.xml",
     "mass": 5520,
     "fillTypes": [
@@ -20431,9 +20431,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_FARO_4010_D_FS_25.png",
-      "FS 19": "img/Pöttinger_FARO_4010_D_FS_19.png",
-      "FS 22": "img/Pöttinger_FARO_4010_D_FS_22.png"
+      "FS 25": "img/Pöttinger_FARO_4010_D_FS_25.webp",
+      "FS 19": "img/Pöttinger_FARO_4010_D_FS_19.webp",
+      "FS 22": "img/Pöttinger_FARO_4010_D_FS_22.webp"
     }
   },
   {
@@ -20454,10 +20454,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_HIT_89_T_FS_19.png",
+    "image": "img/Pöttinger_HIT_89_T_FS_19.webp",
     "notes": "Ścieżka: vehicles/poettinger/hit89T/hit89T.xml",
     "images": {
-      "FS 19": "img/Pöttinger_HIT_89_T_FS_19.png"
+      "FS 19": "img/Pöttinger_HIT_89_T_FS_19.webp"
     }
   },
   {
@@ -20480,11 +20480,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger Impress 125 FC Pro"
     ],
-    "image": "img/Pöttinger_IMPRESS_125FC_PRO_FS_22.png",
+    "image": "img/Pöttinger_IMPRESS_125FC_PRO_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/impress125FCPro/impress125FCPro.xml",
     "images": {
-      "FS 22": "img/Pöttinger_IMPRESS_125FC_PRO_FS_22.png",
-      "FS 19": "img/Pöttinger_IMPRESS_125FC_PRO_FS_19.png"
+      "FS 22": "img/Pöttinger_IMPRESS_125FC_PRO_FS_22.webp",
+      "FS 19": "img/Pöttinger_IMPRESS_125FC_PRO_FS_19.webp"
     }
   },
   {
@@ -20506,7 +20506,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_IMPRESS_125F_PRO_FS_22.png",
+    "image": "img/Pöttinger_IMPRESS_125F_PRO_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/impress125FPro/impress125FPro.xml",
     "mass": 4640,
     "fillTypes": [
@@ -20516,8 +20516,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_IMPRESS_125F_PRO_FS_22.png",
-      "FS 19": "img/Pöttinger_IMPRESS_125F_PRO_FS_19.png"
+      "FS 22": "img/Pöttinger_IMPRESS_125F_PRO_FS_22.webp",
+      "FS 19": "img/Pöttinger_IMPRESS_125F_PRO_FS_19.webp"
     }
   },
   {
@@ -20540,11 +20540,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger Aerosem 3002/Lion303"
     ],
-    "image": "img/Pöttinger_LION_303_FS_22.png",
+    "image": "img/Pöttinger_LION_303_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/lion303/lion303.xml",
     "images": {
-      "FS 22": "img/Pöttinger_LION_303_FS_22.png",
-      "FS 19": "img/Pöttinger_LION_303_FS_19.png"
+      "FS 22": "img/Pöttinger_LION_303_FS_22.webp",
+      "FS 19": "img/Pöttinger_LION_303_FS_19.webp"
     }
   },
   {
@@ -20567,11 +20567,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger NOVAALPIN 261"
     ],
-    "image": "img/Pöttinger_NOVAALPIN_261_FS_22.png",
+    "image": "img/Pöttinger_NOVAALPIN_261_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/novaAlpin261/novaAlpin261.xml",
     "images": {
-      "FS 22": "img/Pöttinger_NOVAALPIN_261_FS_22.png",
-      "FS 19": "img/Pöttinger_NOVAALPIN_261_FS_19.png"
+      "FS 22": "img/Pöttinger_NOVAALPIN_261_FS_22.webp",
+      "FS 19": "img/Pöttinger_NOVAALPIN_261_FS_19.webp"
     }
   },
   {
@@ -20592,10 +20592,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_NOVACAT_301_ALPHA_MOTION_FS_19.png",
+    "image": "img/Pöttinger_NOVACAT_301_ALPHA_MOTION_FS_19.webp",
     "notes": "Ścieżka: vehicles/poettinger/novaCat301/novaCat301.xml",
     "images": {
-      "FS 19": "img/Pöttinger_NOVACAT_301_ALPHA_MOTION_FS_19.png"
+      "FS 19": "img/Pöttinger_NOVACAT_301_ALPHA_MOTION_FS_19.webp"
     }
   },
   {
@@ -20616,10 +20616,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_NOVADISC_812_FS_19.png",
+    "image": "img/Pöttinger_NOVADISC_812_FS_19.webp",
     "notes": "Ścieżka: vehicles/poettinger/novaDisc812/novaDisc812.xml",
     "images": {
-      "FS 19": "img/Pöttinger_NOVADISC_812_FS_19.png"
+      "FS 19": "img/Pöttinger_NOVADISC_812_FS_19.webp"
     }
   },
   {
@@ -20642,16 +20642,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_SERVO_25_FS_25.png",
+    "image": "img/Pöttinger_SERVO_25_FS_25.webp",
     "notes": "Ścieżka: vehicles/poettinger/servo25/servo25.xml",
     "mass": 645,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_SERVO_25_FS_25.png",
-      "FS 19": "img/Pöttinger_SERVO_25_FS_19.png",
-      "FS 22": "img/Pöttinger_SERVO_25_FS_22.png"
+      "FS 25": "img/Pöttinger_SERVO_25_FS_25.webp",
+      "FS 19": "img/Pöttinger_SERVO_25_FS_19.webp",
+      "FS 22": "img/Pöttinger_SERVO_25_FS_22.webp"
     }
   },
   {
@@ -20674,11 +20674,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger SYNKRO 3020"
     ],
-    "image": "img/Pöttinger_SYNKRO_3020_FS_22.png",
+    "image": "img/Pöttinger_SYNKRO_3020_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/synkro3020/synkro3020.xml",
     "images": {
-      "FS 22": "img/Pöttinger_SYNKRO_3020_FS_22.png",
-      "FS 19": "img/Pöttinger_SYNKRO_3020_FS_19.png"
+      "FS 22": "img/Pöttinger_SYNKRO_3020_FS_22.webp",
+      "FS 19": "img/Pöttinger_SYNKRO_3020_FS_19.webp"
     }
   },
   {
@@ -20701,11 +20701,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Pöttinger Terradisc 3001"
     ],
-    "image": "img/Pöttinger_Terradisc_3001_FS_22.png",
+    "image": "img/Pöttinger_Terradisc_3001_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/terradisc3001/terradisc3001.xml",
     "images": {
-      "FS 22": "img/Pöttinger_Terradisc_3001_FS_22.png",
-      "FS 19": "img/Pöttinger_Terradisc_3001_FS_19.png"
+      "FS 22": "img/Pöttinger_Terradisc_3001_FS_22.webp",
+      "FS 19": "img/Pöttinger_Terradisc_3001_FS_19.webp"
     }
   },
   {
@@ -20727,15 +20727,15 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_TOP_342_FS_22.png",
+    "image": "img/Pöttinger_TOP_342_FS_22.webp",
     "notes": "Ścieżka: vehicles/poettinger/top342/top342.xml",
     "mass": 424,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_TOP_342_FS_22.png",
-      "FS 19": "img/Pöttinger_TOP_342_FS_19.png"
+      "FS 22": "img/Pöttinger_TOP_342_FS_22.webp",
+      "FS 19": "img/Pöttinger_TOP_342_FS_19.webp"
     }
   },
   {
@@ -20756,10 +20756,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Pöttinger_TOP_612C_FS_19.png",
+    "image": "img/Pöttinger_TOP_612C_FS_19.webp",
     "notes": "Ścieżka: vehicles/poettinger/top612C/top612C.xml",
     "images": {
-      "FS 19": "img/Pöttinger_TOP_612C_FS_19.png"
+      "FS 19": "img/Pöttinger_TOP_612C_FS_19.webp"
     }
   },
   {
@@ -20781,7 +20781,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Rigitrac_SKE_50_ELECTRIC_FS_22.png",
+    "image": "img/Rigitrac_SKE_50_ELECTRIC_FS_22.webp",
     "notes": "Ścieżka: vehicles/rigitrac/ske50/ske50.xml",
     "mass": 2405,
     "attacherTypes": [
@@ -20789,8 +20789,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Rigitrac_SKE_50_ELECTRIC_FS_22.png",
-      "FS 19": "img/Rigitrac_SKE_50_ELECTRIC_FS_19.png"
+      "FS 22": "img/Rigitrac_SKE_50_ELECTRIC_FS_22.webp",
+      "FS 19": "img/Rigitrac_SKE_50_ELECTRIC_FS_19.webp"
     }
   },
   {
@@ -20815,12 +20815,12 @@ const machines = [
       "FS 22: Rigitrac SKH 150",
       "FS 25: Rigitrac SKH 150"
     ],
-    "image": "img/Rigitrac_SKH_150_FS_25.png",
+    "image": "img/Rigitrac_SKH_150_FS_25.webp",
     "notes": "Ścieżka: vehicles/rigitrac/skh150/skh150.xml",
     "images": {
-      "FS 25": "img/Rigitrac_SKH_150_FS_25.png",
-      "FS 19": "img/Rigitrac_SKH_150_FS_19.png",
-      "FS 22": "img/Rigitrac_SKH_150_FS_22.png"
+      "FS 25": "img/Rigitrac_SKH_150_FS_25.webp",
+      "FS 19": "img/Rigitrac_SKH_150_FS_19.webp",
+      "FS 22": "img/Rigitrac_SKH_150_FS_22.webp"
     }
   },
   {
@@ -20843,11 +20843,11 @@ const machines = [
       "FS 19: Alpine",
       "FS 22: Rigitrac SKH 75"
     ],
-    "image": "img/Rigitrac_SKH_75_FS_22.png",
+    "image": "img/Rigitrac_SKH_75_FS_22.webp",
     "notes": "Ścieżka: vehicles/rigitrac/skh75/skh75.xml",
     "images": {
-      "FS 22": "img/Rigitrac_SKH_75_FS_22.png",
-      "FS 19": "img/Rigitrac_SKH_75_FS_19.png"
+      "FS 22": "img/Rigitrac_SKH_75_FS_22.webp",
+      "FS 19": "img/Rigitrac_SKH_75_FS_19.webp"
     }
   },
   {
@@ -20869,15 +20869,15 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/Sepp_Knüsel_F_240_FS_22.png",
+    "image": "img/Sepp_Knüsel_F_240_FS_22.webp",
     "notes": "Ścieżka: vehicles/seppKnusel/f240/f240.xml",
     "mass": 640,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Sepp_Knüsel_F_240_FS_22.png",
-      "FS 19": "img/Sepp_Knüsel_F_240_FS_19.png"
+      "FS 22": "img/Sepp_Knüsel_F_240_FS_22.webp",
+      "FS 19": "img/Sepp_Knüsel_F_240_FS_19.webp"
     }
   },
   {
@@ -20900,16 +20900,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/SIP_Air_300_F_Alp_FS_25.png",
+    "image": "img/SIP_Air_300_F_Alp_FS_25.webp",
     "notes": "Ścieżka: vehicles/sip/air300FAlp/air300FAlp.xml",
     "mass": 850,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/SIP_Air_300_F_Alp_FS_25.png",
-      "FS 19": "img/SIP_Air_300_F_Alp_FS_19.png",
-      "FS 22": "img/SIP_Air_300_F_Alp_FS_22.png"
+      "FS 25": "img/SIP_Air_300_F_Alp_FS_25.webp",
+      "FS 19": "img/SIP_Air_300_F_Alp_FS_19.webp",
+      "FS 22": "img/SIP_Air_300_F_Alp_FS_22.webp"
     }
   },
   {
@@ -20932,16 +20932,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Alpine"
     ],
-    "image": "img/SIP_Favorit_254_FS_25.png",
+    "image": "img/SIP_Favorit_254_FS_25.webp",
     "notes": "Ścieżka: vehicles/sip/favorit254/favorit254.xml",
     "mass": 290,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/SIP_Favorit_254_FS_25.png",
-      "FS 19": "img/SIP_Favorit_254_FS_19.png",
-      "FS 22": "img/SIP_Favorit_254_FS_22.png"
+      "FS 25": "img/SIP_Favorit_254_FS_25.webp",
+      "FS 19": "img/SIP_Favorit_254_FS_19.webp",
+      "FS 22": "img/SIP_Favorit_254_FS_22.webp"
     }
   },
   {
@@ -20969,12 +20969,12 @@ const machines = [
       "FS 22: Lindner Unitrac Pack",
       "FS 25: Lindner Unitrac Pack"
     ],
-    "image": "img/Stöckl_Mistral_3400_SR_FS_25.png",
+    "image": "img/Stöckl_Mistral_3400_SR_FS_25.webp",
     "notes": "Ścieżka: vehicles/stoeckl/mistral3400SR/mistral3400SR.xml",
     "images": {
-      "FS 25": "img/Stöckl_Mistral_3400_SR_FS_25.png",
-      "FS 19": "img/Stöckl_Mistral_3400_SR_FS_19.png",
-      "FS 22": "img/Stöckl_Mistral_3400_SR_FS_22.png"
+      "FS 25": "img/Stöckl_Mistral_3400_SR_FS_25.webp",
+      "FS 19": "img/Stöckl_Mistral_3400_SR_FS_19.webp",
+      "FS 22": "img/Stöckl_Mistral_3400_SR_FS_22.webp"
     }
   },
   {
@@ -21000,11 +21000,11 @@ const machines = [
       "FS 19: Anderson",
       "FS 22: Anderson Group A700"
     ],
-    "image": "img/Anderson_Group_A700_FS_22.png",
+    "image": "img/Anderson_Group_A700_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/A700/A700.xml",
     "images": {
-      "FS 22": "img/Anderson_Group_A700_FS_22.png",
-      "FS 19": "img/Anderson_Group_A700_FS_19.png"
+      "FS 22": "img/Anderson_Group_A700_FS_22.webp",
+      "FS 19": "img/Anderson_Group_A700_FS_19.webp"
     }
   },
   {
@@ -21030,11 +21030,11 @@ const machines = [
       "FS 19: Anderson",
       "FS 22: Anderson Group A950"
     ],
-    "image": "img/Anderson_Group_A950_FS_22.png",
+    "image": "img/Anderson_Group_A950_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/A950/A950.xml",
     "images": {
-      "FS 22": "img/Anderson_Group_A950_FS_22.png",
-      "FS 19": "img/Anderson_Group_A950_FS_19.png"
+      "FS 22": "img/Anderson_Group_A950_FS_22.webp",
+      "FS 19": "img/Anderson_Group_A950_FS_19.webp"
     }
   },
   {
@@ -21057,16 +21057,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_Bumper_FS_25.png",
+    "image": "img/Anderson_Group_Bumper_FS_25.webp",
     "notes": "Ścieżka: andersonGroup/bioBalerWB55/bioBalerFrontTool.xml",
     "mass": 650,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Anderson_Group_Bumper_FS_25.png",
-      "FS 19": "img/Anderson_Group_Bumper_FS_19.png",
-      "FS 22": "img/Anderson_Group_Bumper_FS_22.png"
+      "FS 25": "img/Anderson_Group_Bumper_FS_25.webp",
+      "FS 19": "img/Anderson_Group_Bumper_FS_19.webp",
+      "FS 22": "img/Anderson_Group_Bumper_FS_22.webp"
     }
   },
   {
@@ -21089,7 +21089,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_BioBaler_WB-55_FS_25.png",
+    "image": "img/Anderson_Group_BioBaler_WB-55_FS_25.webp",
     "notes": "Ścieżka: andersonGroup/bioBalerWB55/bioBalerWB55.xml",
     "mass": 6560,
     "fillTypes": [
@@ -21100,9 +21100,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Anderson_Group_BioBaler_WB-55_FS_25.png",
-      "FS 19": "img/Anderson_Group_BioBaler_WB-55_FS_19.png",
-      "FS 22": "img/Anderson_Group_BioBaler_WB-55_FS_22.png"
+      "FS 25": "img/Anderson_Group_BioBaler_WB-55_FS_25.webp",
+      "FS 19": "img/Anderson_Group_BioBaler_WB-55_FS_19.webp",
+      "FS 22": "img/Anderson_Group_BioBaler_WB-55_FS_22.webp"
     }
   },
   {
@@ -21125,7 +21125,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_25.png",
+    "image": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_25.webp",
     "notes": "Ścieżka: andersonGroup/hybridX/hybridX.xml",
     "mass": 2350,
     "fillTypes": [
@@ -21136,9 +21136,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_25.png",
-      "FS 19": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_19.png",
-      "FS 22": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_22.png"
+      "FS 25": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_25.webp",
+      "FS 19": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_19.webp",
+      "FS 22": "img/Anderson_Group_HYBRID_X_XTRACTOR_FS_22.webp"
     }
   },
   {
@@ -21160,7 +21160,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_IFX720_XTRACTOR_FS_22.png",
+    "image": "img/Anderson_Group_IFX720_XTRACTOR_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/ifx660/ifx660.xml",
     "mass": 2020,
     "fillTypes": [
@@ -21170,8 +21170,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Anderson_Group_IFX720_XTRACTOR_FS_22.png",
-      "FS 19": "img/Anderson_Group_IFX720_XTRACTOR_FS_19.png"
+      "FS 22": "img/Anderson_Group_IFX720_XTRACTOR_FS_22.webp",
+      "FS 19": "img/Anderson_Group_IFX720_XTRACTOR_FS_19.webp"
     }
   },
   {
@@ -21193,15 +21193,15 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_M160_FS_22.png",
+    "image": "img/Anderson_Group_M160_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/M160/M160.xml",
     "mass": 5130,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Anderson_Group_M160_FS_22.png",
-      "FS 19": "img/Anderson_Group_M160_FS_19.png"
+      "FS 22": "img/Anderson_Group_M160_FS_22.webp",
+      "FS 19": "img/Anderson_Group_M160_FS_19.webp"
     }
   },
   {
@@ -21223,7 +21223,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_PRO-CHOP_150_FS_22.png",
+    "image": "img/Anderson_Group_PRO-CHOP_150_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/proChop150/proChop150.xml",
     "mass": 2820,
     "fillTypes": [
@@ -21233,8 +21233,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Anderson_Group_PRO-CHOP_150_FS_22.png",
-      "FS 19": "img/Anderson_Group_PRO-CHOP_150_FS_19.png"
+      "FS 22": "img/Anderson_Group_PRO-CHOP_150_FS_22.webp",
+      "FS 19": "img/Anderson_Group_PRO-CHOP_150_FS_19.webp"
     }
   },
   {
@@ -21255,10 +21255,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_RB580_FS_19.png",
+    "image": "img/Anderson_Group_RB580_FS_19.webp",
     "notes": "Ścieżka: andersonGroup/RB580/RB580.xml",
     "images": {
-      "FS 19": "img/Anderson_Group_RB580_FS_19.png"
+      "FS 19": "img/Anderson_Group_RB580_FS_19.webp"
     }
   },
   {
@@ -21281,7 +21281,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_RBM2000_FS_25.png",
+    "image": "img/Anderson_Group_RBM2000_FS_25.webp",
     "notes": "Ścieżka: andersonGroup/RBM2000/RBM2000.xml",
     "mass": 6250,
     "fillTypes": [
@@ -21291,9 +21291,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Anderson_Group_RBM2000_FS_25.png",
-      "FS 19": "img/Anderson_Group_RBM2000_FS_19.png",
-      "FS 22": "img/Anderson_Group_RBM2000_FS_22.png"
+      "FS 25": "img/Anderson_Group_RBM2000_FS_25.webp",
+      "FS 19": "img/Anderson_Group_RBM2000_FS_19.webp",
+      "FS 22": "img/Anderson_Group_RBM2000_FS_22.webp"
     }
   },
   {
@@ -21314,10 +21314,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Anderson"
     ],
-    "image": "img/Anderson_Group_RBMPRO_2000_FS_19.png",
+    "image": "img/Anderson_Group_RBMPRO_2000_FS_19.webp",
     "notes": "Ścieżka: andersonGroup/RBM2000Pro/RBM2000Pro.xml",
     "images": {
-      "FS 19": "img/Anderson_Group_RBMPRO_2000_FS_19.png"
+      "FS 19": "img/Anderson_Group_RBMPRO_2000_FS_19.webp"
     }
   },
   {
@@ -21340,11 +21340,11 @@ const machines = [
       "FS 19: Anderson",
       "FS 22: Anderson Group StackPro 7200"
     ],
-    "image": "img/Anderson_Group_STACKPRO7200_FS_22.png",
+    "image": "img/Anderson_Group_STACKPRO7200_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/stackPro7200/stackPro7200.xml",
     "images": {
-      "FS 22": "img/Anderson_Group_STACKPRO7200_FS_22.png",
-      "FS 19": "img/Anderson_Group_STACKPRO7200_FS_19.png"
+      "FS 22": "img/Anderson_Group_STACKPRO7200_FS_22.webp",
+      "FS 19": "img/Anderson_Group_STACKPRO7200_FS_19.webp"
     }
   },
   {
@@ -21367,11 +21367,11 @@ const machines = [
       "FS 19: Anderson",
       "FS 22: Anderson Group TSR 3450"
     ],
-    "image": "img/Anderson_Group_TSR3450_FS_22.png",
+    "image": "img/Anderson_Group_TSR3450_FS_22.webp",
     "notes": "Ścieżka: andersonGroup/tsr3450/tsr3450.xml",
     "images": {
-      "FS 22": "img/Anderson_Group_TSR3450_FS_22.png",
-      "FS 19": "img/Anderson_Group_TSR3450_FS_19.png"
+      "FS 22": "img/Anderson_Group_TSR3450_FS_22.webp",
+      "FS 19": "img/Anderson_Group_TSR3450_FS_19.webp"
     }
   },
   {
@@ -21394,11 +21394,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault FMS CD872-8"
     ],
-    "image": "img/Bourgault_FMS_CD872-8_FS_22.png",
+    "image": "img/Bourgault_FMS_CD872-8_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/cd872/cd872.xml",
     "images": {
-      "FS 22": "img/Bourgault_FMS_CD872-8_FS_22.png",
-      "FS 19": "img/Bourgault_FMS_CD872-8_FS_19.png"
+      "FS 22": "img/Bourgault_FMS_CD872-8_FS_22.webp",
+      "FS 19": "img/Bourgault_FMS_CD872-8_FS_19.webp"
     }
   },
   {
@@ -21421,11 +21421,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault 3320-76 Paralink Hoe Drill + 7950 Air Cart"
     ],
-    "image": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_22.png",
+    "image": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/series3320/series3320.xml",
     "images": {
-      "FS 22": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_22.png",
-      "FS 19": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_19.png"
+      "FS 22": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_22.webp",
+      "FS 19": "img/Bourgault_3320-76_Paralink_Hoe_Drill_FS_19.webp"
     }
   },
   {
@@ -21448,11 +21448,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault 3420-100 Paralink Hoe Drill + 71300 Air Cart"
     ],
-    "image": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_22.png",
+    "image": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/series3420/series3420.xml",
     "images": {
-      "FS 22": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_22.png",
-      "FS 19": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_19.png"
+      "FS 22": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_22.webp",
+      "FS 19": "img/Bourgault_3420-100_Paralink_Hoe_Drill_FS_19.webp"
     }
   },
   {
@@ -21475,11 +21475,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault 3420-100 Paralink Hoe Drill + 71300 Air Cart"
     ],
-    "image": "img/Bourgault_71300_Air_Cart_FS_22.png",
+    "image": "img/Bourgault_71300_Air_Cart_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/series71300/series71300.xml",
     "images": {
-      "FS 22": "img/Bourgault_71300_Air_Cart_FS_22.png",
-      "FS 19": "img/Bourgault_71300_Air_Cart_FS_19.png"
+      "FS 22": "img/Bourgault_71300_Air_Cart_FS_22.webp",
+      "FS 19": "img/Bourgault_71300_Air_Cart_FS_19.webp"
     }
   },
   {
@@ -21502,11 +21502,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault 3320-76 Paralink Hoe Drill + 7950 Air Cart"
     ],
-    "image": "img/Bourgault_7950_Air_Cart_FS_22.png",
+    "image": "img/Bourgault_7950_Air_Cart_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/series7950b/series7950b.xml",
     "images": {
-      "FS 22": "img/Bourgault_7950_Air_Cart_FS_22.png",
-      "FS 19": "img/Bourgault_7950_Air_Cart_FS_19.png"
+      "FS 22": "img/Bourgault_7950_Air_Cart_FS_22.webp",
+      "FS 19": "img/Bourgault_7950_Air_Cart_FS_19.webp"
     }
   },
   {
@@ -21527,10 +21527,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Bourgault"
     ],
-    "image": "img/Bourgault_SPS360-50_FS_19.png",
+    "image": "img/Bourgault_SPS360-50_FS_19.webp",
     "notes": "Ścieżka: vehicles/bourgault/sps360_50/sps360_50.xml",
     "images": {
-      "FS 19": "img/Bourgault_SPS360-50_FS_19.png"
+      "FS 19": "img/Bourgault_SPS360-50_FS_19.webp"
     }
   },
   {
@@ -21553,11 +21553,11 @@ const machines = [
       "FS 19: Bourgault",
       "FS 22: Bourgault XR770 Harrow"
     ],
-    "image": "img/Bourgault_XR770_Harrow_FS_22.png",
+    "image": "img/Bourgault_XR770_Harrow_FS_22.webp",
     "notes": "Ścieżka: vehicles/bourgault/xr770/xr770.xml",
     "images": {
-      "FS 22": "img/Bourgault_XR770_Harrow_FS_22.png",
-      "FS 19": "img/Bourgault_XR770_Harrow_FS_19.png"
+      "FS 22": "img/Bourgault_XR770_Harrow_FS_22.webp",
+      "FS 19": "img/Bourgault_XR770_Harrow_FS_19.webp"
     }
   },
   {
@@ -21580,7 +21580,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Bourgault"
     ],
-    "image": "img/John_Deere_9RX_Series_FS_25.png",
+    "image": "img/John_Deere_9RX_Series_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series9RX/series9RX.xml",
     "mass": 19460,
     "attacherTypes": [
@@ -21588,9 +21588,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_9RX_Series_FS_25.png",
-      "FS 19": "img/John_Deere_9RX_Series_FS_19.png",
-      "FS 22": "img/John_Deere_9RX_Series_FS_22.png"
+      "FS 25": "img/John_Deere_9RX_Series_FS_25.webp",
+      "FS 19": "img/John_Deere_9RX_Series_FS_19.webp",
+      "FS 22": "img/John_Deere_9RX_Series_FS_22.webp"
     }
   },
   {
@@ -21611,10 +21611,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_ARION_460-410_FS_19.png",
+    "image": "img/Claas_ARION_460-410_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/arion400/arion400.xml",
     "images": {
-      "FS 19": "img/Claas_ARION_460-410_FS_19.png"
+      "FS 19": "img/Claas_ARION_460-410_FS_19.webp"
     }
   },
   {
@@ -21638,7 +21638,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS Arion 600"
     ],
-    "image": "img/Claas_ARION_660-610_FS_25.png",
+    "image": "img/Claas_ARION_660-610_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/arion600/arion600.xml",
     "mass": 6570,
     "attacherTypes": [
@@ -21647,9 +21647,9 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Claas_ARION_660-610_FS_25.png",
-      "FS 19": "img/Claas_ARION_660-610_FS_19.png",
-      "FS 22": "img/Claas_ARION_660-610_FS_22.png"
+      "FS 25": "img/Claas_ARION_660-610_FS_25.webp",
+      "FS 19": "img/Claas_ARION_660-610_FS_19.webp",
+      "FS 22": "img/Claas_ARION_660-610_FS_22.webp"
     }
   },
   {
@@ -21673,7 +21673,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS AXION 870-800"
     ],
-    "image": "img/Claas_AXION_870-800_FS_25.png",
+    "image": "img/Claas_AXION_870-800_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/axion800/axion800.xml",
     "mass": 7510,
     "attacherTypes": [
@@ -21681,9 +21681,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Claas_AXION_870-800_FS_25.png",
-      "FS 19": "img/Claas_AXION_870-800_FS_19.png",
-      "FS 22": "img/Claas_AXION_870-800_FS_22.png"
+      "FS 25": "img/Claas_AXION_870-800_FS_25.webp",
+      "FS 19": "img/Claas_AXION_870-800_FS_19.webp",
+      "FS 22": "img/Claas_AXION_870-800_FS_22.webp"
     }
   },
   {
@@ -21707,7 +21707,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS AXION 960-920"
     ],
-    "image": "img/Claas_AXION_960-920_FS_25.png",
+    "image": "img/Claas_AXION_960-920_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/axion900/axion900.xml",
     "mass": 12000,
     "attacherTypes": [
@@ -21715,9 +21715,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Claas_AXION_960-920_FS_25.png",
-      "FS 19": "img/Claas_AXION_960-920_FS_19.png",
-      "FS 22": "img/Claas_AXION_960-920_FS_22.png"
+      "FS 25": "img/Claas_AXION_960-920_FS_25.webp",
+      "FS 19": "img/Claas_AXION_960-920_FS_19.webp",
+      "FS 22": "img/Claas_AXION_960-920_FS_22.webp"
     }
   },
   {
@@ -21740,11 +21740,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas CARGOS 750/760"
     ],
-    "image": "img/Claas_CARGOS_750_FS_22.png",
+    "image": "img/Claas_CARGOS_750_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/cargos/cargos750.xml",
     "images": {
-      "FS 22": "img/Claas_CARGOS_750_FS_22.png",
-      "FS 19": "img/Claas_CARGOS_750_FS_19.png"
+      "FS 22": "img/Claas_CARGOS_750_FS_22.webp",
+      "FS 19": "img/Claas_CARGOS_750_FS_19.webp"
     }
   },
   {
@@ -21767,11 +21767,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas CARGOS 750/760"
     ],
-    "image": "img/Claas_CARGOS_760_FS_22.png",
+    "image": "img/Claas_CARGOS_760_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/cargos/cargos760.xml",
     "images": {
-      "FS 22": "img/Claas_CARGOS_760_FS_22.png",
-      "FS 19": "img/Claas_CARGOS_760_FS_19.png"
+      "FS 22": "img/Claas_CARGOS_760_FS_22.webp",
+      "FS 19": "img/Claas_CARGOS_760_FS_19.webp"
     }
   },
   {
@@ -21793,7 +21793,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_CARGOS_9500_FS_22.png",
+    "image": "img/Claas_CARGOS_9500_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/cargos9500/cargos9500.xml",
     "mass": 12000,
     "fillTypes": [
@@ -21804,8 +21804,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Claas_CARGOS_9500_FS_22.png",
-      "FS 19": "img/Claas_CARGOS_9500_FS_19.png"
+      "FS 22": "img/Claas_CARGOS_9500_FS_22.webp",
+      "FS 19": "img/Claas_CARGOS_9500_FS_19.webp"
     }
   },
   {
@@ -21826,10 +21826,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_CONVIO_1230_FS_19.png",
+    "image": "img/Claas_CONVIO_1230_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/convio1230/convio1230.xml",
     "images": {
-      "FS 19": "img/Claas_CONVIO_1230_FS_19.png"
+      "FS 19": "img/Claas_CONVIO_1230_FS_19.webp"
     }
   },
   {
@@ -21850,10 +21850,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_CONVIO_1230_Trailer_FS_19.png",
+    "image": "img/Claas_CONVIO_1230_Trailer_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/convio1230Trailer/convio1230Trailer.xml",
     "images": {
-      "FS 19": "img/Claas_CONVIO_1230_Trailer_FS_19.png"
+      "FS 19": "img/Claas_CONVIO_1230_Trailer_FS_19.webp"
     }
   },
   {
@@ -21875,7 +21875,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_CORIO_1275_C_FS_22.png",
+    "image": "img/Claas_CORIO_1275_C_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/corio1275C/corio1275C.xml | Ścieżka: data/vehicles/claas/corio1275CTrailer/corio1275CTrailer.xml",
     "mass": 3800,
     "fillTypes": [
@@ -21885,8 +21885,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Claas_CORIO_1275_C_FS_22.png",
-      "FS 19": "img/Claas_CORIO_1275_C_FS_19.png"
+      "FS 22": "img/Claas_CORIO_1275_C_FS_22.webp",
+      "FS 19": "img/Claas_CORIO_1275_C_FS_19.webp"
     }
   },
   {
@@ -21907,10 +21907,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_CORIO_1275_C_Trailer_FS_19.png",
+    "image": "img/Claas_CORIO_1275_C_Trailer_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/corio1275CTrailer/corio1275CTrailer.xml",
     "images": {
-      "FS 19": "img/Claas_CORIO_1275_C_Trailer_FS_19.png"
+      "FS 19": "img/Claas_CORIO_1275_C_Trailer_FS_19.webp"
     }
   },
   {
@@ -21934,7 +21934,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS TRION 750-720 Pack"
     ],
-    "image": "img/Claas_CORIO_875_FC_FS_25.png",
+    "image": "img/Claas_CORIO_875_FC_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/corio875FC/corio875FC.xml",
     "mass": 3030,
     "fillTypes": [
@@ -21944,9 +21944,9 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Claas_CORIO_875_FC_FS_25.png",
-      "FS 19": "img/Claas_CORIO_875_FC_FS_19.png",
-      "FS 22": "img/Claas_CORIO_875_FC_FS_22.png"
+      "FS 25": "img/Claas_CORIO_875_FC_FS_25.webp",
+      "FS 19": "img/Claas_CORIO_875_FC_FS_19.webp",
+      "FS 22": "img/Claas_CORIO_875_FC_FS_22.webp"
     }
   },
   {
@@ -21969,7 +21969,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_DIRECT_DISC_500_FS_25.png",
+    "image": "img/Claas_DIRECT_DISC_500_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/directDisc500/directDisc500.xml | Ścieżka: data/vehicles/claas/directDisc500Trailer/directDisc500Trailer.xml",
     "mass": 2830,
     "fillTypes": [
@@ -21979,9 +21979,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Claas_DIRECT_DISC_500_FS_25.png",
-      "FS 19": "img/Claas_DIRECT_DISC_500_FS_19.png",
-      "FS 22": "img/Claas_DIRECT_DISC_500_FS_22.png"
+      "FS 25": "img/Claas_DIRECT_DISC_500_FS_25.webp",
+      "FS 19": "img/Claas_DIRECT_DISC_500_FS_19.webp",
+      "FS 22": "img/Claas_DIRECT_DISC_500_FS_22.webp"
     }
   },
   {
@@ -22002,10 +22002,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_DIRECT_DISC_500_Trailer_FS_19.png",
+    "image": "img/Claas_DIRECT_DISC_500_Trailer_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/directDisc500Trailer/directDisc500Trailer.xml",
     "images": {
-      "FS 19": "img/Claas_DIRECT_DISC_500_Trailer_FS_19.png"
+      "FS 19": "img/Claas_DIRECT_DISC_500_Trailer_FS_19.webp"
     }
   },
   {
@@ -22028,11 +22028,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas DISCO Pack"
     ],
-    "image": "img/Claas_DISCO_1100_C_FS_22.png",
+    "image": "img/Claas_DISCO_1100_C_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/disco1100C/disco1100C.xml",
     "images": {
-      "FS 22": "img/Claas_DISCO_1100_C_FS_22.png",
-      "FS 19": "img/Claas_DISCO_1100_C_FS_19.png"
+      "FS 22": "img/Claas_DISCO_1100_C_FS_22.webp",
+      "FS 19": "img/Claas_DISCO_1100_C_FS_19.webp"
     }
   },
   {
@@ -22055,11 +22055,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas DISCO Pack"
     ],
-    "image": "img/Claas_DISCO_3600_FC_FS_22.png",
+    "image": "img/Claas_DISCO_3600_FC_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/disco3600FC/disco3600FC.xml",
     "images": {
-      "FS 22": "img/Claas_DISCO_3600_FC_FS_22.png",
-      "FS 19": "img/Claas_DISCO_3600_FC_FS_19.png"
+      "FS 22": "img/Claas_DISCO_3600_FC_FS_22.webp",
+      "FS 19": "img/Claas_DISCO_3600_FC_FS_19.webp"
     }
   },
   {
@@ -22083,10 +22083,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_FL_120_C_FS_19.png",
+    "image": "img/Claas_FL_120_C_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/frontLoader/frontLoader120C.xml",
     "images": {
-      "FS 19": "img/Claas_FL_120_C_FS_19.png"
+      "FS 19": "img/Claas_FL_120_C_FS_19.webp"
     }
   },
   {
@@ -22112,7 +22112,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_FL_140_FS_25.png",
+    "image": "img/Claas_FL_140_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/frontLoader/frontLoader140.xml",
     "mass": 630,
     "attacherTypes": [
@@ -22120,9 +22120,9 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Claas_FL_140_FS_25.png",
-      "FS 19": "img/Claas_FL_140_FS_19.png",
-      "FS 22": "img/Claas_FL_140_FS_22.png"
+      "FS 25": "img/Claas_FL_140_FS_25.webp",
+      "FS 19": "img/Claas_FL_140_FS_19.webp",
+      "FS 22": "img/Claas_FL_140_FS_22.webp"
     }
   },
   {
@@ -22144,7 +22144,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_22.png",
+    "image": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/jaguar960TT/jaguar960TT.xml",
     "mass": 11840,
     "fillTypes": [
@@ -22157,8 +22157,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_22.png",
-      "FS 19": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_19.png"
+      "FS 22": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_22.webp",
+      "FS 19": "img/Claas_JAGUAR_960_TERRA_TRAC_FS_19.webp"
     }
   },
   {
@@ -22181,11 +22181,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: CLAAS JAGUAR 980-930"
     ],
-    "image": "img/Claas_JAGUAR_980-930_FS_22.png",
+    "image": "img/Claas_JAGUAR_980-930_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/jaguar980/jaguar980.xml",
     "images": {
-      "FS 22": "img/Claas_JAGUAR_980-930_FS_22.png",
-      "FS 19": "img/Claas_JAGUAR_980-930_FS_19.png"
+      "FS 22": "img/Claas_JAGUAR_980-930_FS_22.webp",
+      "FS 19": "img/Claas_JAGUAR_980-930_FS_19.webp"
     }
   },
   {
@@ -22207,7 +22207,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_LEXION_8900_FS_22.png",
+    "image": "img/Claas_LEXION_8900_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/lexion8000/lexion8000.xml",
     "mass": 17900,
     "fillTypes": [
@@ -22218,8 +22218,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Claas_LEXION_8900_FS_22.png",
-      "FS 19": "img/Claas_LEXION_8900_FS_19.png"
+      "FS 22": "img/Claas_LEXION_8900_FS_22.webp",
+      "FS 19": "img/Claas_LEXION_8900_FS_19.webp"
     }
   },
   {
@@ -22241,7 +22241,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_ORBIS_750_FS_22.png",
+    "image": "img/Claas_ORBIS_750_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/orbis750/orbis750.xml",
     "mass": 3270,
     "fillTypes": [
@@ -22251,8 +22251,8 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 22": "img/Claas_ORBIS_750_FS_22.png",
-      "FS 19": "img/Claas_ORBIS_750_FS_19.png"
+      "FS 22": "img/Claas_ORBIS_750_FS_22.webp",
+      "FS 19": "img/Claas_ORBIS_750_FS_19.webp"
     }
   },
   {
@@ -22275,7 +22275,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_ORBIS_900_FS_25.png",
+    "image": "img/Claas_ORBIS_900_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/orbis900/orbis900.xml",
     "mass": 3973,
     "fillTypes": [
@@ -22285,9 +22285,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Claas_ORBIS_900_FS_25.png",
-      "FS 19": "img/Claas_ORBIS_900_FS_19.png",
-      "FS 22": "img/Claas_ORBIS_900_FS_22.png"
+      "FS 25": "img/Claas_ORBIS_900_FS_25.webp",
+      "FS 19": "img/Claas_ORBIS_900_FS_19.webp",
+      "FS 22": "img/Claas_ORBIS_900_FS_22.webp"
     }
   },
   {
@@ -22310,7 +22310,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_PICK_UP_300_FS_25.png",
+    "image": "img/Claas_PICK_UP_300_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/pickUp300/pickUp300.xml",
     "mass": 1370,
     "fillTypes": [
@@ -22320,9 +22320,9 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Claas_PICK_UP_300_FS_25.png",
-      "FS 19": "img/Claas_PICK_UP_300_FS_19.png",
-      "FS 22": "img/Claas_PICK_UP_300_FS_22.png"
+      "FS 25": "img/Claas_PICK_UP_300_FS_25.webp",
+      "FS 19": "img/Claas_PICK_UP_300_FS_19.webp",
+      "FS 22": "img/Claas_PICK_UP_300_FS_22.webp"
     }
   },
   {
@@ -22345,7 +22345,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_QUADRANT_5300_FC_FS_25.png",
+    "image": "img/Claas_QUADRANT_5300_FC_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/quadrant5300/quadrant5300.xml",
     "mass": 11450,
     "fillTypes": [
@@ -22355,9 +22355,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Claas_QUADRANT_5300_FC_FS_25.png",
-      "FS 19": "img/Claas_QUADRANT_5300_FC_FS_19.png",
-      "FS 22": "img/Claas_QUADRANT_5300_FC_FS_22.png"
+      "FS 25": "img/Claas_QUADRANT_5300_FC_FS_25.webp",
+      "FS 19": "img/Claas_QUADRANT_5300_FC_FS_19.webp",
+      "FS 22": "img/Claas_QUADRANT_5300_FC_FS_22.webp"
     }
   },
   {
@@ -22381,7 +22381,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS ROLLANT 455 UNIWRAP"
     ],
-    "image": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_25.png",
+    "image": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/rollant455Uniwrap/rollant455Uniwrap.xml",
     "mass": 5100,
     "fillTypes": [
@@ -22391,9 +22391,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_25.png",
-      "FS 19": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_19.png",
-      "FS 22": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_22.png"
+      "FS 25": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_25.webp",
+      "FS 19": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_19.webp",
+      "FS 22": "img/Claas_ROLLANT_455_RC_UNIWRAP_FS_22.webp"
     }
   },
   {
@@ -22417,7 +22417,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS SCORPION 1033"
     ],
-    "image": "img/Claas_SCORPION_1033_FS_25.png",
+    "image": "img/Claas_SCORPION_1033_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/scorpion1033/scorpion1033.xml",
     "mass": 7620,
     "attacherTypes": [
@@ -22425,9 +22425,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_SCORPION_1033_FS_25.png",
-      "FS 19": "img/Claas_SCORPION_1033_FS_19.png",
-      "FS 22": "img/Claas_SCORPION_1033_FS_22.png"
+      "FS 25": "img/Claas_SCORPION_1033_FS_25.webp",
+      "FS 19": "img/Claas_SCORPION_1033_FS_19.webp",
+      "FS 22": "img/Claas_SCORPION_1033_FS_22.webp"
     }
   },
   {
@@ -22451,7 +22451,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS TORION 1914"
     ],
-    "image": "img/Claas_TORION_1914_FS_25.png",
+    "image": "img/Claas_TORION_1914_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/torion1914/torion1914.xml",
     "mass": 18320,
     "attacherTypes": [
@@ -22459,9 +22459,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_TORION_1914_FS_25.png",
-      "FS 19": "img/Claas_TORION_1914_FS_19.png",
-      "FS 22": "img/Claas_TORION_1914_FS_22.png"
+      "FS 25": "img/Claas_TORION_1914_FS_25.webp",
+      "FS 19": "img/Claas_TORION_1914_FS_19.webp",
+      "FS 22": "img/Claas_TORION_1914_FS_22.webp"
     }
   },
   {
@@ -22486,7 +22486,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_TORION_639_FS_22.png",
+    "image": "img/Claas_TORION_639_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/torion639/torion639.xml",
     "mass": 5270,
     "attacherTypes": [
@@ -22494,8 +22494,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Claas_TORION_639_FS_22.png",
-      "FS 19": "img/Claas_TORION_639_FS_19.png"
+      "FS 22": "img/Claas_TORION_639_FS_22.webp",
+      "FS 19": "img/Claas_TORION_639_FS_19.webp"
     }
   },
   {
@@ -22519,7 +22519,7 @@ const machines = [
       "FS 19: CLAAS",
       "FS 25: CLAAS TORION 956 SINUS"
     ],
-    "image": "img/Claas_TORION_956_SINUS_FS_25.png",
+    "image": "img/Claas_TORION_956_SINUS_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/torion956Sinus/torion956Sinus.xml",
     "mass": 8380,
     "attacherTypes": [
@@ -22527,9 +22527,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_TORION_956_SINUS_FS_25.png",
-      "FS 19": "img/Claas_TORION_956_SINUS_FS_19.png",
-      "FS 22": "img/Claas_TORION_956_SINUS_FS_22.png"
+      "FS 25": "img/Claas_TORION_956_SINUS_FS_25.webp",
+      "FS 19": "img/Claas_TORION_956_SINUS_FS_19.webp",
+      "FS 22": "img/Claas_TORION_956_SINUS_FS_22.webp"
     }
   },
   {
@@ -22552,11 +22552,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas TUCANO 580"
     ],
-    "image": "img/Claas_TUCANO_580_FS_22.png",
+    "image": "img/Claas_TUCANO_580_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/tucano580/tucano580.xml",
     "images": {
-      "FS 22": "img/Claas_TUCANO_580_FS_22.png",
-      "FS 19": "img/Claas_TUCANO_580_FS_19.png"
+      "FS 22": "img/Claas_TUCANO_580_FS_22.webp",
+      "FS 19": "img/Claas_TUCANO_580_FS_19.webp"
     }
   },
   {
@@ -22579,11 +22579,11 @@ const machines = [
       "FS 19: CLAAS",
       "FS 22: Claas TUCANO 580"
     ],
-    "image": "img/Claas_VARIO_770_FS_22.png",
+    "image": "img/Claas_VARIO_770_FS_22.webp",
     "notes": "Ścieżka: vehicles/claas/vario770/vario770.xml | ZIP: FS22_claasTucano580.zip -> vario770Trailer/vario770Trailer.xml",
     "images": {
-      "FS 22": "img/Claas_VARIO_770_FS_22.png",
-      "FS 19": "img/Claas_VARIO_770_FS_19.png"
+      "FS 22": "img/Claas_VARIO_770_FS_22.webp",
+      "FS 19": "img/Claas_VARIO_770_FS_19.webp"
     }
   },
   {
@@ -22604,10 +22604,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_VARIO_770_Trailer_FS_19.png",
+    "image": "img/Claas_VARIO_770_Trailer_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/vario770Trailer/vario770Trailer.xml",
     "images": {
-      "FS 19": "img/Claas_VARIO_770_Trailer_FS_19.png"
+      "FS 19": "img/Claas_VARIO_770_Trailer_FS_19.webp"
     }
   },
   {
@@ -22630,7 +22630,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_W_1800_FS_25.png",
+    "image": "img/Claas_W_1800_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/W1800/W1800.xml",
     "mass": 1800,
     "attacherTypes": [
@@ -22638,9 +22638,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_W_1800_FS_25.png",
-      "FS 19": "img/Claas_W_1800_FS_19.png",
-      "FS 22": "img/Claas_W_1800_FS_22.png"
+      "FS 25": "img/Claas_W_1800_FS_25.webp",
+      "FS 19": "img/Claas_W_1800_FS_19.webp",
+      "FS 22": "img/Claas_W_1800_FS_22.webp"
     }
   },
   {
@@ -22663,7 +22663,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_W_600_FS_25.png",
+    "image": "img/Claas_W_600_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/W600/W600.xml",
     "mass": 600,
     "attacherTypes": [
@@ -22671,9 +22671,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_W_600_FS_25.png",
-      "FS 19": "img/Claas_W_600_FS_19.png",
-      "FS 22": "img/Claas_W_600_FS_22.png"
+      "FS 25": "img/Claas_W_600_FS_25.webp",
+      "FS 19": "img/Claas_W_600_FS_19.webp",
+      "FS 22": "img/Claas_W_600_FS_22.webp"
     }
   },
   {
@@ -22696,7 +22696,7 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_W_900_FS_25.png",
+    "image": "img/Claas_W_900_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/W900/W900.xml",
     "mass": 900,
     "attacherTypes": [
@@ -22704,9 +22704,9 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_W_900_FS_25.png",
-      "FS 19": "img/Claas_W_900_FS_19.png",
-      "FS 22": "img/Claas_W_900_FS_22.png"
+      "FS 25": "img/Claas_W_900_FS_25.webp",
+      "FS 19": "img/Claas_W_900_FS_19.webp",
+      "FS 22": "img/Claas_W_900_FS_22.webp"
     }
   },
   {
@@ -22727,10 +22727,10 @@ const machines = [
     "dlcTags": [
       "FS 19: CLAAS"
     ],
-    "image": "img/Claas_XERION_5000-4000_FS_19.png",
+    "image": "img/Claas_XERION_5000-4000_FS_19.webp",
     "notes": "Ścieżka: vehicles/claas/xerion5000/xerion5000.xml",
     "images": {
-      "FS 19": "img/Claas_XERION_5000-4000_FS_19.png"
+      "FS 19": "img/Claas_XERION_5000-4000_FS_19.webp"
     }
   },
   {
@@ -22753,16 +22753,16 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/John_Deere_CP690_FS_25.png",
+    "image": "img/John_Deere_CP690_FS_25.webp",
     "notes": "Ścieżka: johnDeere/cp690/cp690.xml",
     "mass": 25330,
     "fillTypes": [
       "cotton"
     ],
     "images": {
-      "FS 25": "img/John_Deere_CP690_FS_25.png",
-      "FS 19": "img/John_Deere_CP690_FS_19.png",
-      "FS 22": "img/John_Deere_CP690_FS_22.png"
+      "FS 25": "img/John_Deere_CP690_FS_25.webp",
+      "FS 19": "img/John_Deere_CP690_FS_19.webp",
+      "FS 22": "img/John_Deere_CP690_FS_22.webp"
     }
   },
   {
@@ -22783,10 +22783,10 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/Lizard_Module_RB_FS_19.png",
+    "image": "img/Lizard_Module_RB_FS_19.webp",
     "notes": "Ścieżka: lizard/module4/module4.xml",
     "images": {
-      "FS 19": "img/Lizard_Module_RB_FS_19.png"
+      "FS 19": "img/Lizard_Module_RB_FS_19.webp"
     }
   },
   {
@@ -22807,10 +22807,10 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/Lizard_Module_RB_Semi_FS_19.png",
+    "image": "img/Lizard_Module_RB_Semi_FS_19.webp",
     "notes": "Ścieżka: lizard/moduleX/moduleX.xml",
     "images": {
-      "FS 19": "img/Lizard_Module_RB_Semi_FS_19.png"
+      "FS 19": "img/Lizard_Module_RB_Semi_FS_19.webp"
     }
   },
   {
@@ -22831,10 +22831,10 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/McCormack_Cotton_Bale_Rollers_FS_19.png",
+    "image": "img/McCormack_Cotton_Bale_Rollers_FS_19.webp",
     "notes": "Ścieżka: mcCormack/cottonRollerWL/cottonRollerWL.xml",
     "images": {
-      "FS 19": "img/McCormack_Cotton_Bale_Rollers_FS_19.png"
+      "FS 19": "img/McCormack_Cotton_Bale_Rollers_FS_19.webp"
     }
   },
   {
@@ -22855,10 +22855,10 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/McCormack_Cotton_3_Spear_Frame_FS_19.png",
+    "image": "img/McCormack_Cotton_3_Spear_Frame_FS_19.webp",
     "notes": "Ścieżka: mcCormack/cottonSpearsWL/cottonSpearsWL.xml",
     "images": {
-      "FS 19": "img/McCormack_Cotton_3_Spear_Frame_FS_19.png"
+      "FS 19": "img/McCormack_Cotton_3_Spear_Frame_FS_19.webp"
     }
   },
   {
@@ -22881,7 +22881,7 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/McCormack_Cotton_Tag_Trailer_FS_25.png",
+    "image": "img/McCormack_Cotton_Tag_Trailer_FS_25.webp",
     "notes": "Ścieżka: mcCormack/cottonTagTrailer/cottonTagTrailer.xml",
     "mass": 2500,
     "fillTypes": [
@@ -22891,9 +22891,9 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/McCormack_Cotton_Tag_Trailer_FS_25.png",
-      "FS 19": "img/McCormack_Cotton_Tag_Trailer_FS_19.png",
-      "FS 22": "img/McCormack_Cotton_Tag_Trailer_FS_22.png"
+      "FS 25": "img/McCormack_Cotton_Tag_Trailer_FS_25.webp",
+      "FS 19": "img/McCormack_Cotton_Tag_Trailer_FS_19.webp",
+      "FS 22": "img/McCormack_Cotton_Tag_Trailer_FS_22.webp"
     }
   },
   {
@@ -22916,16 +22916,16 @@ const machines = [
     "dlcTags": [
       "FS 19: John Deere Cotton"
     ],
-    "image": "img/McCormack_Cotton_Wheelie_Grab_FS_25.png",
+    "image": "img/McCormack_Cotton_Wheelie_Grab_FS_25.webp",
     "notes": "Ścieżka: mcCormack/wheelieGrab/wheelieGrab.xml",
     "mass": 700,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/McCormack_Cotton_Wheelie_Grab_FS_25.png",
-      "FS 19": "img/McCormack_Cotton_Wheelie_Grab_FS_19.png",
-      "FS 22": "img/McCormack_Cotton_Wheelie_Grab_FS_22.png"
+      "FS 25": "img/McCormack_Cotton_Wheelie_Grab_FS_25.webp",
+      "FS 19": "img/McCormack_Cotton_Wheelie_Grab_FS_19.webp",
+      "FS 22": "img/McCormack_Cotton_Wheelie_Grab_FS_22.webp"
     }
   },
   {
@@ -22948,11 +22948,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland 85112"
     ],
-    "image": "img/Kverneland_85112_FS_22.png",
+    "image": "img/Kverneland_85112_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/c85112/c85112.xml",
     "images": {
-      "FS 22": "img/Kverneland_85112_FS_22.png",
-      "FS 19": "img/Kverneland_85112_FS_19.png"
+      "FS 22": "img/Kverneland_85112_FS_22.webp",
+      "FS 19": "img/Kverneland_85112_FS_19.webp"
     }
   },
   {
@@ -22973,10 +22973,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Kverneland_DF-2_Front_Hopper_FS_19.png",
+    "image": "img/Kverneland_DF-2_Front_Hopper_FS_19.webp",
     "notes": "Ścieżka: vehicles/kverneland/df2FrontTank/df2FrontTank.xml",
     "images": {
-      "FS 19": "img/Kverneland_DF-2_Front_Hopper_FS_19.png"
+      "FS 19": "img/Kverneland_DF-2_Front_Hopper_FS_19.webp"
     }
   },
   {
@@ -22999,11 +22999,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland DF 2"
     ],
-    "image": "img/Kverneland_DF-2__NG-S_101_F35_FS_22.png",
+    "image": "img/Kverneland_DF-2__NG-S_101_F35_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/df2Seeder/df2Seeder.xml",
     "images": {
-      "FS 22": "img/Kverneland_DF-2__NG-S_101_F35_FS_22.png",
-      "FS 19": "img/Kverneland_DF-2__NG-S_101_F35_FS_19.png"
+      "FS 22": "img/Kverneland_DF-2__NG-S_101_F35_FS_22.webp",
+      "FS 19": "img/Kverneland_DF-2__NG-S_101_F35_FS_19.webp"
     }
   },
   {
@@ -23026,11 +23026,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland DG II 12000"
     ],
-    "image": "img/Kverneland_DG_II_12000_FS_22.png",
+    "image": "img/Kverneland_DG_II_12000_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/dgll12000/dgll12000.xml",
     "images": {
-      "FS 22": "img/Kverneland_DG_II_12000_FS_22.png",
-      "FS 19": "img/Kverneland_DG_II_12000_FS_19.png"
+      "FS 22": "img/Kverneland_DG_II_12000_FS_22.webp",
+      "FS 19": "img/Kverneland_DG_II_12000_FS_19.webp"
     }
   },
   {
@@ -23053,11 +23053,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland e-drill maxi"
     ],
-    "image": "img/Kverneland_e-drill_maxi_FS_22.png",
+    "image": "img/Kverneland_e-drill_maxi_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/eDrill/eDrill.xml",
     "images": {
-      "FS 22": "img/Kverneland_e-drill_maxi_FS_22.png",
-      "FS 19": "img/Kverneland_e-drill_maxi_FS_19.png"
+      "FS 22": "img/Kverneland_e-drill_maxi_FS_22.webp",
+      "FS 19": "img/Kverneland_e-drill_maxi_FS_19.webp"
     }
   },
   {
@@ -23080,11 +23080,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland Enduro Pro 5000F"
     ],
-    "image": "img/Kverneland_Enduro_Pro_5000F_FS_22.png",
+    "image": "img/Kverneland_Enduro_Pro_5000F_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/enduroPro5000F/enduroPro5000F.xml",
     "images": {
-      "FS 22": "img/Kverneland_Enduro_Pro_5000F_FS_22.png",
-      "FS 19": "img/Kverneland_Enduro_Pro_5000F_FS_19.png"
+      "FS 22": "img/Kverneland_Enduro_Pro_5000F_FS_22.webp",
+      "FS 19": "img/Kverneland_Enduro_Pro_5000F_FS_19.webp"
     }
   },
   {
@@ -23109,12 +23109,12 @@ const machines = [
       "FS 22: Vicon FastBale",
       "FS 25: Vicon FastBale"
     ],
-    "image": "img/Vicon_FastBale_FS_25.png",
+    "image": "img/Vicon_FastBale_FS_25.webp",
     "notes": "Ścieżka: vehicles/kverneland/fastBale/fastBale.xml",
     "images": {
-      "FS 25": "img/Vicon_FastBale_FS_25.png",
-      "FS 19": "img/Vicon_FastBale_FS_19.png",
-      "FS 22": "img/Vicon_FastBale_FS_22.png"
+      "FS 25": "img/Vicon_FastBale_FS_25.webp",
+      "FS 19": "img/Vicon_FastBale_FS_19.webp",
+      "FS 22": "img/Vicon_FastBale_FS_22.webp"
     }
   },
   {
@@ -23137,11 +23137,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland 2500 S i-Plough"
     ],
-    "image": "img/Kverneland_2500_S_i-Plough_FS_22.png",
+    "image": "img/Kverneland_2500_S_i-Plough_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/iPlough2500/iPlough2500.xml",
     "images": {
-      "FS 22": "img/Kverneland_2500_S_i-Plough_FS_22.png",
-      "FS 19": "img/Kverneland_2500_S_i-Plough_FS_19.png"
+      "FS 22": "img/Kverneland_2500_S_i-Plough_FS_22.webp",
+      "FS 19": "img/Kverneland_2500_S_i-Plough_FS_19.webp"
     }
   },
   {
@@ -23164,11 +23164,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland iXter B18"
     ],
-    "image": "img/Kverneland_iXter_B18_FS_22.png",
+    "image": "img/Kverneland_iXter_B18_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/iXterB18/iXterB18.xml",
     "images": {
-      "FS 22": "img/Kverneland_iXter_B18_FS_22.png",
-      "FS 19": "img/Kverneland_iXter_B18_FS_19.png"
+      "FS 22": "img/Kverneland_iXter_B18_FS_22.webp",
+      "FS 19": "img/Kverneland_iXter_B18_FS_19.webp"
     }
   },
   {
@@ -23191,11 +23191,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland iXter B18"
     ],
-    "image": "img/Kverneland_iXtra_1100_Comfort_FS_22.png",
+    "image": "img/Kverneland_iXtra_1100_Comfort_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/iXterB18/IXterB18FrontTank.xml",
     "images": {
-      "FS 22": "img/Kverneland_iXtra_1100_Comfort_FS_22.png",
-      "FS 19": "img/Kverneland_iXtra_1100_Comfort_FS_19.png"
+      "FS 22": "img/Kverneland_iXtra_1100_Comfort_FS_22.webp",
+      "FS 19": "img/Kverneland_iXtra_1100_Comfort_FS_19.webp"
     }
   },
   {
@@ -23218,11 +23218,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland iXtrack T4"
     ],
-    "image": "img/Kverneland_iXtrack_T4_FS_22.png",
+    "image": "img/Kverneland_iXtrack_T4_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/iXtrackT4/iXtrackT4.xml",
     "images": {
-      "FS 22": "img/Kverneland_iXtrack_T4_FS_22.png",
-      "FS 19": "img/Kverneland_iXtrack_T4_FS_19.png"
+      "FS 22": "img/Kverneland_iXtrack_T4_FS_22.webp",
+      "FS 19": "img/Kverneland_iXtrack_T4_FS_19.webp"
     }
   },
   {
@@ -23245,11 +23245,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland Monopill e-drive II 24"
     ],
-    "image": "img/Kverneland_Monopill_e-drive_II_24_FS_22.png",
+    "image": "img/Kverneland_Monopill_e-drive_II_24_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/monopil24Rows/monopil24Rows.xml",
     "images": {
-      "FS 22": "img/Kverneland_Monopill_e-drive_II_24_FS_22.png",
-      "FS 19": "img/Kverneland_Monopill_e-drive_II_24_FS_19.png"
+      "FS 22": "img/Kverneland_Monopill_e-drive_II_24_FS_22.webp",
+      "FS 19": "img/Kverneland_Monopill_e-drive_II_24_FS_19.webp"
     }
   },
   {
@@ -23271,15 +23271,15 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Kverneland_4140_L_FS_22.png",
+    "image": "img/Kverneland_4140_L_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/mower4140L/mower4140L.xml",
     "mass": 1200,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Kverneland_4140_L_FS_22.png",
-      "FS 19": "img/Kverneland_4140_L_FS_19.png"
+      "FS 22": "img/Kverneland_4140_L_FS_22.webp",
+      "FS 19": "img/Kverneland_4140_L_FS_19.webp"
     }
   },
   {
@@ -23302,7 +23302,7 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Kverneland_Optima_RS_FS_25.png",
+    "image": "img/Kverneland_Optima_RS_FS_25.webp",
     "notes": "Ścieżka: vehicles/kverneland/optimaRS9m/optimaRS9m.xml",
     "mass": 2500,
     "fillTypes": [
@@ -23319,9 +23319,9 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kverneland_Optima_RS_FS_25.png",
-      "FS 19": "img/Kverneland_Optima_RS_FS_19.png",
-      "FS 22": "img/Kverneland_Optima_RS_FS_22.png"
+      "FS 25": "img/Kverneland_Optima_RS_FS_25.webp",
+      "FS 19": "img/Kverneland_Optima_RS_FS_19.webp",
+      "FS 22": "img/Kverneland_Optima_RS_FS_22.webp"
     }
   },
   {
@@ -23342,10 +23342,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Kverneland_Exacta_TLX_GEOSPREAD_FS_19.png",
+    "image": "img/Kverneland_Exacta_TLX_GEOSPREAD_FS_19.webp",
     "notes": "Ścieżka: vehicles/kverneland/tlxGeospread/tlxGeospread.xml",
     "images": {
-      "FS 19": "img/Kverneland_Exacta_TLX_GEOSPREAD_FS_19.png"
+      "FS 19": "img/Kverneland_Exacta_TLX_GEOSPREAD_FS_19.webp"
     }
   },
   {
@@ -23368,11 +23368,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Kverneland Turbo 8000T"
     ],
-    "image": "img/Kverneland_Turbo_8000T_FS_22.png",
+    "image": "img/Kverneland_Turbo_8000T_FS_22.webp",
     "notes": "Ścieżka: vehicles/kverneland/turbo8000T/turbo8000T.xml",
     "images": {
-      "FS 22": "img/Kverneland_Turbo_8000T_FS_22.png",
-      "FS 19": "img/Kverneland_Turbo_8000T_FS_19.png"
+      "FS 22": "img/Kverneland_Turbo_8000T_FS_22.webp",
+      "FS 19": "img/Kverneland_Turbo_8000T_FS_19.webp"
     }
   },
   {
@@ -23393,10 +23393,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Kverneland_7850_FS_19.png",
+    "image": "img/Kverneland_7850_FS_19.webp",
     "notes": "Ścieżka: vehicles/kverneland/wrapper7850C/wrapper7850C.xml",
     "images": {
-      "FS 19": "img/Kverneland_7850_FS_19.png"
+      "FS 19": "img/Kverneland_7850_FS_19.webp"
     }
   },
   {
@@ -23419,11 +23419,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Vicon Andex 1304 PRO"
     ],
-    "image": "img/Vicon_Andex_1304_PRO_FS_22.png",
+    "image": "img/Vicon_Andex_1304_PRO_FS_22.webp",
     "notes": "Ścieżka: vehicles/vicon/andex1304Pro/andex1304Pro.xml",
     "images": {
-      "FS 22": "img/Vicon_Andex_1304_PRO_FS_22.png",
-      "FS 19": "img/Vicon_Andex_1304_PRO_FS_19.png"
+      "FS 22": "img/Vicon_Andex_1304_PRO_FS_22.webp",
+      "FS 19": "img/Vicon_Andex_1304_PRO_FS_19.webp"
     }
   },
   {
@@ -23444,10 +23444,10 @@ const machines = [
     "dlcTags": [
       "FS 19: Kverneland"
     ],
-    "image": "img/Vicon_EXTRA_7100T_FS_19.png",
+    "image": "img/Vicon_EXTRA_7100T_FS_19.webp",
     "notes": "Ścieżka: vehicles/vicon/extra7100TBX/extra7100TBX.xml",
     "images": {
-      "FS 19": "img/Vicon_EXTRA_7100T_FS_19.png"
+      "FS 19": "img/Vicon_EXTRA_7100T_FS_19.webp"
     }
   },
   {
@@ -23470,11 +23470,11 @@ const machines = [
       "FS 19: Kverneland",
       "FS 22: Vicon EXTRA Pack"
     ],
-    "image": "img/Vicon_EXTRA_732FT_FS_22.png",
+    "image": "img/Vicon_EXTRA_732FT_FS_22.webp",
     "notes": "Ścieżka: vehicles/vicon/extra732FT/extra732FT.xml",
     "images": {
-      "FS 22": "img/Vicon_EXTRA_732FT_FS_22.png",
-      "FS 19": "img/Vicon_EXTRA_732FT_FS_19.png"
+      "FS 22": "img/Vicon_EXTRA_732FT_FS_22.webp",
+      "FS 19": "img/Vicon_EXTRA_732FT_FS_19.webp"
     }
   },
   {
@@ -23497,16 +23497,16 @@ const machines = [
     "dlcTags": [
       "FS 19: Rottne"
     ],
-    "image": "img/Rottne_F20D_FS_25.png",
+    "image": "img/Rottne_F20D_FS_25.webp",
     "notes": "Ścieżka: vehicles/rottne/f20D/f20D.xml",
     "mass": 21320,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Rottne_F20D_FS_25.png",
-      "FS 19": "img/Rottne_F20D_FS_19.png",
-      "FS 22": "img/Rottne_F20D_FS_22.png"
+      "FS 25": "img/Rottne_F20D_FS_25.webp",
+      "FS 19": "img/Rottne_F20D_FS_19.webp",
+      "FS 22": "img/Rottne_F20D_FS_22.webp"
     }
   },
   {
@@ -23528,12 +23528,12 @@ const machines = [
     "dlcTags": [
       "FS 19: Rottne"
     ],
-    "image": "img/Rottne_H21D_FS_22.png",
+    "image": "img/Rottne_H21D_FS_22.webp",
     "notes": "Ścieżka: vehicles/rottne/h21D/h21D.xml",
     "mass": 22370,
     "images": {
-      "FS 22": "img/Rottne_H21D_FS_22.png",
-      "FS 19": "img/Rottne_H21D_FS_19.png"
+      "FS 22": "img/Rottne_H21D_FS_22.webp",
+      "FS 19": "img/Rottne_H21D_FS_19.webp"
     }
   },
   {
@@ -23553,7 +23553,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/ABI_1600_FS_25.png",
+    "image": "img/ABI_1600_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/abi/waterTrailer1600/waterTrailer1600.xml",
     "mass": 925,
     "fillTypes": [
@@ -23563,8 +23563,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/ABI_1600_FS_25.png",
-      "FS 22": "img/ABI_1600_FS_22.png"
+      "FS 25": "img/ABI_1600_FS_25.webp",
+      "FS 22": "img/ABI_1600_FS_22.webp"
     }
   },
   {
@@ -23584,7 +23584,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/ABI_550_FS_25.png",
+    "image": "img/ABI_550_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/abi/waterTrailer550/waterTrailer550.xml",
     "mass": 464,
     "fillTypes": [
@@ -23594,8 +23594,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/ABI_550_FS_25.png",
-      "FS 22": "img/ABI_550_FS_22.png"
+      "FS 25": "img/ABI_550_FS_25.webp",
+      "FS 22": "img/ABI_550_FS_22.webp"
     }
   },
   {
@@ -23615,15 +23615,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agrisem_Disc-O-Vigne_V_FS_25.png",
+    "image": "img/Agrisem_Disc-O-Vigne_V_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agrisem/discOVigne/discOVigne.xml",
     "mass": 750,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Agrisem_Disc-O-Vigne_V_FS_25.png",
-      "FS 22": "img/Agrisem_Disc-O-Vigne_V_FS_22.png"
+      "FS 25": "img/Agrisem_Disc-O-Vigne_V_FS_25.webp",
+      "FS 22": "img/Agrisem_Disc-O-Vigne_V_FS_22.webp"
     }
   },
   {
@@ -23642,7 +23642,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_FALCON3_FS_22.png",
+    "image": "img/Agro-Masz_FALCON3_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/falcon/falcon.xml",
     "mass": 1380,
     "fillTypes": [
@@ -23654,7 +23654,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Agro-Masz_FALCON3_FS_22.png"
+      "FS 22": "img/Agro-Masz_FALCON3_FS_22.webp"
     }
   },
   {
@@ -23674,15 +23674,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_POV_5_XL_FS_25.png",
+    "image": "img/Agro-Masz_POV_5_XL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/pov5xl/pov5xl.xml",
     "mass": 1554,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Agro-Masz_POV_5_XL_FS_25.png",
-      "FS 22": "img/Agro-Masz_POV_5_XL_FS_22.png"
+      "FS 25": "img/Agro-Masz_POV_5_XL_FS_25.webp",
+      "FS 22": "img/Agro-Masz_POV_5_XL_FS_22.webp"
     }
   },
   {
@@ -23702,15 +23702,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_Bale_King_FS_25.png",
+    "image": "img/Albutt_Bale_King_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderBaleKing/frontloaderBaleKing.xml",
     "mass": 750,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_Bale_King_FS_25.png",
-      "FS 22": "img/Albutt_Bale_King_FS_22.png"
+      "FS 25": "img/Albutt_Bale_King_FS_25.webp",
+      "FS 22": "img/Albutt_Bale_King_FS_22.webp"
     }
   },
   {
@@ -23730,15 +23730,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderBaleSpike_FS_25.png",
+    "image": "img/Albutt_frontloaderBaleSpike_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderBaleSpike/frontloaderBaleSpike.xml",
     "mass": 250,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderBaleSpike_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderBaleSpike_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderBaleSpike_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderBaleSpike_FS_22.webp"
     }
   },
   {
@@ -23758,15 +23758,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderLogFork_FS_25.png",
+    "image": "img/Albutt_frontloaderLogFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderLogFork/frontloaderLogFork.xml",
     "mass": 450,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderLogFork_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderLogFork_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderLogFork_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderLogFork_FS_22.webp"
     }
   },
   {
@@ -23786,7 +23786,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderManureFork_FS_25.png",
+    "image": "img/Albutt_frontloaderManureFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderManureFork/frontloaderManureFork.xml",
     "mass": 230,
     "fillTypes": [
@@ -23796,8 +23796,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderManureFork_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderManureFork_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderManureFork_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderManureFork_FS_22.webp"
     }
   },
   {
@@ -23817,7 +23817,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderManureGrab_FS_25.png",
+    "image": "img/Albutt_frontloaderManureGrab_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderManureGrab/frontloaderManureGrab.xml",
     "mass": 450,
     "fillTypes": [
@@ -23827,8 +23827,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderManureGrab_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderManureGrab_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderManureGrab_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderManureGrab_FS_22.webp"
     }
   },
   {
@@ -23848,15 +23848,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderPalletFork_FS_25.png",
+    "image": "img/Albutt_frontloaderPalletFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderPalletFork/frontloaderPalletFork.xml",
     "mass": 250,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderPalletFork_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderPalletFork_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderPalletFork_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderPalletFork_FS_22.webp"
     }
   },
   {
@@ -23876,15 +23876,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderRoundBaleFork_FS_25.png",
+    "image": "img/Albutt_frontloaderRoundBaleFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderRoundBaleFork/frontloaderRoundBaleFork.xml",
     "mass": 195,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderRoundBaleFork_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderRoundBaleFork_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderRoundBaleFork_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderRoundBaleFork_FS_22.webp"
     }
   },
   {
@@ -23904,7 +23904,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderShovel_FS_25.png",
+    "image": "img/Albutt_frontloaderShovel_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderShovel/frontloaderShovel.xml",
     "mass": 320,
     "fillTypes": [
@@ -23914,8 +23914,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderShovel_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderShovel_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderShovel_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderShovel_FS_22.webp"
     }
   },
   {
@@ -23935,7 +23935,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderSilageCutter_FS_25.png",
+    "image": "img/Albutt_frontloaderSilageCutter_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderSilageCutter/frontloaderSilageCutter.xml",
     "mass": 535,
     "fillTypes": [
@@ -23945,8 +23945,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderSilageCutter_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderSilageCutter_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderSilageCutter_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderSilageCutter_FS_22.webp"
     }
   },
   {
@@ -23966,15 +23966,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_frontloaderSquareBaleGrab_FS_25.png",
+    "image": "img/Albutt_frontloaderSquareBaleGrab_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/frontloaderSquareBaleGrab/frontloaderSquareBaleGrab.xml",
     "mass": 250,
     "attacherTypes": [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Albutt_frontloaderSquareBaleGrab_FS_25.png",
-      "FS 22": "img/Albutt_frontloaderSquareBaleGrab_FS_22.png"
+      "FS 25": "img/Albutt_frontloaderSquareBaleGrab_FS_25.webp",
+      "FS 22": "img/Albutt_frontloaderSquareBaleGrab_FS_22.webp"
     }
   },
   {
@@ -23993,14 +23993,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_wheelLoaderLogFork_FS_22.png",
+    "image": "img/Albutt_wheelLoaderLogFork_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/albutt/wheelLoaderLogFork/wheelLoaderLogFork.xml",
     "mass": 1020,
     "attacherTypes": [
       "wheelLoader"
     ],
     "images": {
-      "FS 22": "img/Albutt_wheelLoaderLogFork_FS_22.png"
+      "FS 22": "img/Albutt_wheelLoaderLogFork_FS_22.webp"
     }
   },
   {
@@ -24020,7 +24020,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_wheelLoaderSilageFork_FS_25.png",
+    "image": "img/Albutt_wheelLoaderSilageFork_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/wheelLoaderSilageFork/wheelLoaderSilageFork.xml",
     "mass": 1335,
     "fillTypes": [
@@ -24030,8 +24030,8 @@ const machines = [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/Albutt_wheelLoaderSilageFork_FS_25.png",
-      "FS 22": "img/Albutt_wheelLoaderSilageFork_FS_22.png"
+      "FS 25": "img/Albutt_wheelLoaderSilageFork_FS_25.webp",
+      "FS 22": "img/Albutt_wheelLoaderSilageFork_FS_22.webp"
     }
   },
   {
@@ -24050,14 +24050,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Alpego_Maratona_MG-300_FS_22.png",
+    "image": "img/Alpego_Maratona_MG-300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/alpego/maratonaMG300/maratonaMG300.xml",
     "mass": 1150,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Alpego_Maratona_MG-300_FS_22.png"
+      "FS 22": "img/Alpego_Maratona_MG-300_FS_22.webp"
     }
   },
   {
@@ -24076,14 +24076,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Alpego_Rotodent_RmaX-300_FS_22.png",
+    "image": "img/Alpego_Rotodent_RmaX-300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/alpego/rmax300/rmax300.xml",
     "mass": 1560,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Alpego_Rotodent_RmaX-300_FS_22.png"
+      "FS 22": "img/Alpego_Rotodent_RmaX-300_FS_22.webp"
     }
   },
   {
@@ -24103,15 +24103,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Cenio_4000_Super_FS_25.png",
+    "image": "img/Amazone_Cenio_4000_Super_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/cenio4000/cenio4000.xml",
     "mass": 1710,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Amazone_Cenio_4000_Super_FS_25.png",
-      "FS 22": "img/Amazone_Cenio_4000_Super_FS_22.png"
+      "FS 25": "img/Amazone_Cenio_4000_Super_FS_25.webp",
+      "FS 22": "img/Amazone_Cenio_4000_Super_FS_22.webp"
     }
   },
   {
@@ -24130,7 +24130,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Centaya_3000Super_FS_22.png",
+    "image": "img/Amazone_Centaya_3000Super_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/amazone/centaya3000Super/centaya3000Super.xml",
     "mass": 700,
     "fillTypes": [
@@ -24141,7 +24141,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Amazone_Centaya_3000Super_FS_22.png"
+      "FS 22": "img/Amazone_Centaya_3000Super_FS_22.webp"
     }
   },
   {
@@ -24160,10 +24160,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_KG_3001__Centaya_3000_FS_22.png",
+    "image": "img/Amazone_KG_3001__Centaya_3000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/amazone/centaya3000Super/centaya3000SuperBundle.xml",
     "images": {
-      "FS 22": "img/Amazone_KG_3001__Centaya_3000_FS_22.png"
+      "FS 22": "img/Amazone_KG_3001__Centaya_3000_FS_22.webp"
     }
   },
   {
@@ -24183,7 +24183,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Citan_15001-C_FS_25.png",
+    "image": "img/Amazone_Citan_15001-C_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/citan15001C/citan15001C.xml",
     "mass": 9750,
     "fillTypes": [
@@ -24195,8 +24195,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Amazone_Citan_15001-C_FS_25.png",
-      "FS 22": "img/Amazone_Citan_15001-C_FS_22.png"
+      "FS 25": "img/Amazone_Citan_15001-C_FS_25.webp",
+      "FS 22": "img/Amazone_Citan_15001-C_FS_22.webp"
     }
   },
   {
@@ -24215,14 +24215,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_KG_3001_Super_FS_22.png",
+    "image": "img/Amazone_KG_3001_Super_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/amazone/kg3001Super/kg3001Super.xml",
     "mass": 1780,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Amazone_KG_3001_Super_FS_22.png"
+      "FS 22": "img/Amazone_KG_3001_Super_FS_22.webp"
     }
   },
   {
@@ -24242,7 +24242,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_Precea_4500-2C_Super_FS_25.png",
+    "image": "img/Amazone_Precea_4500-2C_Super_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/precea4500/precea4500.xml",
     "mass": 1850,
     "fillTypes": [
@@ -24254,8 +24254,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Amazone_Precea_4500-2C_Super_FS_25.png",
-      "FS 22": "img/Amazone_Precea_4500-2C_Super_FS_22.png"
+      "FS 25": "img/Amazone_Precea_4500-2C_Super_FS_25.webp",
+      "FS 22": "img/Amazone_Precea_4500-2C_Super_FS_22.webp"
     }
   },
   {
@@ -24274,14 +24274,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_T-Pack_U_FS_22.png",
+    "image": "img/Amazone_T-Pack_U_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/amazone/tPackU/tPackU.xml",
     "mass": 300,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Amazone_T-Pack_U_FS_22.png"
+      "FS 22": "img/Amazone_T-Pack_U_FS_22.webp"
     }
   },
   {
@@ -24301,7 +24301,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_ZA-TS_3200_FS_25.png",
+    "image": "img/Amazone_ZA-TS_3200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/zats3200/zats3200.xml",
     "mass": 573,
     "fillTypes": [
@@ -24311,8 +24311,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Amazone_ZA-TS_3200_FS_25.png",
-      "FS 22": "img/Amazone_ZA-TS_3200_FS_22.png"
+      "FS 25": "img/Amazone_ZA-TS_3200_FS_25.webp",
+      "FS 22": "img/Amazone_ZA-TS_3200_FS_22.webp"
     }
   },
   {
@@ -24332,7 +24332,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_ZG-TS_10001_FS_25.png",
+    "image": "img/Amazone_ZG-TS_10001_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/zgts10001/zgts10001.xml",
     "mass": 3520,
     "fillTypes": [
@@ -24342,8 +24342,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Amazone_ZG-TS_10001_FS_25.png",
-      "FS 22": "img/Amazone_ZG-TS_10001_FS_22.png"
+      "FS 25": "img/Amazone_ZG-TS_10001_FS_25.webp",
+      "FS 22": "img/Amazone_ZG-TS_10001_FS_22.webp"
     }
   },
   {
@@ -24362,7 +24362,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Amity_Tech_Beet_Cart_FS_22.png",
+    "image": "img/Amity_Tech_Beet_Cart_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/amityTech/beetCart/beetCart.xml",
     "mass": 12000,
     "fillTypes": [
@@ -24372,7 +24372,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Amity_Tech_Beet_Cart_FS_22.png"
+      "FS 22": "img/Amity_Tech_Beet_Cart_FS_22.webp"
     }
   },
   {
@@ -24391,7 +24391,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/APV_GK_300_M1_Full_Edition_FS_22.png",
+    "image": "img/APV_GK_300_M1_Full_Edition_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/apv/gk300m/gk300m.xml",
     "mass": 1150,
     "fillTypes": [
@@ -24404,7 +24404,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/APV_GK_300_M1_Full_Edition_FS_22.png"
+      "FS 22": "img/APV_GK_300_M1_Full_Edition_FS_22.webp"
     }
   },
   {
@@ -24424,7 +24424,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Arcusin_Multipack_D14_FS_25.png",
+    "image": "img/Arcusin_Multipack_D14_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/arcusin/multipackD14/multipackD14.xml",
     "mass": 2840,
     "fillTypes": [
@@ -24434,8 +24434,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Arcusin_Multipack_D14_FS_25.png",
-      "FS 22": "img/Arcusin_Multipack_D14_FS_22.png"
+      "FS 25": "img/Arcusin_Multipack_D14_FS_25.webp",
+      "FS 22": "img/Arcusin_Multipack_D14_FS_22.webp"
     }
   },
   {
@@ -24455,7 +24455,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_GTW_330_FS_25.png",
+    "image": "img/Bergmann_GTW_330_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bergmann/gtw330/gtw330.xml",
     "mass": 8750,
     "fillTypes": [
@@ -24465,8 +24465,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bergmann_GTW_330_FS_25.png",
-      "FS 22": "img/Bergmann_GTW_330_FS_22.png"
+      "FS 25": "img/Bergmann_GTW_330_FS_25.webp",
+      "FS 22": "img/Bergmann_GTW_330_FS_22.webp"
     }
   },
   {
@@ -24486,7 +24486,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_RRW_500_FS_25.png",
+    "image": "img/Bergmann_RRW_500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bergmann/rrw500/rrw500.xml",
     "mass": 12070,
     "fillTypes": [
@@ -24496,8 +24496,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bergmann_RRW_500_FS_25.png",
-      "FS 22": "img/Bergmann_RRW_500_FS_22.png"
+      "FS 25": "img/Bergmann_RRW_500_FS_25.webp",
+      "FS 22": "img/Bergmann_RRW_500_FS_22.webp"
     }
   },
   {
@@ -24517,7 +24517,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bergmann_SHUTTLE_490_S_FS_25.png",
+    "image": "img/Bergmann_SHUTTLE_490_S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bergmann/shuttle490S/shuttle490S.xml",
     "mass": 11830,
     "fillTypes": [
@@ -24528,8 +24528,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Bergmann_SHUTTLE_490_S_FS_25.png",
-      "FS 22": "img/Bergmann_SHUTTLE_490_S_FS_22.png"
+      "FS 25": "img/Bergmann_SHUTTLE_490_S_FS_25.webp",
+      "FS 22": "img/Bergmann_SHUTTLE_490_S_FS_22.webp"
     }
   },
   {
@@ -24548,14 +24548,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Berthoud_Bruin_4200_FS_22.png",
+    "image": "img/Berthoud_Bruin_4200_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/berthoud/bruin4200/bruin4200.xml",
     "mass": 8855,
     "fillTypes": [
       "sprayer"
     ],
     "images": {
-      "FS 22": "img/Berthoud_Bruin_4200_FS_22.png"
+      "FS 22": "img/Berthoud_Bruin_4200_FS_22.webp"
     }
   },
   {
@@ -24575,7 +24575,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Berthoud_Vantage_4300_FS_25.png",
+    "image": "img/Berthoud_Vantage_4300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/berthoud/vantage4300/vantage4300.xml",
     "mass": 4740,
     "fillTypes": [
@@ -24585,8 +24585,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Berthoud_Vantage_4300_FS_25.png",
-      "FS 22": "img/Berthoud_Vantage_4300_FS_22.png"
+      "FS 25": "img/Berthoud_Vantage_4300_FS_25.webp",
+      "FS 22": "img/Berthoud_Vantage_4300_FS_22.webp"
     }
   },
   {
@@ -24605,7 +24605,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Böckmann_KK_3018-27_H_FS_22.png",
+    "image": "img/Böckmann_KK_3018-27_H_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/boeckmann/kk301827H/kk301827H.xml",
     "mass": 616,
     "attacherTypes": [
@@ -24613,7 +24613,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Böckmann_KK_3018-27_H_FS_22.png"
+      "FS 22": "img/Böckmann_KK_3018-27_H_FS_22.webp"
     }
   },
   {
@@ -24636,7 +24636,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bomech_Multi_4XL_FS_25.png",
+    "image": "img/Bomech_Multi_4XL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bomech/multi4XL/multi4XL.xml",
     "mass": 3965,
     "fillTypes": [
@@ -24646,8 +24646,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Bomech_Multi_4XL_FS_25.png",
-      "FS 22": "img/Bomech_Multi_4XL_FS_22.png"
+      "FS 25": "img/Bomech_Multi_4XL_FS_25.webp",
+      "FS 22": "img/Bomech_Multi_4XL_FS_22.webp"
     }
   },
   {
@@ -24670,7 +24670,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bomech_Multi_Profi_21-15_FS_25.png",
+    "image": "img/Bomech_Multi_Profi_21-15_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bomech/multiProfi/multiProfi.xml",
     "mass": 2760,
     "fillTypes": [
@@ -24680,8 +24680,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Bomech_Multi_Profi_21-15_FS_25.png",
-      "FS 22": "img/Bomech_Multi_Profi_21-15_FS_22.png"
+      "FS 25": "img/Bomech_Multi_Profi_21-15_FS_25.webp",
+      "FS 22": "img/Bomech_Multi_Profi_21-15_FS_22.webp"
     }
   },
   {
@@ -24704,7 +24704,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bomech_Trac-Pack_FS_25.png",
+    "image": "img/Bomech_Trac-Pack_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bomech/tracPack/tracPack.xml",
     "mass": 2740,
     "fillTypes": [
@@ -24714,8 +24714,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Bomech_Trac-Pack_FS_25.png",
-      "FS 22": "img/Bomech_Trac-Pack_FS_22.png"
+      "FS 25": "img/Bomech_Trac-Pack_FS_25.webp",
+      "FS 22": "img/Bomech_Trac-Pack_FS_22.webp"
     }
   },
   {
@@ -24735,7 +24735,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_DD_24073-2_XXL_FS_25.png",
+    "image": "img/Brantner_DD_24073-2_XXL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brantner/dd24073/dd24073.xml",
     "mass": 6470,
     "fillTypes": [
@@ -24745,8 +24745,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Brantner_DD_24073-2_XXL_FS_25.png",
-      "FS 22": "img/Brantner_DD_24073-2_XXL_FS_22.png"
+      "FS 25": "img/Brantner_DD_24073-2_XXL_FS_25.webp",
+      "FS 22": "img/Brantner_DD_24073-2_XXL_FS_22.webp"
     }
   },
   {
@@ -24766,7 +24766,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_TA_12050_Power_Spread__FS_25.png",
+    "image": "img/Brantner_TA_12050_Power_Spread__FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brantner/ta12050/ta12050.xml",
     "mass": 3280,
     "fillTypes": [
@@ -24776,8 +24776,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Brantner_TA_12050_Power_Spread__FS_25.png",
-      "FS 22": "img/Brantner_TA_12050_Power_Spread__FS_22.png"
+      "FS 25": "img/Brantner_TA_12050_Power_Spread__FS_25.webp",
+      "FS 22": "img/Brantner_TA_12050_Power_Spread__FS_22.webp"
     }
   },
   {
@@ -24796,7 +24796,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_TA_23065-2_Power_Tube__FS_22.png",
+    "image": "img/Brantner_TA_23065-2_Power_Tube__FS_22.webp",
     "notes": "Ścieżka: data/vehicles/brantner/ta23065/ta23065.xml",
     "mass": 5390,
     "fillTypes": [
@@ -24807,7 +24807,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Brantner_TA_23065-2_Power_Tube__FS_22.png"
+      "FS 22": "img/Brantner_TA_23065-2_Power_Tube__FS_22.webp"
     }
   },
   {
@@ -24826,7 +24826,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_TA_23071_Power_Push__FS_22.png",
+    "image": "img/Brantner_TA_23071_Power_Push__FS_22.webp",
     "notes": "Ścieżka: data/vehicles/brantner/ta23071/ta23071.xml",
     "mass": 6600,
     "fillTypes": [
@@ -24837,7 +24837,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Brantner_TA_23071_Power_Push__FS_22.png"
+      "FS 22": "img/Brantner_TA_23071_Power_Push__FS_22.webp"
     }
   },
   {
@@ -24857,7 +24857,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_25.png",
+    "image": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brantner/z18051/z18051.xml",
     "mass": 4010,
     "fillTypes": [
@@ -24867,8 +24867,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_25.png",
-      "FS 22": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_22.png"
+      "FS 25": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_25.webp",
+      "FS 22": "img/Brantner_Z_18051-2_XXL_Power_Flex_FS_22.webp"
     }
   },
   {
@@ -24888,7 +24888,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bredal_SG2000_FS_25.png",
+    "image": "img/Bredal_SG2000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bredal/sg/sg.xml",
     "mass": 545,
     "fillTypes": [
@@ -24898,8 +24898,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Bredal_SG2000_FS_25.png",
-      "FS 22": "img/Bredal_SG2000_FS_22.png"
+      "FS 25": "img/Bredal_SG2000_FS_25.webp",
+      "FS 22": "img/Bredal_SG2000_FS_22.webp"
     }
   },
   {
@@ -24918,14 +24918,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Bremer_Transportwagen_TP_500_S_FS_22.png",
+    "image": "img/Bremer_Transportwagen_TP_500_S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/bremerMaschinenbau/transportwagen/transportwagen.xml",
     "mass": 1757,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Bremer_Transportwagen_TP_500_S_FS_22.png"
+      "FS 22": "img/Bremer_Transportwagen_TP_500_S_FS_22.webp"
     }
   },
   {
@@ -24944,7 +24944,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Briri_Manure_Director_14_FS_22.png",
+    "image": "img/Briri_Manure_Director_14_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/briri/manureDirector14/manureDirector14.xml",
     "mass": 4900,
     "fillTypes": [
@@ -24954,7 +24954,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Briri_Manure_Director_14_FS_22.png"
+      "FS 22": "img/Briri_Manure_Director_14_FS_22.webp"
     }
   },
   {
@@ -24973,7 +24973,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Diamant_12_FS_22.png",
+    "image": "img/Capello_Diamant_12_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/capello/diamant12/diamant12.xml",
     "mass": 4500,
     "fillTypes": [
@@ -24983,7 +24983,7 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Capello_Diamant_12_FS_22.png"
+      "FS 22": "img/Capello_Diamant_12_FS_22.webp"
     }
   },
   {
@@ -25003,7 +25003,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Capello_Diamant_8_FS_25.png",
+    "image": "img/Capello_Diamant_8_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/capello/diamant8/diamant8.xml",
     "mass": 3030,
     "fillTypes": [
@@ -25013,8 +25013,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Capello_Diamant_8_FS_25.png",
-      "FS 22": "img/Capello_Diamant_8_FS_22.png"
+      "FS 25": "img/Capello_Diamant_8_FS_25.webp",
+      "FS 22": "img/Capello_Diamant_8_FS_22.webp"
     }
   },
   {
@@ -25033,7 +25033,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_7150_FS_22.png",
+    "image": "img/Case_IH_Axial-Flow_7150_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/axialFlow150/axialFlow150.xml",
     "mass": 13810,
     "fillTypes": [
@@ -25044,7 +25044,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Axial-Flow_7150_FS_22.png"
+      "FS 22": "img/Case_IH_Axial-Flow_7150_FS_22.webp"
     }
   },
   {
@@ -25063,7 +25063,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_9250_FS_22.png",
+    "image": "img/Case_IH_Axial-Flow_9250_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/axialFlow250/axialFlow250.xml",
     "mass": 18194,
     "fillTypes": [
@@ -25074,7 +25074,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Axial-Flow_9250_FS_22.png"
+      "FS 22": "img/Case_IH_Axial-Flow_9250_FS_22.webp"
     }
   },
   {
@@ -25093,7 +25093,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Farmall_1066_Hydro_FS_22.png",
+    "image": "img/Case_IH_Farmall_1066_Hydro_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/farmall1066/farmall1066.xml",
     "mass": 4845,
     "attacherTypes": [
@@ -25101,7 +25101,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Farmall_1066_Hydro_FS_22.png"
+      "FS 22": "img/Case_IH_Farmall_1066_Hydro_FS_22.webp"
     }
   },
   {
@@ -25121,7 +25121,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Farmall_C_Series_FS_25.png",
+    "image": "img/Case_IH_Farmall_C_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/farmall120C/farmall120C.xml",
     "mass": 3420,
     "attacherTypes": [
@@ -25130,8 +25130,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Case_IH_Farmall_C_Series_FS_25.png",
-      "FS 22": "img/Case_IH_Farmall_C_Series_FS_22.png"
+      "FS 25": "img/Case_IH_Farmall_C_Series_FS_25.webp",
+      "FS 22": "img/Case_IH_Farmall_C_Series_FS_22.webp"
     }
   },
   {
@@ -25154,7 +25154,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_L630_FS_25.png",
+    "image": "img/Case_IH_L630_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/frontloaderL630/frontloaderL630.xml",
     "mass": 750,
     "attacherTypes": [
@@ -25162,8 +25162,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Case_IH_L630_FS_25.png",
-      "FS 22": "img/Case_IH_L630_FS_22.png"
+      "FS 25": "img/Case_IH_L630_FS_25.webp",
+      "FS 22": "img/Case_IH_L630_FS_22.webp"
     }
   },
   {
@@ -25183,7 +25183,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_4408_FS_25.png",
+    "image": "img/Case_IH_4408_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/header4408/header4408.xml",
     "mass": 3030,
     "fillTypes": [
@@ -25193,8 +25193,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Case_IH_4408_FS_25.png",
-      "FS 22": "img/Case_IH_4408_FS_22.png"
+      "FS 25": "img/Case_IH_4408_FS_25.webp",
+      "FS 22": "img/Case_IH_4408_FS_22.webp"
     }
   },
   {
@@ -25214,7 +25214,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_4418_N_FS_25.png",
+    "image": "img/Case_IH_4418_N_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/header4418N/header4418N.xml",
     "mass": 4200,
     "fillTypes": [
@@ -25224,8 +25224,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Case_IH_4418_N_FS_25.png",
-      "FS 22": "img/Case_IH_4418_N_FS_22.png"
+      "FS 25": "img/Case_IH_4418_N_FS_25.webp",
+      "FS 22": "img/Case_IH_4418_N_FS_22.webp"
     }
   },
   {
@@ -25247,7 +25247,7 @@ const machines = [
     "dlcTags": [
       "FS 25: CNH Square Balers Pack"
     ],
-    "image": "img/Case_IH_LB436_HD_FS_25.png",
+    "image": "img/Case_IH_LB436_HD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/lb436HD/lb436HD.xml",
     "mass": 13590,
     "fillTypes": [
@@ -25257,8 +25257,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Case_IH_LB436_HD_FS_25.png",
-      "FS 22": "img/Case_IH_LB436_HD_FS_22.png"
+      "FS 25": "img/Case_IH_LB436_HD_FS_25.webp",
+      "FS 22": "img/Case_IH_LB436_HD_FS_22.webp"
     }
   },
   {
@@ -25277,7 +25277,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Magnum_AFS_Connect_Series_FS_22.png",
+    "image": "img/Case_IH_Magnum_AFS_Connect_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/magnumT4B/magnumT4B.xml",
     "mass": 10750,
     "attacherTypes": [
@@ -25285,7 +25285,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Magnum_AFS_Connect_Series_FS_22.png"
+      "FS 22": "img/Case_IH_Magnum_AFS_Connect_Series_FS_22.webp"
     }
   },
   {
@@ -25304,14 +25304,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Speed-Tiller_465_FS_22.png",
+    "image": "img/Case_IH_Speed-Tiller_465_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/speedtiller465/speedtiller465.xml",
     "mass": 11150,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Speed-Tiller_465_FS_22.png"
+      "FS 22": "img/Case_IH_Speed-Tiller_465_FS_22.webp"
     }
   },
   {
@@ -25330,14 +25330,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Speed-Tiller_475_FS_22.png",
+    "image": "img/Case_IH_Speed-Tiller_475_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/speedtiller475/speedtiller475.xml",
     "mass": 16610,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Speed-Tiller_475_FS_22.png"
+      "FS 22": "img/Case_IH_Speed-Tiller_475_FS_22.webp"
     }
   },
   {
@@ -25356,7 +25356,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Steiger_Wheeled_AFS_Connect_Series_FS_22.png",
+    "image": "img/Case_IH_Steiger_Wheeled_AFS_Connect_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/steiger4WD/steiger4WD.xml",
     "mass": 16250,
     "attacherTypes": [
@@ -25364,7 +25364,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Steiger_Wheeled_AFS_Connect_Series_FS_22.png"
+      "FS 22": "img/Case_IH_Steiger_Wheeled_AFS_Connect_Series_FS_22.webp"
     }
   },
   {
@@ -25383,7 +25383,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Steiger_Quadtrac_AFS_Connect_Series_FS_22.png",
+    "image": "img/Case_IH_Steiger_Quadtrac_AFS_Connect_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/steigerQuadtrac/steigerQuadtrac.xml",
     "mass": 15450,
     "attacherTypes": [
@@ -25391,7 +25391,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Steiger_Quadtrac_AFS_Connect_Series_FS_22.png"
+      "FS 22": "img/Case_IH_Steiger_Quadtrac_AFS_Connect_Series_FS_22.webp"
     }
   },
   {
@@ -25410,7 +25410,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Steiger_Rowtrac_AFS_Connect_Series_FS_22.png",
+    "image": "img/Case_IH_Steiger_Rowtrac_AFS_Connect_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/steigerRowtrac/steigerRowtrac.xml",
     "mass": 13620,
     "attacherTypes": [
@@ -25418,7 +25418,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Case_IH_Steiger_Rowtrac_AFS_Connect_Series_FS_22.png"
+      "FS 22": "img/Case_IH_Steiger_Rowtrac_AFS_Connect_Series_FS_22.webp"
     }
   },
   {
@@ -25438,7 +25438,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_3020_TerraFlex_25FT_FS_25.png",
+    "image": "img/Case_IH_3020_TerraFlex_25FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/terraFlex3020/terraFlex3020.xml",
     "mass": 2400,
     "fillTypes": [
@@ -25448,8 +25448,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Case_IH_3020_TerraFlex_25FT_FS_25.png",
-      "FS 22": "img/Case_IH_3020_TerraFlex_25FT_FS_22.png"
+      "FS 25": "img/Case_IH_3020_TerraFlex_25FT_FS_25.webp",
+      "FS 22": "img/Case_IH_3020_TerraFlex_25FT_FS_22.webp"
     }
   },
   {
@@ -25469,7 +25469,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_3050_TerraFlex_28FT_FS_25.png",
+    "image": "img/Case_IH_3050_TerraFlex_28FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/terraFlex3050_28/terraFlex3050_28.xml",
     "mass": 2650,
     "fillTypes": [
@@ -25479,8 +25479,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Case_IH_3050_TerraFlex_28FT_FS_25.png",
-      "FS 22": "img/Case_IH_3050_TerraFlex_28FT_FS_22.png"
+      "FS 25": "img/Case_IH_3050_TerraFlex_28FT_FS_25.webp",
+      "FS 22": "img/Case_IH_3050_TerraFlex_28FT_FS_22.webp"
     }
   },
   {
@@ -25502,7 +25502,7 @@ const machines = [
     "dlcTags": [
       "FS 25: New Holland CR10.90 Pack"
     ],
-    "image": "img/Case_IH_3050_TerraFlex_41FT_FS_25.png",
+    "image": "img/Case_IH_3050_TerraFlex_41FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/terraFlex3050_41/terraFlex3050_41.xml",
     "mass": 3900,
     "fillTypes": [
@@ -25512,8 +25512,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Case_IH_3050_TerraFlex_41FT_FS_25.png",
-      "FS 22": "img/Case_IH_3050_TerraFlex_41FT_FS_22.png"
+      "FS 25": "img/Case_IH_3050_TerraFlex_41FT_FS_25.webp",
+      "FS 22": "img/Case_IH_3050_TerraFlex_41FT_FS_22.webp"
     }
   },
   {
@@ -25532,7 +25532,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Claas_CARAT_140_TD_FS_22.png",
+    "image": "img/Claas_CARAT_140_TD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/claas/carat/carat.xml",
     "mass": 4400,
     "fillTypes": [
@@ -25542,7 +25542,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Claas_CARAT_140_TD_FS_22.png"
+      "FS 22": "img/Claas_CARAT_140_TD_FS_22.webp"
     }
   },
   {
@@ -25562,7 +25562,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_CONVIO_FLEX_1080_FS_25.png",
+    "image": "img/Claas_CONVIO_FLEX_1080_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/convioFlex1080/convioFlex1080.xml",
     "mass": 2600,
     "fillTypes": [
@@ -25572,8 +25572,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Claas_CONVIO_FLEX_1080_FS_25.png",
-      "FS 22": "img/Claas_CONVIO_FLEX_1080_FS_22.png"
+      "FS 25": "img/Claas_CONVIO_FLEX_1080_FS_25.webp",
+      "FS 22": "img/Claas_CONVIO_FLEX_1080_FS_22.webp"
     }
   },
   {
@@ -25593,7 +25593,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_CONVIO_FLEX_1380_FS_25.png",
+    "image": "img/Claas_CONVIO_FLEX_1380_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/convioFlex1380/convioFlex1380.xml",
     "mass": 4500,
     "fillTypes": [
@@ -25603,8 +25603,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Claas_CONVIO_FLEX_1380_FS_25.png",
-      "FS 22": "img/Claas_CONVIO_FLEX_1380_FS_22.png"
+      "FS 25": "img/Claas_CONVIO_FLEX_1380_FS_25.webp",
+      "FS 22": "img/Claas_CONVIO_FLEX_1380_FS_22.webp"
     }
   },
   {
@@ -25626,15 +25626,15 @@ const machines = [
     "dlcTags": [
       "FS 25: CLAAS Liner 4900"
     ],
-    "image": "img/Claas_LINER_4900_BUSINESS_FS_25.png",
+    "image": "img/Claas_LINER_4900_BUSINESS_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/liner4900/liner4900.xml",
     "mass": 5505,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Claas_LINER_4900_BUSINESS_FS_25.png",
-      "FS 22": "img/Claas_LINER_4900_BUSINESS_FS_22.png"
+      "FS 25": "img/Claas_LINER_4900_BUSINESS_FS_25.webp",
+      "FS 22": "img/Claas_LINER_4900_BUSINESS_FS_22.webp"
     }
   },
   {
@@ -25653,7 +25653,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Claas_TORION_1511_FS_22.png",
+    "image": "img/Claas_TORION_1511_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/claas/torion1511/torion1511.xml",
     "mass": 13420,
     "attacherTypes": [
@@ -25661,7 +25661,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Claas_TORION_1511_FS_22.png"
+      "FS 22": "img/Claas_TORION_1511_FS_22.webp"
     }
   },
   {
@@ -25683,7 +25683,7 @@ const machines = [
     "dlcTags": [
       "FS 25: CLAAS TRION 750-720 Pack"
     ],
-    "image": "img/Claas_TRION_750-720_FS_25.png",
+    "image": "img/Claas_TRION_750-720_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/trion750/trion750.xml",
     "mass": 14824,
     "fillTypes": [
@@ -25694,8 +25694,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Claas_TRION_750-720_FS_25.png",
-      "FS 22": "img/Claas_TRION_750-720_FS_22.png"
+      "FS 25": "img/Claas_TRION_750-720_FS_25.webp",
+      "FS 22": "img/Claas_TRION_750-720_FS_22.webp"
     }
   },
   {
@@ -25717,7 +25717,7 @@ const machines = [
     "dlcTags": [
       "FS 25: CLAAS XERION 5000-4500"
     ],
-    "image": "img/Claas_XERION_5000-4500_FS_25.png",
+    "image": "img/Claas_XERION_5000-4500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/xerion5000/xerion5000.xml",
     "mass": 13935,
     "attacherTypes": [
@@ -25726,8 +25726,8 @@ const machines = [
       "trailerSaddled"
     ],
     "images": {
-      "FS 25": "img/Claas_XERION_5000-4500_FS_25.png",
-      "FS 22": "img/Claas_XERION_5000-4500_FS_22.png"
+      "FS 25": "img/Claas_XERION_5000-4500_FS_25.webp",
+      "FS 22": "img/Claas_XERION_5000-4500_FS_22.webp"
     }
   },
   {
@@ -25746,14 +25746,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Dalbo_MaxiCut_600_FS_22.png",
+    "image": "img/Dalbo_MaxiCut_600_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/dalbo/maxicut600/maxicut600.xml",
     "mass": 3550,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Dalbo_MaxiCut_600_FS_22.png"
+      "FS 22": "img/Dalbo_MaxiCut_600_FS_22.webp"
     }
   },
   {
@@ -25773,7 +25773,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Dalbo_MaxiRoll_630_Greenline_FS_25.png",
+    "image": "img/Dalbo_MaxiRoll_630_Greenline_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/dalbo/maxiroll630Greenline/maxiroll630Greenline.xml",
     "mass": 4835,
     "fillTypes": [
@@ -25785,8 +25785,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Dalbo_MaxiRoll_630_Greenline_FS_25.png",
-      "FS 22": "img/Dalbo_MaxiRoll_630_Greenline_FS_22.png"
+      "FS 25": "img/Dalbo_MaxiRoll_630_Greenline_FS_25.webp",
+      "FS 22": "img/Dalbo_MaxiRoll_630_Greenline_FS_22.webp"
     }
   },
   {
@@ -25808,15 +25808,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Dalbo MegaRoll 2430"
     ],
-    "image": "img/Dalbo_Mega_Roll_2430_FS_25.png",
+    "image": "img/Dalbo_Mega_Roll_2430_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/dalbo/megaRoll2430/megaRoll2430.xml",
     "mass": 23100,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Dalbo_Mega_Roll_2430_FS_25.png",
-      "FS 22": "img/Dalbo_Mega_Roll_2430_FS_22.png"
+      "FS 25": "img/Dalbo_Mega_Roll_2430_FS_25.webp",
+      "FS 22": "img/Dalbo_Mega_Roll_2430_FS_22.webp"
     }
   },
   {
@@ -25835,14 +25835,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Dalbo_PowerRoll_1230_HD_FS_22.png",
+    "image": "img/Dalbo_PowerRoll_1230_HD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/dalbo/powerRoll1230/powerRoll1230.xml",
     "mass": 7340,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Dalbo_PowerRoll_1230_HD_FS_22.png"
+      "FS 22": "img/Dalbo_PowerRoll_1230_HD_FS_22.webp"
     }
   },
   {
@@ -25861,7 +25861,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Degelman_Rock_King_9600_FS_22.png",
+    "image": "img/Degelman_Rock_King_9600_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/degelman/rockKing/rockKing.xml",
     "mass": 6590,
     "fillTypes": [
@@ -25871,7 +25871,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Degelman_Rock_King_9600_FS_22.png"
+      "FS 22": "img/Degelman_Rock_King_9600_FS_22.webp"
     }
   },
   {
@@ -25890,7 +25890,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Degelman_Signature_7200_FS_22.png",
+    "image": "img/Degelman_Signature_7200_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/degelman/rockPicker/rockPicker.xml",
     "mass": 2710,
     "fillTypes": [
@@ -25900,7 +25900,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Degelman_Signature_7200_FS_22.png"
+      "FS 22": "img/Degelman_Signature_7200_FS_22.webp"
     }
   },
   {
@@ -25922,7 +25922,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Demco Series 2200"
     ],
-    "image": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_25.png",
+    "image": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/demco/series2200/series2200.xml",
     "mass": 15616,
     "fillTypes": [
@@ -25932,8 +25932,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_25.png",
-      "FS 22": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_22.png"
+      "FS 25": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_25.webp",
+      "FS 22": "img/Demco_2200_Dual_Auger_Grain_Cart_FS_22.webp"
     }
   },
   {
@@ -25952,7 +25952,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Demco_Side_Dump_FS_22.png",
+    "image": "img/Demco_Side_Dump_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/demco/sideDump/sideDump.xml",
     "mass": 7000,
     "fillTypes": [
@@ -25962,7 +25962,7 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 22": "img/Demco_Side_Dump_FS_22.png"
+      "FS 22": "img/Demco_Side_Dump_FS_22.webp"
     }
   },
   {
@@ -25982,15 +25982,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Demco_Steel_Drop_Deck_FS_25.png",
+    "image": "img/Demco_Steel_Drop_Deck_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/demco/steelDropDeck/steelDropDeck.xml",
     "mass": 6936,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Demco_Steel_Drop_Deck_FS_25.png",
-      "FS 22": "img/Demco_Steel_Drop_Deck_FS_22.png"
+      "FS 25": "img/Demco_Steel_Drop_Deck_FS_25.webp",
+      "FS 22": "img/Demco_Steel_Drop_Deck_FS_22.webp"
     }
   },
   {
@@ -26009,10 +26009,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Topliner_4090_s_FS_22.png",
+    "image": "img/Deutz-Fahr_Topliner_4090_s_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/header4090/header4090.xml",
     "images": {
-      "FS 22": "img/Deutz-Fahr_Topliner_4090_s_FS_22.png"
+      "FS 22": "img/Deutz-Fahr_Topliner_4090_s_FS_22.webp"
     }
   },
   {
@@ -26032,7 +26032,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Series_7_TTV_HD_FS_25.png",
+    "image": "img/Deutz-Fahr_Series_7_TTV_HD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/series7/series7.xml",
     "mass": 8500,
     "attacherTypes": [
@@ -26041,8 +26041,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Deutz-Fahr_Series_7_TTV_HD_FS_25.png",
-      "FS 22": "img/Deutz-Fahr_Series_7_TTV_HD_FS_22.png"
+      "FS 25": "img/Deutz-Fahr_Series_7_TTV_HD_FS_25.webp",
+      "FS 22": "img/Deutz-Fahr_Series_7_TTV_HD_FS_22.webp"
     }
   },
   {
@@ -26062,7 +26062,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Series_8_TTV_FS_25.png",
+    "image": "img/Deutz-Fahr_Series_8_TTV_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/series8/series8.xml",
     "mass": 8620,
     "attacherTypes": [
@@ -26070,8 +26070,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Deutz-Fahr_Series_8_TTV_FS_25.png",
-      "FS 22": "img/Deutz-Fahr_Series_8_TTV_FS_22.png"
+      "FS 25": "img/Deutz-Fahr_Series_8_TTV_FS_25.webp",
+      "FS 22": "img/Deutz-Fahr_Series_8_TTV_FS_22.webp"
     }
   },
   {
@@ -26090,7 +26090,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Topliner_4090_HTS_FS_22.png",
+    "image": "img/Deutz-Fahr_Topliner_4090_HTS_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/topLiner4090/topLiner4090.xml",
     "mass": 8300,
     "fillTypes": [
@@ -26101,7 +26101,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Deutz-Fahr_Topliner_4090_HTS_FS_22.png"
+      "FS 22": "img/Deutz-Fahr_Topliner_4090_HTS_FS_22.webp"
     }
   },
   {
@@ -26120,7 +26120,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Düvelsdorf_MSS_3700_FS_22.png",
+    "image": "img/Düvelsdorf_MSS_3700_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/duevelsdorf/mss3700/mss3700.xml",
     "mass": 725,
     "fillTypes": [
@@ -26131,7 +26131,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Düvelsdorf_MSS_3700_FS_22.png"
+      "FS 22": "img/Düvelsdorf_MSS_3700_FS_22.webp"
     }
   },
   {
@@ -26150,14 +26150,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Düvelsdorf_2600_FS_22.png",
+    "image": "img/Düvelsdorf_2600_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/duevelsdorf/silagewalze2600/silagewalze2600.xml",
     "mass": 2000,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Düvelsdorf_2600_FS_22.png"
+      "FS 22": "img/Düvelsdorf_2600_FS_22.webp"
     }
   },
   {
@@ -26176,14 +26176,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Düvelsdorf_3000_FS_22.png",
+    "image": "img/Düvelsdorf_3000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/duevelsdorf/silagewalze3000/silagewalze3000.xml",
     "mass": 2800,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Düvelsdorf_3000_FS_22.png"
+      "FS 22": "img/Düvelsdorf_3000_FS_22.webp"
     }
   },
   {
@@ -26202,14 +26202,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_CHOPSTAR_5-90__ROW-GUARD_FS_22.png",
+    "image": "img/Einböck_CHOPSTAR_5-90__ROW-GUARD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/einboeck/chopstar590RowGuard/chopstar590RowGuard.xml",
     "mass": 2472,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Einböck_CHOPSTAR_5-90__ROW-GUARD_FS_22.png"
+      "FS 22": "img/Einböck_CHOPSTAR_5-90__ROW-GUARD_FS_22.webp"
     }
   },
   {
@@ -26228,14 +26228,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_AEROSTAR-EXACT_600_FS_22.png",
+    "image": "img/Einböck_AEROSTAR-EXACT_600_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/einboeck/exact600/exact600.xml",
     "mass": 940,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Einböck_AEROSTAR-EXACT_600_FS_22.png"
+      "FS 22": "img/Einböck_AEROSTAR-EXACT_600_FS_22.webp"
     }
   },
   {
@@ -26255,7 +26255,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_25.png",
+    "image": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/einboeck/pneumaticstarPro1200/pneumaticstarPro1200.xml",
     "mass": 3700,
     "fillTypes": [
@@ -26268,8 +26268,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_25.png",
-      "FS 22": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_22.png"
+      "FS 25": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_25.webp",
+      "FS 22": "img/Einböck_PNEUMATICSTAR-PRO_1200_FS_22.webp"
     }
   },
   {
@@ -26289,15 +26289,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Elho_Duett_7300_FS_25.png",
+    "image": "img/Elho_Duett_7300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/elho/duett7300/duett7300.xml",
     "mass": 2700,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Elho_Duett_7300_FS_25.png",
-      "FS 22": "img/Elho_Duett_7300_FS_22.png"
+      "FS 25": "img/Elho_Duett_7300_FS_25.webp",
+      "FS 22": "img/Elho_Duett_7300_FS_22.webp"
     }
   },
   {
@@ -26317,7 +26317,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Elho_Scorpio_550_FS_25.png",
+    "image": "img/Elho_Scorpio_550_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/elho/scorpio550/scorpio550.xml",
     "mass": 6220,
     "fillTypes": [
@@ -26327,8 +26327,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Elho_Scorpio_550_FS_25.png",
-      "FS 22": "img/Elho_Scorpio_550_FS_22.png"
+      "FS 25": "img/Elho_Scorpio_550_FS_25.webp",
+      "FS 22": "img/Elho_Scorpio_550_FS_22.webp"
     }
   },
   {
@@ -26351,7 +26351,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Faresin_PF_224_Plus_FS_25.png",
+    "image": "img/Faresin_PF_224_Plus_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/faresin/pf224/pf224.xml",
     "mass": 7920,
     "fillTypes": [
@@ -26361,8 +26361,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Faresin_PF_224_Plus_FS_25.png",
-      "FS 22": "img/Faresin_PF_224_Plus_FS_22.png"
+      "FS 25": "img/Faresin_PF_224_Plus_FS_25.webp",
+      "FS 22": "img/Faresin_PF_224_Plus_FS_22.webp"
     }
   },
   {
@@ -26385,15 +26385,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_25.png",
+    "image": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/faresin/pf226/pf226.xml",
     "mass": 16390,
     "fillTypes": [
       "MIXERWAGON"
     ],
     "images": {
-      "FS 25": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_25.png",
-      "FS 22": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_22.png"
+      "FS 25": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_25.webp",
+      "FS 22": "img/Faresin_Leader_PF_226_Plus_Ecomode_FS_22.webp"
     }
   },
   {
@@ -26412,7 +26412,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Faresin_626_Classic_52_FS_22.png",
+    "image": "img/Faresin_626_Classic_52_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/faresin/telehandler626/telehandler626.xml",
     "mass": 4370,
     "attacherTypes": [
@@ -26420,7 +26420,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Faresin_626_Classic_52_FS_22.png"
+      "FS 22": "img/Faresin_626_Classic_52_FS_22.webp"
     }
   },
   {
@@ -26439,7 +26439,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Faresin_626_FULL_ELECTRIC_FS_22.png",
+    "image": "img/Faresin_626_FULL_ELECTRIC_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/faresin/telehandler626/telehandler626Electric.xml",
     "mass": 4370,
     "attacherTypes": [
@@ -26447,7 +26447,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Faresin_626_FULL_ELECTRIC_FS_22.png"
+      "FS 22": "img/Faresin_626_FULL_ELECTRIC_FS_22.webp"
     }
   },
   {
@@ -26466,14 +26466,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Farmax_DRP_300_Perfect_FS_22.png",
+    "image": "img/Farmax_DRP_300_Perfect_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/farmax/drp300Perfect/drp300Perfect.xml",
     "mass": 1800,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Farmax_DRP_300_Perfect_FS_22.png"
+      "FS 22": "img/Farmax_DRP_300_Perfect_FS_22.webp"
     }
   },
   {
@@ -26492,14 +26492,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Farmax_KRG_250_FS_22.png",
+    "image": "img/Farmax_KRG_250_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/farmax/krg/krg.xml",
     "mass": 4900,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Farmax_KRG_250_FS_22.png"
+      "FS 22": "img/Farmax_KRG_250_FS_22.webp"
     }
   },
   {
@@ -26519,15 +26519,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Farmax_Rapide_450_Trailed_FS_25.png",
+    "image": "img/Farmax_Rapide_450_Trailed_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/farmax/rapidTrailed/rapidTrailed.xml",
     "mass": 7300,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Farmax_Rapide_450_Trailed_FS_25.png",
-      "FS 22": "img/Farmax_Rapide_450_Trailed_FS_22.png"
+      "FS 25": "img/Farmax_Rapide_450_Trailed_FS_25.webp",
+      "FS 22": "img/Farmax_Rapide_450_Trailed_FS_22.webp"
     }
   },
   {
@@ -26546,14 +26546,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Farmet_Kompaktomat_1570_Max_FS_22.png",
+    "image": "img/Farmet_Kompaktomat_1570_Max_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/farmet/kompaktomat1570Max/kompaktomat1570Max.xml",
     "mass": 11390,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Farmet_Kompaktomat_1570_Max_FS_22.png"
+      "FS 22": "img/Farmet_Kompaktomat_1570_Max_FS_22.webp"
     }
   },
   {
@@ -26573,7 +26573,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_DPW_1800_FS_25.png",
+    "image": "img/Farmtech_DPW_1800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/dpw1800/dpw1800.xml",
     "mass": 1800,
     "fillTypes": [
@@ -26584,8 +26584,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Farmtech_DPW_1800_FS_25.png",
-      "FS 22": "img/Farmtech_DPW_1800_FS_22.png"
+      "FS 25": "img/Farmtech_DPW_1800_FS_25.webp",
+      "FS 22": "img/Farmtech_DPW_1800_FS_22.webp"
     }
   },
   {
@@ -26604,7 +26604,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_Fortis_3000_FS_22.png",
+    "image": "img/Farmtech_Fortis_3000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/fortis3000/fortis3000.xml",
     "mass": 8950,
     "fillTypes": [
@@ -26615,7 +26615,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Farmtech_Fortis_3000_FS_22.png"
+      "FS 22": "img/Farmtech_Fortis_3000_FS_22.webp"
     }
   },
   {
@@ -26637,7 +26637,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_Polycis_1550_FS_22.png",
+    "image": "img/Farmtech_Polycis_1550_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/polycis1550/polycis1550.xml",
     "mass": 6100,
     "fillTypes": [
@@ -26647,7 +26647,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Farmtech_Polycis_1550_FS_22.png"
+      "FS 22": "img/Farmtech_Polycis_1550_FS_22.webp"
     }
   },
   {
@@ -26670,7 +26670,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_Supercis_800_FS_25.png",
+    "image": "img/Farmtech_Supercis_800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/supercis800/supercis800.xml",
     "mass": 2175,
     "fillTypes": [
@@ -26680,8 +26680,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Farmtech_Supercis_800_FS_25.png",
-      "FS 22": "img/Farmtech_Supercis_800_FS_22.png"
+      "FS 25": "img/Farmtech_Supercis_800_FS_25.webp",
+      "FS 22": "img/Farmtech_Supercis_800_FS_22.webp"
     }
   },
   {
@@ -26701,7 +26701,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_Variofex_750_FS_25.png",
+    "image": "img/Farmtech_Variofex_750_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/variofex750/variofex750.xml",
     "mass": 2526,
     "fillTypes": [
@@ -26711,8 +26711,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Farmtech_Variofex_750_FS_25.png",
-      "FS 22": "img/Farmtech_Variofex_750_FS_22.png"
+      "FS 25": "img/Farmtech_Variofex_750_FS_25.webp",
+      "FS 22": "img/Farmtech_Variofex_750_FS_22.webp"
     }
   },
   {
@@ -26734,7 +26734,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Fendt_DynaFlex_9255_40FT_FS_25.png",
+    "image": "img/Fendt_DynaFlex_9255_40FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/dynaFlex9255/dynaFlex9255.xml",
     "mass": 3300,
     "fillTypes": [
@@ -26744,8 +26744,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Fendt_DynaFlex_9255_40FT_FS_25.png",
-      "FS 22": "img/Fendt_DynaFlex_9255_40FT_FS_22.png"
+      "FS 25": "img/Fendt_DynaFlex_9255_40FT_FS_25.webp",
+      "FS 22": "img/Fendt_DynaFlex_9255_40FT_FS_22.webp"
     }
   },
   {
@@ -26767,7 +26767,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Fendt_IDEAL_FS_25.png",
+    "image": "img/Fendt_IDEAL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/ideal/ideal.xml",
     "mass": 18150,
     "fillTypes": [
@@ -26778,8 +26778,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fendt_IDEAL_FS_25.png",
-      "FS 22": "img/Fendt_IDEAL_FS_22.png"
+      "FS 25": "img/Fendt_IDEAL_FS_25.webp",
+      "FS 22": "img/Fendt_IDEAL_FS_22.webp"
     }
   },
   {
@@ -26801,7 +26801,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Fendt_IDEAL_ParaLevel_FS_25.png",
+    "image": "img/Fendt_IDEAL_ParaLevel_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/ideal/idealPL.xml",
     "mass": 18150,
     "fillTypes": [
@@ -26812,8 +26812,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fendt_IDEAL_ParaLevel_FS_25.png",
-      "FS 22": "img/Fendt_IDEAL_ParaLevel_FS_22.png"
+      "FS 25": "img/Fendt_IDEAL_ParaLevel_FS_25.webp",
+      "FS 22": "img/Fendt_IDEAL_ParaLevel_FS_22.webp"
     }
   },
   {
@@ -26832,7 +26832,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Katana_650_FS_22.png",
+    "image": "img/Fendt_Katana_650_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fendt/katana650/katana650.xml",
     "mass": 13100,
     "fillTypes": [
@@ -26845,7 +26845,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Fendt_Katana_650_FS_22.png"
+      "FS 22": "img/Fendt_Katana_650_FS_22.webp"
     }
   },
   {
@@ -26865,7 +26865,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_1100_Vario_MT_FS_25.png",
+    "image": "img/Fendt_1100_Vario_MT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/mt1100/mt1100.xml",
     "mass": 19590,
     "attacherTypes": [
@@ -26873,8 +26873,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fendt_1100_Vario_MT_FS_25.png",
-      "FS 22": "img/Fendt_1100_Vario_MT_FS_22.png"
+      "FS 25": "img/Fendt_1100_Vario_MT_FS_25.webp",
+      "FS 22": "img/Fendt_1100_Vario_MT_FS_22.webp"
     }
   },
   {
@@ -26896,7 +26896,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Fendt_PowerFlow_40FT_FS_25.png",
+    "image": "img/Fendt_PowerFlow_40FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/powerFlow/powerFlow.xml",
     "mass": 3300,
     "fillTypes": [
@@ -26906,8 +26906,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Fendt_PowerFlow_40FT_FS_25.png",
-      "FS 22": "img/Fendt_PowerFlow_40FT_FS_22.png"
+      "FS 25": "img/Fendt_PowerFlow_40FT_FS_25.webp",
+      "FS 22": "img/Fendt_PowerFlow_40FT_FS_22.webp"
     }
   },
   {
@@ -26929,7 +26929,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Fendt_PowerFlow_30FT_FS_25.png",
+    "image": "img/Fendt_PowerFlow_30FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/powerFlow30FT/powerFlow30FT.xml",
     "mass": 3500,
     "fillTypes": [
@@ -26939,8 +26939,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Fendt_PowerFlow_30FT_FS_25.png",
-      "FS 22": "img/Fendt_PowerFlow_30FT_FS_22.png"
+      "FS 25": "img/Fendt_PowerFlow_30FT_FS_25.webp",
+      "FS 22": "img/Fendt_PowerFlow_30FT_FS_22.webp"
     }
   },
   {
@@ -26960,7 +26960,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Rotana_160_V_Combi_FS_25.png",
+    "image": "img/Fendt_Rotana_160_V_Combi_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/rotana160V/rotana160V.xml",
     "mass": 6290,
     "fillTypes": [
@@ -26970,8 +26970,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fendt_Rotana_160_V_Combi_FS_25.png",
-      "FS 22": "img/Fendt_Rotana_160_V_Combi_FS_22.png"
+      "FS 25": "img/Fendt_Rotana_160_V_Combi_FS_25.webp",
+      "FS 22": "img/Fendt_Rotana_160_V_Combi_FS_22.webp"
     }
   },
   {
@@ -26990,7 +26990,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Squadra_1290_UD_FS_22.png",
+    "image": "img/Fendt_Squadra_1290_UD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fendt/squadra1290UD/squadra1290UD.xml",
     "mass": 12400,
     "fillTypes": [
@@ -27000,7 +27000,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Fendt_Squadra_1290_UD_FS_22.png"
+      "FS 22": "img/Fendt_Squadra_1290_UD_FS_22.webp"
     }
   },
   {
@@ -27020,7 +27020,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_200_V_Vario_FS_25.png",
+    "image": "img/Fendt_200_V_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/vario200/vario200.xml",
     "mass": 2760,
     "attacherTypes": [
@@ -27028,8 +27028,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fendt_200_V_Vario_FS_25.png",
-      "FS 22": "img/Fendt_200_V_Vario_FS_22.png"
+      "FS 25": "img/Fendt_200_V_Vario_FS_25.webp",
+      "FS 22": "img/Fendt_200_V_Vario_FS_22.webp"
     }
   },
   {
@@ -27048,7 +27048,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_900_Vario_Black_Beauty_FS_22.png",
+    "image": "img/Fendt_900_Vario_Black_Beauty_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fendt/vario900/vario900_blackBeauty.xml",
     "mass": 9555,
     "attacherTypes": [
@@ -27056,7 +27056,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Fendt_900_Vario_Black_Beauty_FS_22.png"
+      "FS 22": "img/Fendt_900_Vario_Black_Beauty_FS_22.webp"
     }
   },
   {
@@ -27076,7 +27076,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_ASW_271_FS_25.png",
+    "image": "img/Fliegl_ASW_271_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/asw271/asw271.xml",
     "mass": 6690,
     "fillTypes": [
@@ -27087,8 +27087,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fliegl_ASW_271_FS_25.png",
-      "FS 22": "img/Fliegl_ASW_271_FS_22.png"
+      "FS 25": "img/Fliegl_ASW_271_FS_25.webp",
+      "FS 22": "img/Fliegl_ASW_271_FS_22.webp"
     }
   },
   {
@@ -27108,15 +27108,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_DTS_59_FS_25.png",
+    "image": "img/Fliegl_DTS_59_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/dts59/dts59.xml",
     "mass": 6100,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fliegl_DTS_59_FS_25.png",
-      "FS 22": "img/Fliegl_DTS_59_FS_22.png"
+      "FS 25": "img/Fliegl_DTS_59_FS_25.webp",
+      "FS 22": "img/Fliegl_DTS_59_FS_22.webp"
     }
   },
   {
@@ -27136,15 +27136,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Noah_TTW_140_FS_25.png",
+    "image": "img/Fliegl_Noah_TTW_140_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/noahTTW140/noahTTW140.xml",
     "mass": 2500,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fliegl_Noah_TTW_140_FS_25.png",
-      "FS 22": "img/Fliegl_Noah_TTW_140_FS_22.png"
+      "FS 25": "img/Fliegl_Noah_TTW_140_FS_25.webp",
+      "FS 22": "img/Fliegl_Noah_TTW_140_FS_22.webp"
     }
   },
   {
@@ -27167,7 +27167,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_25.png",
+    "image": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/pfw18000MaxxLinePlus/pfw18000MaxxLinePlus.xml",
     "mass": 8200,
     "fillTypes": [
@@ -27177,8 +27177,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_25.png",
-      "FS 22": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_22.png"
+      "FS 25": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_25.webp",
+      "FS 22": "img/Fliegl_PFW_18000_MaxxLine_Plus_FS_22.webp"
     }
   },
   {
@@ -27198,7 +27198,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Ruby_2000_FS_25.png",
+    "image": "img/Fliegl_Ruby_2000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/ruby/ruby.xml",
     "mass": 1070,
     "fillTypes": [
@@ -27208,8 +27208,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Fliegl_Ruby_2000_FS_25.png",
-      "FS 22": "img/Fliegl_Ruby_2000_FS_22.png"
+      "FS 25": "img/Fliegl_Ruby_2000_FS_25.webp",
+      "FS 22": "img/Fliegl_Ruby_2000_FS_22.webp"
     }
   },
   {
@@ -27228,14 +27228,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_silowalze_FS_22.png",
+    "image": "img/Fliegl_silowalze_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/silowalze/silowalze.xml",
     "mass": 2120,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Fliegl_silowalze_FS_22.png"
+      "FS 22": "img/Fliegl_silowalze_FS_22.webp"
     }
   },
   {
@@ -27254,7 +27254,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_TMK_273_FS_22.png",
+    "image": "img/Fliegl_TMK_273_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/tmk273/tmk273.xml",
     "mass": 7090,
     "fillTypes": [
@@ -27264,7 +27264,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Fliegl_TMK_273_FS_22.png"
+      "FS 22": "img/Fliegl_TMK_273_FS_22.webp"
     }
   },
   {
@@ -27284,7 +27284,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fuhrmann_LWS_12000_FS_25.png",
+    "image": "img/Fuhrmann_LWS_12000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fuhrmann/trailer12000L/trailer12000L.xml",
     "mass": 2712,
     "fillTypes": [
@@ -27294,8 +27294,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fuhrmann_LWS_12000_FS_25.png",
-      "FS 22": "img/Fuhrmann_LWS_12000_FS_22.png"
+      "FS 25": "img/Fuhrmann_LWS_12000_FS_25.webp",
+      "FS 22": "img/Fuhrmann_LWS_12000_FS_22.webp"
     }
   },
   {
@@ -27314,7 +27314,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Fuhrmann_MRWK_14500_FS_22.png",
+    "image": "img/Fuhrmann_MRWK_14500_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/fuhrmann/trailer14500L/trailer14500L.xml",
     "mass": 4075,
     "fillTypes": [
@@ -27324,7 +27324,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Fuhrmann_MRWK_14500_FS_22.png"
+      "FS 22": "img/Fuhrmann_MRWK_14500_FS_22.webp"
     }
   },
   {
@@ -27344,7 +27344,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fuhrmann_MRWK_6000_FS_25.png",
+    "image": "img/Fuhrmann_MRWK_6000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fuhrmann/trailer6000L/trailer6000L.xml",
     "mass": 1655,
     "fillTypes": [
@@ -27354,8 +27354,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Fuhrmann_MRWK_6000_FS_25.png",
-      "FS 22": "img/Fuhrmann_MRWK_6000_FS_22.png"
+      "FS 25": "img/Fuhrmann_MRWK_6000_FS_25.webp",
+      "FS 22": "img/Fuhrmann_MRWK_6000_FS_22.webp"
     }
   },
   {
@@ -27375,7 +27375,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_Evo_290_FS_25.png",
+    "image": "img/Grimme_Evo_290_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/evo290/evo290.xml",
     "mass": 11500,
     "fillTypes": [
@@ -27385,8 +27385,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Grimme_Evo_290_FS_25.png",
-      "FS 22": "img/Grimme_Evo_290_FS_22.png"
+      "FS 25": "img/Grimme_Evo_290_FS_25.webp",
+      "FS 22": "img/Grimme_Evo_290_FS_22.webp"
     }
   },
   {
@@ -27408,15 +27408,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Grimme Rexor 6300"
     ],
-    "image": "img/Grimme_Rexor_6300_Platinum_FS_25.png",
+    "image": "img/Grimme_Rexor_6300_Platinum_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/rexor6300/rexor6300.xml",
     "mass": 29970,
     "fillTypes": [
       "sugarBeet"
     ],
     "images": {
-      "FS 25": "img/Grimme_Rexor_6300_Platinum_FS_25.png",
-      "FS 22": "img/Grimme_Rexor_6300_Platinum_FS_22.png"
+      "FS 25": "img/Grimme_Rexor_6300_Platinum_FS_25.webp",
+      "FS 22": "img/Grimme_Rexor_6300_Platinum_FS_22.webp"
     }
   },
   {
@@ -27436,7 +27436,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_TC_816_FS_25.png",
+    "image": "img/Grimme_TC_816_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/tc816/tc816.xml",
     "mass": 650,
     "fillTypes": [
@@ -27447,8 +27447,8 @@ const machines = [
       "conveyor"
     ],
     "images": {
-      "FS 25": "img/Grimme_TC_816_FS_25.png",
-      "FS 22": "img/Grimme_TC_816_FS_22.png"
+      "FS 25": "img/Grimme_TC_816_FS_25.webp",
+      "FS 22": "img/Grimme_TC_816_FS_22.webp"
     }
   },
   {
@@ -27468,15 +27468,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_Ventor_4150_FS_25.png",
+    "image": "img/Grimme_Ventor_4150_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/ventor4150/ventor4150.xml",
     "mass": 27550,
     "fillTypes": [
       "potato"
     ],
     "images": {
-      "FS 25": "img/Grimme_Ventor_4150_FS_25.png",
-      "FS 22": "img/Grimme_Ventor_4150_FS_22.png"
+      "FS 25": "img/Grimme_Ventor_4150_FS_25.webp",
+      "FS 22": "img/Grimme_Ventor_4150_FS_22.webp"
     }
   },
   {
@@ -27496,7 +27496,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_AEON_5200_DELTA_FORCE_FS_25.png",
+    "image": "img/Hardi_AEON_5200_DELTA_FORCE_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hardi/aeon5200/aeon5200.xml",
     "mass": 5580,
     "fillTypes": [
@@ -27506,8 +27506,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Hardi_AEON_5200_DELTA_FORCE_FS_25.png",
-      "FS 22": "img/Hardi_AEON_5200_DELTA_FORCE_FS_22.png"
+      "FS 25": "img/Hardi_AEON_5200_DELTA_FORCE_FS_25.webp",
+      "FS 22": "img/Hardi_AEON_5200_DELTA_FORCE_FS_22.webp"
     }
   },
   {
@@ -27526,7 +27526,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_COMMANDER_4500_DELTA_FORCE_FS_22.png",
+    "image": "img/Hardi_COMMANDER_4500_DELTA_FORCE_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/hardi/commander4500DF/commander4500DF.xml",
     "mass": 4800,
     "fillTypes": [
@@ -27536,7 +27536,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Hardi_COMMANDER_4500_DELTA_FORCE_FS_22.png"
+      "FS 22": "img/Hardi_COMMANDER_4500_DELTA_FORCE_FS_22.webp"
     }
   },
   {
@@ -27556,7 +27556,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_MEGA_1200L_FS_25.png",
+    "image": "img/Hardi_MEGA_1200L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hardi/mega1200L/mega1200L.xml",
     "mass": 1500,
     "fillTypes": [
@@ -27566,8 +27566,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Hardi_MEGA_1200L_FS_25.png",
-      "FS 22": "img/Hardi_MEGA_1200L_FS_22.png"
+      "FS 25": "img/Hardi_MEGA_1200L_FS_25.webp",
+      "FS 22": "img/Hardi_MEGA_1200L_FS_22.webp"
     }
   },
   {
@@ -27587,7 +27587,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_MEGA_1200L_TANK_FS_25.png",
+    "image": "img/Hardi_MEGA_1200L_TANK_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hardi/mega1200L/mega1200LTank.xml",
     "mass": 350,
     "fillTypes": [
@@ -27597,8 +27597,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Hardi_MEGA_1200L_TANK_FS_25.png",
-      "FS 22": "img/Hardi_MEGA_1200L_TANK_FS_22.png"
+      "FS 25": "img/Hardi_MEGA_1200L_TANK_FS_25.webp",
+      "FS 22": "img/Hardi_MEGA_1200L_TANK_FS_22.webp"
     }
   },
   {
@@ -27618,7 +27618,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hardi_MERCURY_4000L_FS_25.png",
+    "image": "img/Hardi_MERCURY_4000L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hardi/mercury4000L/mercury4000L.xml",
     "mass": 724,
     "fillTypes": [
@@ -27628,8 +27628,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Hardi_MERCURY_4000L_FS_25.png",
-      "FS 22": "img/Hardi_MERCURY_4000L_FS_22.png"
+      "FS 25": "img/Hardi_MERCURY_4000L_FS_25.webp",
+      "FS 22": "img/Hardi_MERCURY_4000L_FS_22.webp"
     }
   },
   {
@@ -27651,7 +27651,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Hardi Navigator 4000 Delta Force"
     ],
-    "image": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_25.png",
+    "image": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hardi/navigator4000/navigator4000.xml",
     "mass": 3900,
     "fillTypes": [
@@ -27661,8 +27661,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_25.png",
-      "FS 22": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_22.png"
+      "FS 25": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_25.webp",
+      "FS 22": "img/Hardi_NAVIGATOR_4000_DELTA_FORCE_FS_22.webp"
     }
   },
   {
@@ -27682,7 +27682,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hawe_DST_16_FS_25.png",
+    "image": "img/Hawe_DST_16_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hawe/dst16/dst16.xml",
     "mass": 5880,
     "fillTypes": [
@@ -27692,8 +27692,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Hawe_DST_16_FS_25.png",
-      "FS 22": "img/Hawe_DST_16_FS_22.png"
+      "FS 25": "img/Hawe_DST_16_FS_25.webp",
+      "FS 22": "img/Hawe_DST_16_FS_22.webp"
     }
   },
   {
@@ -27713,7 +27713,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hawe_KUW_2000_FS_25.png",
+    "image": "img/Hawe_KUW_2000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hawe/kuw2000/kuw2000.xml",
     "mass": 8000,
     "fillTypes": [
@@ -27723,8 +27723,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Hawe_KUW_2000_FS_25.png",
-      "FS 22": "img/Hawe_KUW_2000_FS_22.png"
+      "FS 25": "img/Hawe_KUW_2000_FS_25.webp",
+      "FS 22": "img/Hawe_KUW_2000_FS_22.webp"
     }
   },
   {
@@ -27744,7 +27744,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Hawe_SUW_5000_FS_25.png",
+    "image": "img/Hawe_SUW_5000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hawe/suw5000/suw5000.xml",
     "mass": 10900,
     "fillTypes": [
@@ -27754,8 +27754,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Hawe_SUW_5000_FS_25.png",
-      "FS 22": "img/Hawe_SUW_5000_FS_22.png"
+      "FS 25": "img/Hawe_SUW_5000_FS_25.webp",
+      "FS 22": "img/Hawe_SUW_5000_FS_22.webp"
     }
   },
   {
@@ -27777,7 +27777,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Hawe ULW 4000"
     ],
-    "image": "img/Hawe_ULW_4000_FS_25.png",
+    "image": "img/Hawe_ULW_4000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/hawe/ulw4000/ulw4000.xml",
     "mass": 9600,
     "fillTypes": [
@@ -27787,8 +27787,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Hawe_ULW_4000_FS_25.png",
-      "FS 22": "img/Hawe_ULW_4000_FS_22.png"
+      "FS 25": "img/Hawe_ULW_4000_FS_25.webp",
+      "FS 22": "img/Hawe_ULW_4000_FS_22.webp"
     }
   },
   {
@@ -27810,7 +27810,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Heizomat HM 8-400 KLC"
     ],
-    "image": "img/Heizomat_HM_8-400_KLC_FS_25.png",
+    "image": "img/Heizomat_HM_8-400_KLC_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/heizomat/hm8400KLC/hm8400KLC.xml",
     "mass": 13910,
     "fillTypes": [
@@ -27820,8 +27820,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Heizomat_HM_8-400_KLC_FS_25.png",
-      "FS 22": "img/Heizomat_HM_8-400_KLC_FS_22.png"
+      "FS 25": "img/Heizomat_HM_8-400_KLC_FS_25.webp",
+      "FS 22": "img/Heizomat_HM_8-400_KLC_FS_22.webp"
     }
   },
   {
@@ -27840,7 +27840,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Holaras_HULK_300_FS_22.png",
+    "image": "img/Holaras_HULK_300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/holaras/hulk300/hulk300.xml",
     "mass": 1100,
     "fillTypes": [
@@ -27850,7 +27850,7 @@ const machines = [
       "wheelLoader"
     ],
     "images": {
-      "FS 22": "img/Holaras_HULK_300_FS_22.png"
+      "FS 22": "img/Holaras_HULK_300_FS_22.webp"
     }
   },
   {
@@ -27870,7 +27870,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Holaras_Stego_485_Pro_FS_25.png",
+    "image": "img/Holaras_Stego_485_Pro_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/holaras/stego485Pro/stego485Pro.xml",
     "mass": 2100,
     "attacherTypes": [
@@ -27878,8 +27878,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Holaras_Stego_485_Pro_FS_25.png",
-      "FS 22": "img/Holaras_Stego_485_Pro_FS_22.png"
+      "FS 25": "img/Holaras_Stego_485_Pro_FS_25.webp",
+      "FS 22": "img/Holaras_Stego_485_Pro_FS_22.webp"
     }
   },
   {
@@ -27898,14 +27898,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Joker_4_CT_FS_22.png",
+    "image": "img/Horsch_Joker_4_CT_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/horsch/joker4CT/joker4CT.xml",
     "mass": 1800,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Horsch_Joker_4_CT_FS_22.png"
+      "FS 22": "img/Horsch_Joker_4_CT_FS_22.webp"
     }
   },
   {
@@ -27924,14 +27924,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Terrano_3_FX_FS_22.png",
+    "image": "img/Horsch_Terrano_3_FX_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/horsch/terrano3FX/terrano3FX.xml",
     "mass": 1660,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Horsch_Terrano_3_FX_FS_22.png"
+      "FS 22": "img/Horsch_Terrano_3_FX_FS_22.webp"
     }
   },
   {
@@ -27950,7 +27950,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Iseki_TJV_985_FS_22.png",
+    "image": "img/Iseki_TJV_985_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/iseki/tjv/tjv.xml",
     "mass": 3045,
     "attacherTypes": [
@@ -27958,7 +27958,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Iseki_TJV_985_FS_22.png"
+      "FS 22": "img/Iseki_TJV_985_FS_22.webp"
     }
   },
   {
@@ -27978,7 +27978,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/JCB_541-70_AGRI_PRO_FS_25.png",
+    "image": "img/JCB_541-70_AGRI_PRO_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/jcb/series547/series547.xml",
     "mass": 7200,
     "attacherTypes": [
@@ -27986,8 +27986,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/JCB_541-70_AGRI_PRO_FS_25.png",
-      "FS 22": "img/JCB_541-70_AGRI_PRO_FS_22.png"
+      "FS 25": "img/JCB_541-70_AGRI_PRO_FS_25.webp",
+      "FS 22": "img/JCB_541-70_AGRI_PRO_FS_22.webp"
     }
   },
   {
@@ -28007,7 +28007,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_25.png",
+    "image": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/jenz/cobraHybrid/cobraHybrid.xml",
     "mass": 30215,
     "fillTypes": [
@@ -28017,8 +28017,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_25.png",
-      "FS 22": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_22.png"
+      "FS 25": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_25.webp",
+      "FS 22": "img/Jenz_HEM_922_DQ_Cobra_hybrid_FS_22.webp"
     }
   },
   {
@@ -28041,7 +28041,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_700M_FS_25.png",
+    "image": "img/John_Deere_700M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/frontloader700M/frontloader700M.xml",
     "mass": 1150,
     "attacherTypes": [
@@ -28049,8 +28049,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/John_Deere_700M_FS_25.png",
-      "FS 22": "img/John_Deere_700M_FS_22.png"
+      "FS 25": "img/John_Deere_700M_FS_25.webp",
+      "FS 22": "img/John_Deere_700M_FS_22.webp"
     }
   },
   {
@@ -28072,7 +28072,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere T560 Pack"
     ],
-    "image": "img/John_Deere_625X_FS_25.png",
+    "image": "img/John_Deere_625X_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/header625X/header625X.xml",
     "mass": 2500,
     "fillTypes": [
@@ -28082,8 +28082,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/John_Deere_625X_FS_25.png",
-      "FS 22": "img/John_Deere_625X_FS_22.png"
+      "FS 25": "img/John_Deere_625X_FS_25.webp",
+      "FS 22": "img/John_Deere_625X_FS_22.webp"
     }
   },
   {
@@ -28103,7 +28103,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_639_Premium_FS_25.png",
+    "image": "img/John_Deere_639_Premium_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/header639/header639.xml",
     "mass": 1100,
     "fillTypes": [
@@ -28113,8 +28113,8 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/John_Deere_639_Premium_FS_25.png",
-      "FS 22": "img/John_Deere_639_Premium_FS_22.png"
+      "FS 25": "img/John_Deere_639_Premium_FS_25.webp",
+      "FS 22": "img/John_Deere_639_Premium_FS_22.webp"
     }
   },
   {
@@ -28134,7 +28134,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_C16F_FS_25.png",
+    "image": "img/John_Deere_C16F_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/headerC16F/headerC16F.xml",
     "mass": 5000,
     "fillTypes": [
@@ -28144,8 +28144,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/John_Deere_C16F_FS_25.png",
-      "FS 22": "img/John_Deere_C16F_FS_22.png"
+      "FS 25": "img/John_Deere_C16F_FS_25.webp",
+      "FS 22": "img/John_Deere_C16F_FS_22.webp"
     }
   },
   {
@@ -28165,7 +28165,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_HD45X_FS_25.png",
+    "image": "img/John_Deere_HD45X_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/headerHD45X/headerHD45X.xml",
     "mass": 4300,
     "fillTypes": [
@@ -28175,8 +28175,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/John_Deere_HD45X_FS_25.png",
-      "FS 22": "img/John_Deere_HD45X_FS_22.png"
+      "FS 25": "img/John_Deere_HD45X_FS_25.webp",
+      "FS 22": "img/John_Deere_HD45X_FS_22.webp"
     }
   },
   {
@@ -28196,7 +28196,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_HD50F_FS_25.png",
+    "image": "img/John_Deere_HD50F_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/headerHD50F/headerHD50F.xml",
     "mass": 4700,
     "fillTypes": [
@@ -28206,8 +28206,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/John_Deere_HD50F_FS_25.png",
-      "FS 22": "img/John_Deere_HD50F_FS_22.png"
+      "FS 25": "img/John_Deere_HD50F_FS_25.webp",
+      "FS 22": "img/John_Deere_HD50F_FS_22.webp"
     }
   },
   {
@@ -28227,15 +28227,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_Laforge_EZ_1700_FS_25.png",
+    "image": "img/John_Deere_Laforge_EZ_1700_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/laforgeEZ/laforgeEZ.xml",
     "mass": 1700,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/John_Deere_Laforge_EZ_1700_FS_25.png",
-      "FS 22": "img/John_Deere_Laforge_EZ_1700_FS_22.png"
+      "FS 25": "img/John_Deere_Laforge_EZ_1700_FS_25.webp",
+      "FS 22": "img/John_Deere_Laforge_EZ_1700_FS_22.webp"
     }
   },
   {
@@ -28257,7 +28257,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere 1775NT"
     ],
-    "image": "img/John_Deere_1775NT_FS_25.png",
+    "image": "img/John_Deere_1775NT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/planter1775NT/planter1775NT.xml",
     "mass": 6400,
     "fillTypes": [
@@ -28268,8 +28268,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/John_Deere_1775NT_FS_25.png",
-      "FS 22": "img/John_Deere_1775NT_FS_22.png"
+      "FS 25": "img/John_Deere_1775NT_FS_25.webp",
+      "FS 22": "img/John_Deere_1775NT_FS_22.webp"
     }
   },
   {
@@ -28291,7 +28291,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere 4755"
     ],
-    "image": "img/John_Deere_4755_FS_25.png",
+    "image": "img/John_Deere_4755_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series4755/series4755.xml",
     "mass": 7110,
     "attacherTypes": [
@@ -28299,8 +28299,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/John_Deere_4755_FS_25.png",
-      "FS 22": "img/John_Deere_4755_FS_22.png"
+      "FS 25": "img/John_Deere_4755_FS_25.webp",
+      "FS 22": "img/John_Deere_4755_FS_22.webp"
     }
   },
   {
@@ -28322,7 +28322,7 @@ const machines = [
     "dlcTags": [
       "FS 25: John Deere 7810"
     ],
-    "image": "img/John_Deere_7810_FS_25.png",
+    "image": "img/John_Deere_7810_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series7810/series7810.xml",
     "mass": 5770,
     "attacherTypes": [
@@ -28331,8 +28331,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/John_Deere_7810_FS_25.png",
-      "FS 22": "img/John_Deere_7810_FS_22.png"
+      "FS 25": "img/John_Deere_7810_FS_25.webp",
+      "FS 22": "img/John_Deere_7810_FS_22.webp"
     }
   },
   {
@@ -28351,7 +28351,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_8RX_Series_FS_22.png",
+    "image": "img/John_Deere_8RX_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8RX/series8RX.xml",
     "mass": 13890,
     "attacherTypes": [
@@ -28359,7 +28359,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/John_Deere_8RX_Series_FS_22.png"
+      "FS 22": "img/John_Deere_8RX_Series_FS_22.webp"
     }
   },
   {
@@ -28378,7 +28378,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_9R_Series_FS_22.png",
+    "image": "img/John_Deere_9R_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series9R/series9R.xml",
     "mass": 16750,
     "attacherTypes": [
@@ -28386,7 +28386,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/John_Deere_9R_Series_FS_22.png"
+      "FS 22": "img/John_Deere_9R_Series_FS_22.webp"
     }
   },
   {
@@ -28405,7 +28405,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_9RT_Series_FS_22.png",
+    "image": "img/John_Deere_9RT_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series9RT/series9RT.xml",
     "mass": 17532,
     "attacherTypes": [
@@ -28413,7 +28413,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/John_Deere_9RT_Series_FS_22.png"
+      "FS 22": "img/John_Deere_9RT_Series_FS_22.webp"
     }
   },
   {
@@ -28433,7 +28433,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_X9_1100_FS_25.png",
+    "image": "img/John_Deere_X9_1100_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/x9_1100/x9_1100.xml",
     "mass": 16500,
     "fillTypes": [
@@ -28444,8 +28444,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/John_Deere_X9_1100_FS_25.png",
-      "FS 22": "img/John_Deere_X9_1100_FS_22.png"
+      "FS 25": "img/John_Deere_X9_1100_FS_25.webp",
+      "FS 22": "img/John_Deere_X9_1100_FS_22.webp"
     }
   },
   {
@@ -28465,15 +28465,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Jungheinrich_EFG_S50_FS_25.png",
+    "image": "img/Jungheinrich_EFG_S50_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/jungheinrich/efgS50S/efgS50S.xml",
     "mass": 8005,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Jungheinrich_EFG_S50_FS_25.png",
-      "FS 22": "img/Jungheinrich_EFG_S50_FS_22.png"
+      "FS 25": "img/Jungheinrich_EFG_S50_FS_25.webp",
+      "FS 22": "img/Jungheinrich_EFG_S50_FS_22.webp"
     }
   },
   {
@@ -28492,11 +28492,11 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Jungheinrich_ETV_216i_FS_22.png",
+    "image": "img/Jungheinrich_ETV_216i_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/jungheinrich/etv216i/etv216i.xml",
     "mass": 3210,
     "images": {
-      "FS 22": "img/Jungheinrich_ETV_216i_FS_22.png"
+      "FS 22": "img/Jungheinrich_ETV_216i_FS_22.webp"
     }
   },
   {
@@ -28516,7 +28516,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kaweco_Radium_255_FS_25.png",
+    "image": "img/Kaweco_Radium_255_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kaweco/radium255/radium255.xml",
     "mass": 7890,
     "fillTypes": [
@@ -28526,8 +28526,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Kaweco_Radium_255_FS_25.png",
-      "FS 22": "img/Kaweco_Radium_255_FS_22.png"
+      "FS 25": "img/Kaweco_Radium_255_FS_25.webp",
+      "FS 22": "img/Kaweco_Radium_255_FS_22.webp"
     }
   },
   {
@@ -28547,15 +28547,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kemper_comfortSupportWheel_FS_25.png",
+    "image": "img/Kemper_comfortSupportWheel_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kemper/comfortSupportWheel/comfortSupportWheel.xml",
     "mass": 1500,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kemper_comfortSupportWheel_FS_25.png",
-      "FS 22": "img/Kemper_comfortSupportWheel_FS_22.png"
+      "FS 25": "img/Kemper_comfortSupportWheel_FS_25.webp",
+      "FS 22": "img/Kemper_comfortSupportWheel_FS_22.webp"
     }
   },
   {
@@ -28575,7 +28575,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kemper_3003_FS_25.png",
+    "image": "img/Kemper_3003_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kemper/n3003/n3003.xml",
     "mass": 1100,
     "fillTypes": [
@@ -28585,8 +28585,8 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Kemper_3003_FS_25.png",
-      "FS 22": "img/Kemper_3003_FS_22.png"
+      "FS 25": "img/Kemper_3003_FS_25.webp",
+      "FS 22": "img/Kemper_3003_FS_22.webp"
     }
   },
   {
@@ -28606,15 +28606,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kesla_144ND_FS_25.png",
+    "image": "img/Kesla_144ND_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kesla/nd122/nd122.xml",
     "mass": 5130,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kesla_144ND_FS_25.png",
-      "FS 22": "img/Kesla_144ND_FS_22.png"
+      "FS 25": "img/Kesla_144ND_FS_25.webp",
+      "FS 22": "img/Kesla_144ND_FS_22.webp"
     }
   },
   {
@@ -28634,15 +28634,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kingston_Belvedere_FS_25.png",
+    "image": "img/Kingston_Belvedere_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kingstonTrailers/belvedere/belvedere.xml",
     "mass": 1670,
     "attacherTypes": [
       "semitrailerCar"
     ],
     "images": {
-      "FS 25": "img/Kingston_Belvedere_FS_25.png",
-      "FS 22": "img/Kingston_Belvedere_FS_22.png"
+      "FS 25": "img/Kingston_Belvedere_FS_25.webp",
+      "FS 22": "img/Kingston_Belvedere_FS_22.webp"
     }
   },
   {
@@ -28661,14 +28661,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kinze_Mach_Till_261_FS_22.png",
+    "image": "img/Kinze_Mach_Till_261_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kinze/machTill261/machTill261.xml",
     "mass": 10155,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Kinze_Mach_Till_261_FS_22.png"
+      "FS 22": "img/Kinze_Mach_Till_261_FS_22.webp"
     }
   },
   {
@@ -28688,15 +28688,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kinze_Mach_Till_412_FS_25.png",
+    "image": "img/Kinze_Mach_Till_412_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kinze/machTill401/machTill401.xml",
     "mass": 13625,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kinze_Mach_Till_412_FS_25.png",
-      "FS 22": "img/Kinze_Mach_Till_412_FS_22.png"
+      "FS 25": "img/Kinze_Mach_Till_412_FS_25.webp",
+      "FS 22": "img/Kinze_Mach_Till_412_FS_22.webp"
     }
   },
   {
@@ -28715,7 +28715,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kinze_3665_Blue_Drive_FS_22.png",
+    "image": "img/Kinze_3665_Blue_Drive_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kinze/planter3660/planter3660.xml",
     "mass": 9300,
     "fillTypes": [
@@ -28726,7 +28726,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Kinze_3665_Blue_Drive_FS_22.png"
+      "FS 22": "img/Kinze_3665_Blue_Drive_FS_22.webp"
     }
   },
   {
@@ -28746,7 +28746,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kinze_4905_Blue_Drive_FS_25.png",
+    "image": "img/Kinze_4905_Blue_Drive_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kinze/planter4900/planter4900.xml",
     "mass": 14140,
     "fillTypes": [
@@ -28758,8 +28758,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kinze_4905_Blue_Drive_FS_25.png",
-      "FS 22": "img/Kinze_4905_Blue_Drive_FS_22.png"
+      "FS 25": "img/Kinze_4905_Blue_Drive_FS_25.webp",
+      "FS 22": "img/Kinze_4905_Blue_Drive_FS_22.webp"
     }
   },
   {
@@ -28779,15 +28779,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Knoche_SPEEDMAX_560_FS_25.png",
+    "image": "img/Knoche_SPEEDMAX_560_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/knoche/zunslerschreck/zunslerschreck.xml",
     "mass": 2300,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Knoche_SPEEDMAX_560_FS_25.png",
-      "FS 22": "img/Knoche_SPEEDMAX_560_FS_22.png"
+      "FS 25": "img/Knoche_SPEEDMAX_560_FS_25.webp",
+      "FS 22": "img/Knoche_SPEEDMAX_560_FS_22.webp"
     }
   },
   {
@@ -28806,14 +28806,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Köckerling_Allrounder_Flatline_600_FS_22.png",
+    "image": "img/Köckerling_Allrounder_Flatline_600_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/koeckerling/allrounderFlatline600/allrounderFlatline600.xml",
     "mass": 7275,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Köckerling_Allrounder_Flatline_600_FS_22.png"
+      "FS 22": "img/Köckerling_Allrounder_Flatline_600_FS_22.webp"
     }
   },
   {
@@ -28832,14 +28832,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Köckerling_Rebell_Classic_600T_FS_22.png",
+    "image": "img/Köckerling_Rebell_Classic_600T_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/koeckerling/rebellClassic600T/rebellClassic600T.xml",
     "mass": 5786,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Köckerling_Rebell_Classic_600T_FS_22.png"
+      "FS 22": "img/Köckerling_Rebell_Classic_600T_FS_22.webp"
     }
   },
   {
@@ -28858,14 +28858,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Köckerling_Vector_570-800_FS_22.png",
+    "image": "img/Köckerling_Vector_570-800_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/koeckerling/vector570/vector570.xml",
     "mass": 6000,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Köckerling_Vector_570-800_FS_22.png"
+      "FS 22": "img/Köckerling_Vector_570-800_FS_22.webp"
     }
   },
   {
@@ -28887,15 +28887,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kongskilde Mower Pack"
     ],
-    "image": "img/Kongskilde_GXF_3605_P_FS_25.png",
+    "image": "img/Kongskilde_GXF_3605_P_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kongskilde/gxf3605p/gxf3605p.xml",
     "mass": 1260,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kongskilde_GXF_3605_P_FS_25.png",
-      "FS 22": "img/Kongskilde_GXF_3605_P_FS_22.png"
+      "FS 25": "img/Kongskilde_GXF_3605_P_FS_25.webp",
+      "FS 22": "img/Kongskilde_GXF_3605_P_FS_22.webp"
     }
   },
   {
@@ -28917,15 +28917,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kongskilde Mower Pack"
     ],
-    "image": "img/Kongskilde_GXT_13005_P_FS_25.png",
+    "image": "img/Kongskilde_GXT_13005_P_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kongskilde/gxt13005P/gxt13005P.xml",
     "mass": 6245,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kongskilde_GXT_13005_P_FS_25.png",
-      "FS 22": "img/Kongskilde_GXT_13005_P_FS_22.png"
+      "FS 25": "img/Kongskilde_GXT_13005_P_FS_25.webp",
+      "FS 22": "img/Kongskilde_GXT_13005_P_FS_22.webp"
     }
   },
   {
@@ -28947,7 +28947,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_FRC_55_FS_22.png",
+    "image": "img/Kotte_FRC_55_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kotte/frc55/frc55.xml",
     "mass": 3500,
     "fillTypes": [
@@ -28957,7 +28957,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Kotte_FRC_55_FS_22.png"
+      "FS 22": "img/Kotte_FRC_55_FS_22.webp"
     }
   },
   {
@@ -28980,7 +28980,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_FRC_65_FS_25.png",
+    "image": "img/Kotte_FRC_65_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kotte/frc65/frc65.xml",
     "mass": 4000,
     "fillTypes": [
@@ -28990,8 +28990,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kotte_FRC_65_FS_25.png",
-      "FS 22": "img/Kotte_FRC_65_FS_22.png"
+      "FS 25": "img/Kotte_FRC_65_FS_25.webp",
+      "FS 22": "img/Kotte_FRC_65_FS_22.webp"
     }
   },
   {
@@ -29014,7 +29014,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kotte_PQ_32000_FS_25.png",
+    "image": "img/Kotte_PQ_32000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kotte/pq32000/pq32000.xml",
     "mass": 15375,
     "fillTypes": [
@@ -29025,8 +29025,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kotte_PQ_32000_FS_25.png",
-      "FS 22": "img/Kotte_PQ_32000_FS_22.png"
+      "FS 25": "img/Kotte_PQ_32000_FS_25.webp",
+      "FS 22": "img/Kotte_PQ_32000_FS_22.webp"
     }
   },
   {
@@ -29046,7 +29046,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_Big_Body_750_S_FS_25.png",
+    "image": "img/Krampe_Big_Body_750_S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krampe/bigBodyS750/bigBodyS750.xml",
     "mass": 6800,
     "fillTypes": [
@@ -29056,8 +29056,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Krampe_Big_Body_750_S_FS_25.png",
-      "FS 22": "img/Krampe_Big_Body_750_S_FS_22.png"
+      "FS 25": "img/Krampe_Big_Body_750_S_FS_25.webp",
+      "FS 22": "img/Krampe_Big_Body_750_S_FS_22.webp"
     }
   },
   {
@@ -29077,7 +29077,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_HALFPIPE_HP_20_FS_25.png",
+    "image": "img/Krampe_HALFPIPE_HP_20_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krampe/hp20/hp20.xml",
     "mass": 5300,
     "fillTypes": [
@@ -29087,8 +29087,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Krampe_HALFPIPE_HP_20_FS_25.png",
-      "FS 22": "img/Krampe_HALFPIPE_HP_20_FS_22.png"
+      "FS 25": "img/Krampe_HALFPIPE_HP_20_FS_25.webp",
+      "FS 22": "img/Krampe_HALFPIPE_HP_20_FS_22.webp"
     }
   },
   {
@@ -29108,7 +29108,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_SKS_30-1050_FS_25.png",
+    "image": "img/Krampe_SKS_30-1050_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krampe/sks30_150/sks30_150.xml",
     "mass": 6870,
     "fillTypes": [
@@ -29118,8 +29118,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Krampe_SKS_30-1050_FS_25.png",
-      "FS 22": "img/Krampe_SKS_30-1050_FS_22.png"
+      "FS 25": "img/Krampe_SKS_30-1050_FS_25.webp",
+      "FS 22": "img/Krampe_SKS_30-1050_FS_22.webp"
     }
   },
   {
@@ -29141,7 +29141,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Kröger MUK 303"
     ],
-    "image": "img/Kröger_MUK_303_FS_25.png",
+    "image": "img/Kröger_MUK_303_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kroeger/muk303/muk303.xml",
     "mass": 5700,
     "fillTypes": [
@@ -29151,8 +29151,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Kröger_MUK_303_FS_25.png",
-      "FS 22": "img/Kröger_MUK_303_FS_22.png"
+      "FS 25": "img/Kröger_MUK_303_FS_25.webp",
+      "FS 22": "img/Kröger_MUK_303_FS_22.webp"
     }
   },
   {
@@ -29172,7 +29172,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kröger_PWO_24_FS_25.png",
+    "image": "img/Kröger_PWO_24_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kroeger/pwo24/pwo24.xml",
     "mass": 1800,
     "fillTypes": [
@@ -29183,8 +29183,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kröger_PWO_24_FS_25.png",
-      "FS 22": "img/Kröger_PWO_24_FS_22.png"
+      "FS 25": "img/Kröger_PWO_24_FS_25.webp",
+      "FS 22": "img/Kröger_PWO_24_FS_22.webp"
     }
   },
   {
@@ -29204,7 +29204,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_BiG_Pack_1290_HDP_VC_FS_25.png",
+    "image": "img/Krone_BiG_Pack_1290_HDP_VC_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/bigPack1290HDPVC/bigPack1290HDPVC.xml",
     "mass": 12080,
     "fillTypes": [
@@ -29215,8 +29215,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Krone_BiG_Pack_1290_HDP_VC_FS_25.png",
-      "FS 22": "img/Krone_BiG_Pack_1290_HDP_VC_FS_22.png"
+      "FS 25": "img/Krone_BiG_Pack_1290_HDP_VC_FS_25.webp",
+      "FS 22": "img/Krone_BiG_Pack_1290_HDP_VC_FS_22.webp"
     }
   },
   {
@@ -29236,7 +29236,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_GX_520_FS_25.png",
+    "image": "img/Krone_GX_520_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/gx520/gx520.xml",
     "mass": 10100,
     "fillTypes": [
@@ -29246,8 +29246,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Krone_GX_520_FS_25.png",
-      "FS 22": "img/Krone_GX_520_FS_22.png"
+      "FS 25": "img/Krone_GX_520_FS_25.webp",
+      "FS 22": "img/Krone_GX_520_FS_22.webp"
     }
   },
   {
@@ -29267,15 +29267,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kronetrailer_Profi_Liner_FS_25.png",
+    "image": "img/Kronetrailer_Profi_Liner_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/profiLiner/profiLiner.xml",
     "mass": 7000,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Kronetrailer_Profi_Liner_FS_25.png",
-      "FS 22": "img/Kronetrailer_Profi_Liner_FS_22.png"
+      "FS 25": "img/Kronetrailer_Profi_Liner_FS_25.webp",
+      "FS 22": "img/Kronetrailer_Profi_Liner_FS_22.webp"
     }
   },
   {
@@ -29295,15 +29295,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_Swadro_TS_970_FS_25.png",
+    "image": "img/Krone_Swadro_TS_970_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/swadroTS970/swadroTS970.xml",
     "mass": 3040,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Krone_Swadro_TS_970_FS_25.png",
-      "FS 22": "img/Krone_Swadro_TS_970_FS_22.png"
+      "FS 25": "img/Krone_Swadro_TS_970_FS_25.webp",
+      "FS 22": "img/Krone_Swadro_TS_970_FS_22.webp"
     }
   },
   {
@@ -29323,7 +29323,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_25.png",
+    "image": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/btfr6030/btfr6030.xml",
     "mass": 5400,
     "fillTypes": [
@@ -29334,8 +29334,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_25.png",
-      "FS 22": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_22.png"
+      "FS 25": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_25.webp",
+      "FS 22": "img/Kuhn_HR_6040_RCS__BTFR_6030_FS_22.webp"
     }
   },
   {
@@ -29355,7 +29355,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_ESPRO_6000_RC_FS_25.png",
+    "image": "img/Kuhn_ESPRO_6000_RC_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/espro6000RC/espro6000RC.xml",
     "mass": 8770,
     "fillTypes": [
@@ -29367,8 +29367,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_ESPRO_6000_RC_FS_25.png",
-      "FS 22": "img/Kuhn_ESPRO_6000_RC_FS_22.png"
+      "FS 25": "img/Kuhn_ESPRO_6000_RC_FS_25.webp",
+      "FS 22": "img/Kuhn_ESPRO_6000_RC_FS_22.webp"
     }
   },
   {
@@ -29390,15 +29390,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn GA 15131"
     ],
-    "image": "img/Kuhn_GA_15131_FS_25.png",
+    "image": "img/Kuhn_GA_15131_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/ga15131/ga15131.xml",
     "mass": 5640,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GA_15131_FS_25.png",
-      "FS 22": "img/Kuhn_GA_15131_FS_22.png"
+      "FS 25": "img/Kuhn_GA_15131_FS_25.webp",
+      "FS 22": "img/Kuhn_GA_15131_FS_22.webp"
     }
   },
   {
@@ -29418,15 +29418,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GA_4731_FS_25.png",
+    "image": "img/Kuhn_GA_4731_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/ga4731/ga4731.xml",
     "mass": 1090,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GA_4731_FS_25.png",
-      "FS 22": "img/Kuhn_GA_4731_FS_22.png"
+      "FS 25": "img/Kuhn_GA_4731_FS_25.webp",
+      "FS 22": "img/Kuhn_GA_4731_FS_22.webp"
     }
   },
   {
@@ -29446,15 +29446,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GMD_3123_F_FS_25.png",
+    "image": "img/Kuhn_GMD_3123_F_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/gmd3123F/gmd3123F.xml",
     "mass": 745,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GMD_3123_F_FS_25.png",
-      "FS 22": "img/Kuhn_GMD_3123_F_FS_22.png"
+      "FS 25": "img/Kuhn_GMD_3123_F_FS_25.webp",
+      "FS 22": "img/Kuhn_GMD_3123_F_FS_22.webp"
     }
   },
   {
@@ -29474,15 +29474,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_GMD_8730-FF_FS_25.png",
+    "image": "img/Kuhn_GMD_8730-FF_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/gmd8730/gmd8730.xml",
     "mass": 1150,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_GMD_8730-FF_FS_25.png",
-      "FS 22": "img/Kuhn_GMD_8730-FF_FS_22.png"
+      "FS 25": "img/Kuhn_GMD_8730-FF_FS_25.webp",
+      "FS 22": "img/Kuhn_GMD_8730-FF_FS_22.webp"
     }
   },
   {
@@ -29504,15 +29504,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn HR 4040 + VENTA 4030"
     ],
-    "image": "img/Kuhn_HR_4040_FS_25.png",
+    "image": "img/Kuhn_HR_4040_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/hr4040/hr4040.xml",
     "mass": 1550,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_HR_4040_FS_25.png",
-      "FS 22": "img/Kuhn_HR_4040_FS_22.png"
+      "FS 25": "img/Kuhn_HR_4040_FS_25.webp",
+      "FS 22": "img/Kuhn_HR_4040_FS_22.webp"
     }
   },
   {
@@ -29532,15 +29532,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_HR_6040_RCS_FS_25.png",
+    "image": "img/Kuhn_HR_6040_RCS_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/hr6040RCS/hr6040RCS.xml",
     "mass": 4250,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_HR_6040_RCS_FS_25.png",
-      "FS 22": "img/Kuhn_HR_6040_RCS_FS_22.png"
+      "FS 25": "img/Kuhn_HR_6040_RCS_FS_25.webp",
+      "FS 22": "img/Kuhn_HR_6040_RCS_FS_22.webp"
     }
   },
   {
@@ -29559,7 +29559,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_MAXIMA_3_TIL_FS_22.png",
+    "image": "img/Kuhn_MAXIMA_3_TIL_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/maxima3TIL/maxima3TIL.xml",
     "mass": 2540,
     "fillTypes": [
@@ -29571,7 +29571,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Kuhn_MAXIMA_3_TIL_FS_22.png"
+      "FS 22": "img/Kuhn_MAXIMA_3_TIL_FS_22.webp"
     }
   },
   {
@@ -29593,15 +29593,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn MergeMaxx 950"
     ],
-    "image": "img/Kuhn_MERGE_MAXX_950_FS_25.png",
+    "image": "img/Kuhn_MERGE_MAXX_950_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/mergeMaxx950/mergeMaxx950.xml",
     "mass": 4660,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_MERGE_MAXX_950_FS_25.png",
-      "FS 22": "img/Kuhn_MERGE_MAXX_950_FS_22.png"
+      "FS 25": "img/Kuhn_MERGE_MAXX_950_FS_25.webp",
+      "FS 22": "img/Kuhn_MERGE_MAXX_950_FS_22.webp"
     }
   },
   {
@@ -29621,7 +29621,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_PRIMOR_15070_M_FS_25.png",
+    "image": "img/Kuhn_PRIMOR_15070_M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/primor15070/primor15070.xml",
     "mass": 5194,
     "fillTypes": [
@@ -29631,8 +29631,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kuhn_PRIMOR_15070_M_FS_25.png",
-      "FS 22": "img/Kuhn_PRIMOR_15070_M_FS_22.png"
+      "FS 25": "img/Kuhn_PRIMOR_15070_M_FS_25.webp",
+      "FS 22": "img/Kuhn_PRIMOR_15070_M_FS_22.webp"
     }
   },
   {
@@ -29652,15 +29652,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_PROLANDER_7500_FS_25.png",
+    "image": "img/Kuhn_PROLANDER_7500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/prolander7500/prolander7500.xml",
     "mass": 4325,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_PROLANDER_7500_FS_25.png",
-      "FS 22": "img/Kuhn_PROLANDER_7500_FS_22.png"
+      "FS 25": "img/Kuhn_PROLANDER_7500_FS_25.webp",
+      "FS 22": "img/Kuhn_PROLANDER_7500_FS_22.webp"
     }
   },
   {
@@ -29683,7 +29683,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_RA_142_FS_25.png",
+    "image": "img/Kuhn_RA_142_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/ra142/ra142.xml",
     "mass": 4920,
     "fillTypes": [
@@ -29693,8 +29693,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kuhn_RA_142_FS_25.png",
-      "FS 22": "img/Kuhn_RA_142_FS_22.png"
+      "FS 25": "img/Kuhn_RA_142_FS_25.webp",
+      "FS 22": "img/Kuhn_RA_142_FS_22.webp"
     }
   },
   {
@@ -29714,7 +29714,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_SB_1290_iD_FS_25.png",
+    "image": "img/Kuhn_SB_1290_iD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/sb1290ID/sb1290ID.xml",
     "mass": 11580,
     "fillTypes": [
@@ -29724,8 +29724,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Kuhn_SB_1290_iD_FS_25.png",
-      "FS 22": "img/Kuhn_SB_1290_iD_FS_22.png"
+      "FS 25": "img/Kuhn_SB_1290_iD_FS_25.webp",
+      "FS 22": "img/Kuhn_SB_1290_iD_FS_22.webp"
     }
   },
   {
@@ -29748,15 +29748,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_SPW_INTENSE_252_CL_FS_25.png",
+    "image": "img/Kuhn_SPW_INTENSE_252_CL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/spwIntense/spwIntense.xml",
     "mass": 15115,
     "fillTypes": [
       "MIXERWAGON"
     ],
     "images": {
-      "FS 25": "img/Kuhn_SPW_INTENSE_252_CL_FS_25.png",
-      "FS 22": "img/Kuhn_SPW_INTENSE_252_CL_FS_22.png"
+      "FS 25": "img/Kuhn_SPW_INTENSE_252_CL_FS_25.webp",
+      "FS 22": "img/Kuhn_SPW_INTENSE_252_CL_FS_22.webp"
     }
   },
   {
@@ -29776,7 +29776,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_VB_3190_FS_25.png",
+    "image": "img/Kuhn_VB_3190_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/vb3190/vb3190.xml",
     "mass": 3460,
     "fillTypes": [
@@ -29786,8 +29786,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Kuhn_VB_3190_FS_25.png",
-      "FS 22": "img/Kuhn_VB_3190_FS_22.png"
+      "FS 25": "img/Kuhn_VB_3190_FS_25.webp",
+      "FS 22": "img/Kuhn_VB_3190_FS_22.webp"
     }
   },
   {
@@ -29809,7 +29809,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn HR 4040 + VENTA 4030"
     ],
-    "image": "img/Kuhn_VENTA_4030_FS_25.png",
+    "image": "img/Kuhn_VENTA_4030_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/venta4030/venta4030.xml",
     "mass": 1330,
     "fillTypes": [
@@ -29820,8 +29820,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kuhn_VENTA_4030_FS_25.png",
-      "FS 22": "img/Kuhn_Venta_4030_FS_22.png"
+      "FS 25": "img/Kuhn_VENTA_4030_FS_25.webp",
+      "FS 22": "img/Kuhn_Venta_4030_FS_22.webp"
     }
   },
   {
@@ -29843,11 +29843,11 @@ const machines = [
     "dlcTags": [
       "FS 25: Kuhn HR 4040 + VENTA 4030"
     ],
-    "image": "img/Kuhn_HR_4040__VENTA_4030_FS_25.png",
+    "image": "img/Kuhn_HR_4040__VENTA_4030_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/venta4030/venta4030Bundle.xml",
     "images": {
-      "FS 25": "img/Kuhn_HR_4040__VENTA_4030_FS_25.png",
-      "FS 22": "img/Kuhn_HR_4040__VENTA_4030_FS_22.png"
+      "FS 25": "img/Kuhn_HR_4040__VENTA_4030_FS_25.webp",
+      "FS 22": "img/Kuhn_HR_4040__VENTA_4030_FS_22.webp"
     }
   },
   {
@@ -29866,7 +29866,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kverneland_DTX_300_AR_FS_22.png",
+    "image": "img/Kverneland_DTX_300_AR_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kverneland/dtx300AR/dtx300AR.xml",
     "mass": 2770,
     "fillTypes": [
@@ -29879,7 +29879,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Kverneland_DTX_300_AR_FS_22.png"
+      "FS 22": "img/Kverneland_DTX_300_AR_FS_22.webp"
     }
   },
   {
@@ -29901,15 +29901,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Kverneland Ecomat"
     ],
-    "image": "img/Kverneland_Ecomat_FS_25.png",
+    "image": "img/Kverneland_Ecomat_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kverneland/ecomat/ecomat.xml",
     "mass": 2830,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kverneland_Ecomat_FS_25.png",
-      "FS 22": "img/Kverneland_Ecomat_FS_22.png"
+      "FS 25": "img/Kverneland_Ecomat_FS_25.webp",
+      "FS 22": "img/Kverneland_Ecomat_FS_22.webp"
     }
   },
   {
@@ -29929,15 +29929,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kverneland_PW_100_-_12_FS_25.png",
+    "image": "img/Kverneland_PW_100_-_12_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kverneland/pw10012/pw10012.xml",
     "mass": 6720,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Kverneland_PW_100_-_12_FS_25.png",
-      "FS 22": "img/Kverneland_PW_100_-_12_FS_22.png"
+      "FS 25": "img/Kverneland_PW_100_-_12_FS_25.webp",
+      "FS 22": "img/Kverneland_PW_100_-_12_FS_22.webp"
     }
   },
   {
@@ -29956,7 +29956,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Kverneland_7850_C_FS_22.png",
+    "image": "img/Kverneland_7850_C_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/kverneland/wrapper7850C/wrapper7850C.xml",
     "mass": 790,
     "fillTypes": [
@@ -29966,7 +29966,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Kverneland_7850_C_FS_22.png"
+      "FS 22": "img/Kverneland_7850_C_FS_22.webp"
     }
   },
   {
@@ -29986,7 +29986,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lacotec_LH_II_FS_25.png",
+    "image": "img/Lacotec_LH_II_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lacotec/lhII/lhII.xml",
     "mass": 2900,
     "fillTypes": [
@@ -29997,8 +29997,8 @@ const machines = [
       "cutterHarvester"
     ],
     "images": {
-      "FS 25": "img/Lacotec_LH_II_FS_25.png",
-      "FS 22": "img/Lacotec_LH_II_FS_22.png"
+      "FS 25": "img/Lacotec_LH_II_FS_25.webp",
+      "FS 22": "img/Lacotec_LH_II_FS_22.webp"
     }
   },
   {
@@ -30020,7 +30020,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Landini Serie 7 Robo-Six"
     ],
-    "image": "img/Landini_Serie_7_Robo-Six_FS_25.png",
+    "image": "img/Landini_Serie_7_Robo-Six_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/landini/serie7RoboSix/serie7RoboSix.xml",
     "mass": 6740,
     "attacherTypes": [
@@ -30029,8 +30029,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Landini_Serie_7_Robo-Six_FS_25.png",
-      "FS 22": "img/Landini_Serie_7_Robo-Six_FS_22.png"
+      "FS 25": "img/Landini_Serie_7_Robo-Six_FS_25.webp",
+      "FS 22": "img/Landini_Serie_7_Robo-Six_FS_22.webp"
     }
   },
   {
@@ -30050,7 +30050,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Landini_REX_4_GT_FS_25.png",
+    "image": "img/Landini_REX_4_GT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/landini/seriesREX4/seriesREX4.xml",
     "mass": 2355,
     "attacherTypes": [
@@ -30058,8 +30058,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Landini_REX_4_GT_FS_25.png",
-      "FS 22": "img/Landini_REX_4_GT_FS_22.png"
+      "FS 25": "img/Landini_REX_4_GT_FS_25.webp",
+      "FS 22": "img/Landini_REX_4_GT_FS_22.webp"
     }
   },
   {
@@ -30078,14 +30078,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Karat_12-500_KUA_FS_22.png",
+    "image": "img/Lemken_Karat_12-500_KUA_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/lemken/karat12/karat12.xml",
     "mass": 5990,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Lemken_Karat_12-500_KUA_FS_22.png"
+      "FS 22": "img/Lemken_Karat_12-500_KUA_FS_22.webp"
     }
   },
   {
@@ -30105,15 +30105,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Koralin_9-840_FS_25.png",
+    "image": "img/Lemken_Koralin_9-840_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lemken/koralin9840/koralin9840.xml",
     "mass": 7760,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Lemken_Koralin_9-840_FS_25.png",
-      "FS 22": "img/Lemken_Koralin_9-840_FS_22.png"
+      "FS 25": "img/Lemken_Koralin_9-840_FS_25.webp",
+      "FS 22": "img/Lemken_Koralin_9-840_FS_22.webp"
     }
   },
   {
@@ -30133,15 +30133,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Smaragd_9-500K_FS_25.png",
+    "image": "img/Lemken_Smaragd_9-500K_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lemken/smaragd9_500k/smaragd9_500k — kopia.xml",
     "mass": 1170,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Lemken_Smaragd_9-500K_FS_25.png",
-      "FS 22": "img/Lemken_Smaragd_9-500K_FS_22.png"
+      "FS 25": "img/Lemken_Smaragd_9-500K_FS_25.webp",
+      "FS 22": "img/Lemken_Smaragd_9-500K_FS_22.webp"
     }
   },
   {
@@ -30161,7 +30161,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Module_X_Semi_FS_25.png",
+    "image": "img/Lizard_Module_X_Semi_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/moduleX/moduleX.xml",
     "mass": 4400,
     "fillTypes": [
@@ -30172,8 +30172,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lizard_Module_X_Semi_FS_25.png",
-      "FS 22": "img/Lizard_Module_X_Semi_FS_22.png"
+      "FS 25": "img/Lizard_Module_X_Semi_FS_25.webp",
+      "FS 22": "img/Lizard_Module_X_Semi_FS_22.webp"
     }
   },
   {
@@ -30192,7 +30192,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_1986_FS_22.png",
+    "image": "img/Lizard_Pickup_1986_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/lizard/pickup1986/pickup1986.xml",
     "mass": 1600,
     "attacherTypes": [
@@ -30200,7 +30200,7 @@ const machines = [
       "semitrailerCar"
     ],
     "images": {
-      "FS 22": "img/Lizard_Pickup_1986_FS_22.png"
+      "FS 22": "img/Lizard_Pickup_1986_FS_22.webp"
     }
   },
   {
@@ -30220,7 +30220,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Pickup_2017_FS_25.png",
+    "image": "img/Lizard_Pickup_2017_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/pickup2017/pickup2017.xml",
     "mass": 2200,
     "attacherTypes": [
@@ -30228,8 +30228,8 @@ const machines = [
       "semitrailerCar"
     ],
     "images": {
-      "FS 25": "img/Lizard_Pickup_2017_FS_25.png",
-      "FS 22": "img/Lizard_Pickup_2017_FS_22.png"
+      "FS 25": "img/Lizard_Pickup_2017_FS_25.webp",
+      "FS 22": "img/Lizard_Pickup_2017_FS_22.webp"
     }
   },
   {
@@ -30251,11 +30251,11 @@ const machines = [
     "dlcTags": [
       "FS 25: LodeKing Distinction Super-B"
     ],
-    "image": "img/Lodeking_Distinction_Super-B_FS_25.png",
+    "image": "img/Lodeking_Distinction_Super-B_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/distinctionSuperB/distinctionSuperB.xml",
     "images": {
-      "FS 25": "img/Lodeking_Distinction_Super-B_FS_25.png",
-      "FS 22": "img/Lodeking_Distinction_Super-B_FS_22.png"
+      "FS 25": "img/Lodeking_Distinction_Super-B_FS_25.webp",
+      "FS 22": "img/Lodeking_Distinction_Super-B_FS_22.webp"
     }
   },
   {
@@ -30277,7 +30277,7 @@ const machines = [
     "dlcTags": [
       "FS 25: LodeKing Distinction Super-B"
     ],
-    "image": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_25.png",
+    "image": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/distinctionSuperB/distinctionSuperB_back.xml",
     "mass": 5808,
     "fillTypes": [
@@ -30287,8 +30287,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_25.png",
-      "FS 22": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_22.png"
+      "FS 25": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_25.webp",
+      "FS 22": "img/Lodeking_Distinction_Super-B_Pull_trailer_FS_22.webp"
     }
   },
   {
@@ -30310,7 +30310,7 @@ const machines = [
     "dlcTags": [
       "FS 25: LodeKing Distinction Super-B"
     ],
-    "image": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_25.png",
+    "image": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/distinctionSuperB/distinctionSuperB_front.xml",
     "mass": 6712,
     "fillTypes": [
@@ -30320,8 +30320,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_25.png",
-      "FS 22": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_22.png"
+      "FS 25": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_25.webp",
+      "FS 22": "img/Lodeking_Distinction_Super-B_Lead_trailer_FS_22.webp"
     }
   },
   {
@@ -30341,7 +30341,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lodeking_Distinction_Triple_Hopper_FS_25.png",
+    "image": "img/Lodeking_Distinction_Triple_Hopper_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml",
     "mass": 7000,
     "fillTypes": [
@@ -30351,8 +30351,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lodeking_Distinction_Triple_Hopper_FS_25.png",
-      "FS 22": "img/Lodeking_Distinction_Triple_Hopper_FS_22.png"
+      "FS 25": "img/Lodeking_Distinction_Triple_Hopper_FS_25.webp",
+      "FS 22": "img/Lodeking_Distinction_Triple_Hopper_FS_22.webp"
     }
   },
   {
@@ -30372,15 +30372,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lodeking_Renown_Drop_Deck_FS_25.png",
+    "image": "img/Lodeking_Renown_Drop_Deck_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/renownTriAxleBeavertailLowDrop/renownTriAxleBeavertailLowDrop.xml",
     "mass": 8400,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Lodeking_Renown_Drop_Deck_FS_25.png",
-      "FS 22": "img/Lodeking_Renown_Drop_Deck_FS_22.png"
+      "FS 25": "img/Lodeking_Renown_Drop_Deck_FS_25.webp",
+      "FS 22": "img/Lodeking_Renown_Drop_Deck_FS_22.webp"
     }
   },
   {
@@ -30400,15 +30400,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Mack_Anthem_6x4_FS_25.png",
+    "image": "img/Mack_Anthem_6x4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mack/anthem/anthem.xml",
     "mass": 7250,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Mack_Anthem_6x4_FS_25.png",
-      "FS 22": "img/Mack_Anthem_6x4_FS_22.png"
+      "FS 25": "img/Mack_Anthem_6x4_FS_25.webp",
+      "FS 22": "img/Mack_Anthem_6x4_FS_22.webp"
     }
   },
   {
@@ -30428,15 +30428,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Mack_Mack_Black_Anthem_FS_25.png",
+    "image": "img/Mack_Mack_Black_Anthem_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mack/anthem/anthemBlack.xml",
     "mass": 7250,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Mack_Mack_Black_Anthem_FS_25.png",
-      "FS 22": "img/Mack_Mack_Black_Anthem_FS_22.png"
+      "FS 25": "img/Mack_Mack_Black_Anthem_FS_25.webp",
+      "FS 22": "img/Mack_Mack_Black_Anthem_FS_22.webp"
     }
   },
   {
@@ -30458,15 +30458,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Mack Pinnacle 6x4"
     ],
-    "image": "img/Mack_Pinnacle_6x4_FS_25.png",
+    "image": "img/Mack_Pinnacle_6x4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mack/pinnacle/pinnacle.xml",
     "mass": 6850,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Mack_Pinnacle_6x4_FS_25.png",
-      "FS 22": "img/Mack_Pinnacle_6x4_FS_22.png"
+      "FS 25": "img/Mack_Pinnacle_6x4_FS_25.webp",
+      "FS 22": "img/Mack_Pinnacle_6x4_FS_22.webp"
     }
   },
   {
@@ -30486,15 +30486,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Mack_Super-Liner_6x4_FS_25.png",
+    "image": "img/Mack_Super-Liner_6x4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mack/superliner1979/superliner1979.xml",
     "mass": 7250,
     "attacherTypes": [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Mack_Super-Liner_6x4_FS_25.png",
-      "FS 22": "img/Mack_Super-Liner_6x4_FS_22.png"
+      "FS 25": "img/Mack_Super-Liner_6x4_FS_25.webp",
+      "FS 22": "img/Mack_Super-Liner_6x4_FS_22.webp"
     }
   },
   {
@@ -30513,7 +30513,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Mahindra_Retriever_1000_FS_22.png",
+    "image": "img/Mahindra_Retriever_1000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/mahindra/retriever/retriever.xml",
     "mass": 779,
     "fillTypes": [
@@ -30524,7 +30524,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Mahindra_Retriever_1000_FS_22.png"
+      "FS 22": "img/Mahindra_Retriever_1000_FS_22.webp"
     }
   },
   {
@@ -30543,7 +30543,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MLT_625-75H_FS_22.png",
+    "image": "img/Manitou_MLT_625-75H_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/manitou/mlt625/mlt625.xml",
     "mass": 4600,
     "attacherTypes": [
@@ -30551,7 +30551,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Manitou_MLT_625-75H_FS_22.png"
+      "FS 22": "img/Manitou_MLT_625-75H_FS_22.webp"
     }
   },
   {
@@ -30570,7 +30570,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MLT_840-145_PS_FS_22.png",
+    "image": "img/Manitou_MLT_840-145_PS_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/manitou/mlt840/mlt840.xml",
     "mass": 7670,
     "attacherTypes": [
@@ -30578,7 +30578,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Manitou_MLT_840-145_PS_FS_22.png"
+      "FS 22": "img/Manitou_MLT_840-145_PS_FS_22.webp"
     }
   },
   {
@@ -30598,7 +30598,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_1840_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_1840_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/baler1840/baler1840.xml",
     "mass": 1400,
     "fillTypes": [
@@ -30608,8 +30608,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_1840_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_1840_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_1840_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_1840_FS_22.webp"
     }
   },
   {
@@ -30629,7 +30629,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/baler2370UHD/baler2370UHD.xml",
     "mass": 12400,
     "fillTypes": [
@@ -30639,8 +30639,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_2370_Ultra_HD_FS_22.webp"
     }
   },
   {
@@ -30660,7 +30660,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/baler4160V/baler4160V.xml",
     "mass": 6290,
     "fillTypes": [
@@ -30670,8 +30670,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_RB_4160V_Protec_FS_22.webp"
     }
   },
   {
@@ -30690,7 +30690,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_DynaFlex_9255_40FT_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_DynaFlex_9255_40FT_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/dynaFlex9255/dynaFlex9255.xml",
     "mass": 3300,
     "fillTypes": [
@@ -30700,7 +30700,7 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_DynaFlex_9255_40FT_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_DynaFlex_9255_40FT_FS_22.webp"
     }
   },
   {
@@ -30719,7 +30719,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_IDEAL_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_IDEAL_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/ideal/ideal.xml",
     "mass": 18150,
     "fillTypes": [
@@ -30730,7 +30730,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_IDEAL_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_IDEAL_FS_22.webp"
     }
   },
   {
@@ -30749,7 +30749,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_IDEAL_ParaLevel_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_IDEAL_ParaLevel_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/ideal/idealPL.xml",
     "mass": 18150,
     "fillTypes": [
@@ -30760,7 +30760,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_IDEAL_ParaLevel_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_IDEAL_ParaLevel_FS_22.webp"
     }
   },
   {
@@ -30779,7 +30779,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_PowerFlow_40FT_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_PowerFlow_40FT_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/powerFlow/powerFlow.xml",
     "mass": 3300,
     "fillTypes": [
@@ -30789,7 +30789,7 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_PowerFlow_40FT_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_PowerFlow_40FT_FS_22.webp"
     }
   },
   {
@@ -30811,7 +30811,7 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Massey_Ferguson_PowerFlow_30FT_FS_25.png",
+    "image": "img/Massey_Ferguson_PowerFlow_30FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/powerFlow30FT/powerFlow30FT.xml",
     "mass": 3500,
     "fillTypes": [
@@ -30821,8 +30821,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_PowerFlow_30FT_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_PowerFlow_30FT_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_PowerFlow_30FT_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_PowerFlow_30FT_FS_22.webp"
     }
   },
   {
@@ -30841,7 +30841,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_3670_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_3670_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series3670/series3670.xml",
     "mass": 5610,
     "attacherTypes": [
@@ -30850,7 +30850,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_3670_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_3670_FS_22.webp"
     }
   },
   {
@@ -30869,7 +30869,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_3700_AL_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_3700_AL_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series3700AL/series3700AL.xml",
     "mass": 2835,
     "attacherTypes": [
@@ -30878,7 +30878,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_3700_AL_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_3700_AL_FS_22.webp"
     }
   },
   {
@@ -30897,7 +30897,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_4700_M_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_4700_M_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series4700M/series4700M.xml",
     "mass": 3170,
     "attacherTypes": [
@@ -30906,7 +30906,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_4700_M_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_4700_M_FS_22.webp"
     }
   },
   {
@@ -30925,7 +30925,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_5S_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_5S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series5S/series5S.xml",
     "mass": 4555,
     "attacherTypes": [
@@ -30934,7 +30934,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_5S_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_5S_FS_22.webp"
     }
   },
   {
@@ -30953,7 +30953,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_6700_S_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_6700_S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series6700S/series6700S.xml",
     "mass": 5240,
     "attacherTypes": [
@@ -30962,7 +30962,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_6700_S_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_6700_S_FS_22.webp"
     }
   },
   {
@@ -30984,7 +30984,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Massey Ferguson Series 6S"
     ],
-    "image": "img/Massey_Ferguson_MF_6S_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_6S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series6S/series6S.xml",
     "mass": 6435,
     "attacherTypes": [
@@ -30993,8 +30993,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_6S_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_6S_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_6S_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_6S_FS_22.webp"
     }
   },
   {
@@ -31013,7 +31013,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_7710_S_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_7710_S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series7710S/series7710S.xml",
     "mass": 5185,
     "attacherTypes": [
@@ -31022,7 +31022,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_7710_S_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_7710_S_FS_22.webp"
     }
   },
   {
@@ -31041,7 +31041,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_7720_S_FS_22.png",
+    "image": "img/Massey_Ferguson_MF_7720_S_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series7720S/series7720S.xml",
     "mass": 6365,
     "attacherTypes": [
@@ -31050,7 +31050,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Massey_Ferguson_MF_7720_S_FS_22.png"
+      "FS 22": "img/Massey_Ferguson_MF_7720_S_FS_22.webp"
     }
   },
   {
@@ -31070,7 +31070,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_7S_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_7S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series7S/series7S.xml",
     "mass": 6375,
     "attacherTypes": [
@@ -31079,8 +31079,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_7S_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_7S_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_7S_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_7S_FS_22.webp"
     }
   },
   {
@@ -31102,7 +31102,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Massey Ferguson Series 8S"
     ],
-    "image": "img/Massey_Ferguson_MF_8S_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_8S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series8S/series8S.xml",
     "mass": 7210,
     "attacherTypes": [
@@ -31111,8 +31111,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_8S_FS_25.png",
-      "FS 22": "img/Massey_Ferguson_MF_8S_FS_22.png"
+      "FS 25": "img/Massey_Ferguson_MF_8S_FS_25.webp",
+      "FS 22": "img/Massey_Ferguson_MF_8S_FS_22.webp"
     }
   },
   {
@@ -31132,15 +31132,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/McCormack_baleGrab_FS_25.png",
+    "image": "img/McCormack_baleGrab_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mcCormack/baleGrab/baleGrab.xml",
     "mass": 600,
     "attacherTypes": [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/McCormack_baleGrab_FS_25.png",
-      "FS 22": "img/McCormack_baleGrab_FS_22.png"
+      "FS 25": "img/McCormack_baleGrab_FS_25.webp",
+      "FS 22": "img/McCormack_baleGrab_FS_22.webp"
     }
   },
   {
@@ -31160,7 +31160,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/McCormack_overtippingBucket_FS_25.png",
+    "image": "img/McCormack_overtippingBucket_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mcCormack/overtippingBucket/overtippingBucket.xml",
     "mass": 1700,
     "fillTypes": [
@@ -31171,8 +31171,8 @@ const machines = [
       "wheelLoader"
     ],
     "images": {
-      "FS 25": "img/McCormack_overtippingBucket_FS_25.png",
-      "FS 22": "img/McCormack_overtippingBucket_FS_22.png"
+      "FS 25": "img/McCormack_overtippingBucket_FS_25.webp",
+      "FS 22": "img/McCormack_overtippingBucket_FS_22.webp"
     }
   },
   {
@@ -31194,7 +31194,7 @@ const machines = [
     "dlcTags": [
       "FS 25: McCormick X7 VT-Drive"
     ],
-    "image": "img/McCormick_X7_VT-Drive_FS_25.png",
+    "image": "img/McCormick_X7_VT-Drive_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mcCormick/x7VTDrive/x7VTDrive.xml",
     "mass": 6710,
     "attacherTypes": [
@@ -31203,8 +31203,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/McCormick_X7_VT-Drive_FS_25.png",
-      "FS 22": "img/McCormick_X7_VT-Drive_FS_22.png"
+      "FS 25": "img/McCormick_X7_VT-Drive_FS_25.webp",
+      "FS 22": "img/McCormick_X7_VT-Drive_FS_22.webp"
     }
   },
   {
@@ -31224,7 +31224,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/McCormick_X8_VT-Drive_FS_25.png",
+    "image": "img/McCormick_X8_VT-Drive_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mcCormick/x8VTDrive/x8VTDrive.xml",
     "mass": 8900,
     "attacherTypes": [
@@ -31232,8 +31232,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/McCormick_X8_VT-Drive_FS_25.png",
-      "FS 22": "img/McCormick_X8_VT-Drive_FS_22.png"
+      "FS 25": "img/McCormick_X8_VT-Drive_FS_25.webp",
+      "FS 22": "img/McCormick_X8_VT-Drive_FS_22.webp"
     }
   },
   {
@@ -31253,7 +31253,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Conveyall_1690_FS_25.png",
+    "image": "img/Conveyall_1690_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/meridian/conveyAll1690/conveyAll1690.xml",
     "mass": 3800,
     "fillTypes": [
@@ -31263,8 +31263,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Conveyall_1690_FS_25.png",
-      "FS 22": "img/Conveyall_1690_FS_22.png"
+      "FS 25": "img/Conveyall_1690_FS_25.webp",
+      "FS 22": "img/Conveyall_1690_FS_22.webp"
     }
   },
   {
@@ -31284,7 +31284,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Conveyall_CST_1550_FS_25.png",
+    "image": "img/Conveyall_CST_1550_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/meridian/conveyAllCST1550/conveyAllCST1550.xml",
     "mass": 10400,
     "fillTypes": [
@@ -31294,8 +31294,8 @@ const machines = [
       "semitrailer"
     ],
     "images": {
-      "FS 25": "img/Conveyall_CST_1550_FS_25.png",
-      "FS 22": "img/Conveyall_CST_1550_FS_22.png"
+      "FS 25": "img/Conveyall_CST_1550_FS_25.webp",
+      "FS 22": "img/Conveyall_CST_1550_FS_22.webp"
     }
   },
   {
@@ -31315,7 +31315,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Meridian_TL_12-39_FS_25.png",
+    "image": "img/Meridian_TL_12-39_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/meridian/tl1239/tl1239.xml",
     "mass": 685,
     "fillTypes": [
@@ -31325,8 +31325,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Meridian_TL_12-39_FS_25.png",
-      "FS 22": "img/Meridian_TL_12-39_FS_22.png"
+      "FS 25": "img/Meridian_TL_12-39_FS_25.webp",
+      "FS 22": "img/Meridian_TL_12-39_FS_22.webp"
     }
   },
   {
@@ -31346,15 +31346,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N20T_FS_25.png",
+    "image": "img/Nardi_N20T_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n20T/n20T.xml",
     "mass": 1400,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N20T_FS_25.png",
-      "FS 22": "img/Nardi_N20T_FS_22.png"
+      "FS 25": "img/Nardi_N20T_FS_25.webp",
+      "FS 22": "img/Nardi_N20T_FS_22.webp"
     }
   },
   {
@@ -31373,14 +31373,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N40B_FS_22.png",
+    "image": "img/Nardi_N40B_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n40b/n40b.xml",
     "mass": 1600,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Nardi_N40B_FS_22.png"
+      "FS 22": "img/Nardi_N40B_FS_22.webp"
     }
   },
   {
@@ -31400,15 +31400,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N40BX_FS_25.png",
+    "image": "img/Nardi_N40BX_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n40bx/n40bx.xml",
     "mass": 2000,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N40BX_FS_25.png",
-      "FS 22": "img/Nardi_N40BX_FS_22.png"
+      "FS 25": "img/Nardi_N40BX_FS_25.webp",
+      "FS 22": "img/Nardi_N40BX_FS_22.webp"
     }
   },
   {
@@ -31427,14 +31427,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N60-30_FS_22.png",
+    "image": "img/Nardi_N60-30_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n60_30/n60_30.xml",
     "mass": 2000,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Nardi_N60-30_FS_22.png"
+      "FS 22": "img/Nardi_N60-30_FS_22.webp"
     }
   },
   {
@@ -31454,15 +31454,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N60-35_FS_25.png",
+    "image": "img/Nardi_N60-35_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n60_35/n60_35.xml",
     "mass": 2200,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N60-35_FS_25.png",
-      "FS 22": "img/Nardi_N60-35_FS_22.png"
+      "FS 25": "img/Nardi_N60-35_FS_25.webp",
+      "FS 22": "img/Nardi_N60-35_FS_22.webp"
     }
   },
   {
@@ -31481,14 +31481,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N60-40_FS_22.png",
+    "image": "img/Nardi_N60-40_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n60_40/n60_40.xml",
     "mass": 2400,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Nardi_N60-40_FS_22.png"
+      "FS 22": "img/Nardi_N60-40_FS_22.webp"
     }
   },
   {
@@ -31508,15 +31508,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N60-45_FS_25.png",
+    "image": "img/Nardi_N60-45_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n60_45/n60_45.xml",
     "mass": 2400,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N60-45_FS_25.png",
-      "FS 22": "img/Nardi_N60-45_FS_22.png"
+      "FS 25": "img/Nardi_N60-45_FS_25.webp",
+      "FS 22": "img/Nardi_N60-45_FS_22.webp"
     }
   },
   {
@@ -31536,15 +31536,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N70-30_FS_25.png",
+    "image": "img/Nardi_N70-30_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n70_30/n70_30.xml",
     "mass": 2000,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N70-30_FS_25.png",
-      "FS 22": "img/Nardi_N70-30_FS_22.png"
+      "FS 25": "img/Nardi_N70-30_FS_25.webp",
+      "FS 22": "img/Nardi_N70-30_FS_22.webp"
     }
   },
   {
@@ -31564,15 +31564,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Nardi_N70-40_FS_25.png",
+    "image": "img/Nardi_N70-40_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nardi/n70_40/n70_40.xml",
     "mass": 2400,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Nardi_N70-40_FS_25.png",
-      "FS 22": "img/Nardi_N70-40_FS_22.png"
+      "FS 25": "img/Nardi_N70-40_FS_25.webp",
+      "FS 22": "img/Nardi_N70-40_FS_22.webp"
     }
   },
   {
@@ -31594,7 +31594,7 @@ const machines = [
     "dlcTags": [
       "FS 25: CNH Square Balers Pack"
     ],
-    "image": "img/New_Holland_BigBaler_1290_High_Density_FS_25.png",
+    "image": "img/New_Holland_BigBaler_1290_High_Density_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/bigBaler1290HD/bigBaler1290HD.xml",
     "mass": 13590,
     "fillTypes": [
@@ -31604,8 +31604,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/New_Holland_BigBaler_1290_High_Density_FS_25.png",
-      "FS 22": "img/New_Holland_BigBaler_1290_High_Density_FS_22.png"
+      "FS 25": "img/New_Holland_BigBaler_1290_High_Density_FS_25.webp",
+      "FS 22": "img/New_Holland_BigBaler_1290_High_Density_FS_22.webp"
     }
   },
   {
@@ -31625,15 +31625,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_Braud_9070L_FS_25.png",
+    "image": "img/New_Holland_Braud_9070L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/braud9070L/braud9070L.xml",
     "mass": 7745,
     "fillTypes": [
       "GRAPE"
     ],
     "images": {
-      "FS 25": "img/New_Holland_Braud_9070L_FS_25.png",
-      "FS 22": "img/New_Holland_Braud_9070L_FS_22.png"
+      "FS 25": "img/New_Holland_Braud_9070L_FS_25.webp",
+      "FS 22": "img/New_Holland_Braud_9070L_FS_22.webp"
     }
   },
   {
@@ -31653,15 +31653,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_Braud_9090X_Olive_FS_25.png",
+    "image": "img/New_Holland_Braud_9090X_Olive_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/braud9090X/braud9090X.xml",
     "mass": 9175,
     "fillTypes": [
       "OLIVE"
     ],
     "images": {
-      "FS 25": "img/New_Holland_Braud_9090X_Olive_FS_25.png",
-      "FS 22": "img/New_Holland_Braud_9090X_Olive_FS_22.png"
+      "FS 25": "img/New_Holland_Braud_9090X_Olive_FS_25.webp",
+      "FS 22": "img/New_Holland_Braud_9090X_Olive_FS_22.webp"
     }
   },
   {
@@ -31680,14 +31680,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_C332_FS_22.png",
+    "image": "img/New_Holland_C332_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/c232/c232.xml",
     "mass": 3950,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 22": "img/New_Holland_C332_FS_22.png"
+      "FS 22": "img/New_Holland_C332_FS_22.webp"
     }
   },
   {
@@ -31707,7 +31707,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_CH770_FS_25.png",
+    "image": "img/New_Holland_CH770_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/chSeries/chSeries.xml",
     "mass": 12000,
     "fillTypes": [
@@ -31718,8 +31718,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/New_Holland_CH770_FS_25.png",
-      "FS 22": "img/New_Holland_CH770_FS_22.png"
+      "FS 25": "img/New_Holland_CH770_FS_25.webp",
+      "FS 22": "img/New_Holland_CH770_FS_22.webp"
     }
   },
   {
@@ -31739,11 +31739,11 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_980CR_18-30_FS_25.png",
+    "image": "img/New_Holland_980CR_18-30_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/cr980_1830/cr980_1830.xml",
     "images": {
-      "FS 25": "img/New_Holland_980CR_18-30_FS_25.png",
-      "FS 22": "img/New_Holland_980CR_18-30_FS_22.png"
+      "FS 25": "img/New_Holland_980CR_18-30_FS_25.webp",
+      "FS 22": "img/New_Holland_980CR_18-30_FS_22.webp"
     }
   },
   {
@@ -31763,7 +31763,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_980CR_8-30_FS_25.png",
+    "image": "img/New_Holland_980CR_8-30_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/cr980_830/cr980_830.xml",
     "mass": 3030,
     "fillTypes": [
@@ -31773,8 +31773,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/New_Holland_980CR_8-30_FS_25.png",
-      "FS 22": "img/New_Holland_980CR_8-30_FS_22.png"
+      "FS 25": "img/New_Holland_980CR_8-30_FS_25.webp",
+      "FS 22": "img/New_Holland_980CR_8-30_FS_22.webp"
     }
   },
   {
@@ -31793,7 +31793,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_CR_1090_Revelation_FS_22.png",
+    "image": "img/New_Holland_CR_1090_Revelation_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/crSeries/crSeries.xml",
     "mass": 21250,
     "fillTypes": [
@@ -31804,7 +31804,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/New_Holland_CR_1090_Revelation_FS_22.png"
+      "FS 22": "img/New_Holland_CR_1090_Revelation_FS_22.webp"
     }
   },
   {
@@ -31824,15 +31824,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_L318_FS_25.png",
+    "image": "img/New_Holland_L318_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/l218/l218.xml",
     "mass": 2430,
     "attacherTypes": [
       "skidSteer"
     ],
     "images": {
-      "FS 25": "img/New_Holland_L318_FS_25.png",
-      "FS 22": "img/New_Holland_L318_FS_22.png"
+      "FS 25": "img/New_Holland_L318_FS_25.webp",
+      "FS 22": "img/New_Holland_L318_FS_22.webp"
     }
   },
   {
@@ -31852,7 +31852,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_SuperFlex_25FT_FS_25.png",
+    "image": "img/New_Holland_SuperFlex_25FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/superFlex25/superFlex25.xml",
     "mass": 2400,
     "fillTypes": [
@@ -31862,8 +31862,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/New_Holland_SuperFlex_25FT_FS_25.png",
-      "FS 22": "img/New_Holland_SuperFlex_25FT_FS_22.png"
+      "FS 25": "img/New_Holland_SuperFlex_25FT_FS_25.webp",
+      "FS 22": "img/New_Holland_SuperFlex_25FT_FS_22.webp"
     }
   },
   {
@@ -31885,7 +31885,7 @@ const machines = [
     "dlcTags": [
       "FS 25: New Holland CR10.90 Pack"
     ],
-    "image": "img/New_Holland_3162_Superflex_Draper_45FT_FS_25.png",
+    "image": "img/New_Holland_3162_Superflex_Draper_45FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/superflexDraper45ft/superflexDraper45ft.xml",
     "mass": 4450,
     "fillTypes": [
@@ -31896,8 +31896,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/New_Holland_3162_Superflex_Draper_45FT_FS_25.png",
-      "FS 22": "img/New_Holland_3162_Superflex_Draper_45FT_FS_22.png"
+      "FS 25": "img/New_Holland_3162_Superflex_Draper_45FT_FS_25.webp",
+      "FS 22": "img/New_Holland_3162_Superflex_Draper_45FT_FS_22.webp"
     }
   },
   {
@@ -31916,7 +31916,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T7_HD_Series_FS_22.png",
+    "image": "img/New_Holland_T7_HD_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/t7/t7.xml",
     "mass": 8890,
     "attacherTypes": [
@@ -31924,7 +31924,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/New_Holland_T7_HD_Series_FS_22.png"
+      "FS 22": "img/New_Holland_T7_HD_Series_FS_22.webp"
     }
   },
   {
@@ -31944,7 +31944,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T8_GENESIS_Series_FS_25.png",
+    "image": "img/New_Holland_T8_GENESIS_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/t8/t8.xml",
     "mass": 10675,
     "attacherTypes": [
@@ -31952,8 +31952,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/New_Holland_T8_GENESIS_Series_FS_25.png",
-      "FS 22": "img/New_Holland_T8_GENESIS_Series_FS_22.png"
+      "FS 25": "img/New_Holland_T8_GENESIS_Series_FS_25.webp",
+      "FS 22": "img/New_Holland_T8_GENESIS_Series_FS_22.webp"
     }
   },
   {
@@ -31972,7 +31972,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T9_Tracks_Series_FS_22.png",
+    "image": "img/New_Holland_T9_Tracks_Series_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/t9Tracks/t9Tracks.xml",
     "mass": 16750,
     "attacherTypes": [
@@ -31980,7 +31980,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/New_Holland_T9_Tracks_Series_FS_22.png"
+      "FS 22": "img/New_Holland_T9_Tracks_Series_FS_22.webp"
     }
   },
   {
@@ -31999,7 +31999,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_TH742_Elite_FS_22.png",
+    "image": "img/New_Holland_TH742_Elite_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/th742/th742.xml",
     "mass": 7390,
     "attacherTypes": [
@@ -32007,7 +32007,7 @@ const machines = [
       "telehandler"
     ],
     "images": {
-      "FS 22": "img/New_Holland_TH742_Elite_FS_22.png"
+      "FS 22": "img/New_Holland_TH742_Elite_FS_22.webp"
     }
   },
   {
@@ -32027,15 +32027,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_TK480_Methane_Power_FS_25.png",
+    "image": "img/New_Holland_TK480_Methane_Power_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/tk4/tk4.xml",
     "mass": 1575,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/New_Holland_TK480_Methane_Power_FS_25.png",
-      "FS 22": "img/New_Holland_TK480_Methane_Power_FS_22.png"
+      "FS 25": "img/New_Holland_TK480_Methane_Power_FS_25.webp",
+      "FS 22": "img/New_Holland_TK480_Methane_Power_FS_22.webp"
     }
   },
   {
@@ -32055,7 +32055,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_Varifeed_28FT_FS_25.png",
+    "image": "img/New_Holland_Varifeed_28FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/varifeed28/varifeed28.xml",
     "mass": 2650,
     "fillTypes": [
@@ -32065,8 +32065,8 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 25": "img/New_Holland_Varifeed_28FT_FS_25.png",
-      "FS 22": "img/New_Holland_Varifeed_28FT_FS_22.png"
+      "FS 25": "img/New_Holland_Varifeed_28FT_FS_25.webp",
+      "FS 22": "img/New_Holland_Varifeed_28FT_FS_22.webp"
     }
   },
   {
@@ -32088,15 +32088,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Nordsten NS 3003"
     ],
-    "image": "img/Nordsten_HK_25_FS_25.png",
+    "image": "img/Nordsten_HK_25_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nordsten/hk25/hk25.xml",
     "mass": 935,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Nordsten_HK_25_FS_25.png",
-      "FS 22": "img/Nordsten_HK_25_FS_22.png"
+      "FS 25": "img/Nordsten_HK_25_FS_25.webp",
+      "FS 22": "img/Nordsten_HK_25_FS_22.webp"
     }
   },
   {
@@ -32118,7 +32118,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Nordsten NS 3003"
     ],
-    "image": "img/Nordsten_HK_25__NS_3030_FS_25.png",
+    "image": "img/Nordsten_HK_25__NS_3030_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/nordsten/ns3030/ns3030.xml",
     "mass": 1200,
     "fillTypes": [
@@ -32129,8 +32129,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Nordsten_HK_25__NS_3030_FS_25.png",
-      "FS 22": "img/Nordsten_HK_25__NS_3030_FS_22.png"
+      "FS 25": "img/Nordsten_HK_25__NS_3030_FS_25.webp",
+      "FS 22": "img/Nordsten_HK_25__NS_3030_FS_22.webp"
     }
   },
   {
@@ -32149,7 +32149,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Oxbo_AT5104_LNMS_FS_22.png",
+    "image": "img/Oxbo_AT5104_LNMS_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ploeger/at5104LNMS/at5104LNMS.xml",
     "mass": 20460,
     "fillTypes": [
@@ -32160,7 +32160,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Oxbo_AT5104_LNMS_FS_22.png"
+      "FS 22": "img/Oxbo_AT5104_LNMS_FS_22.webp"
     }
   },
   {
@@ -32180,15 +32180,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_HIT_1618_T_FS_25.png",
+    "image": "img/Pöttinger_HIT_1618_T_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/hit1618T/hit1618T.xml",
     "mass": 3150,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_HIT_1618_T_FS_25.png",
-      "FS 22": "img/Pöttinger_HIT_1618_T_FS_22.png"
+      "FS 25": "img/Pöttinger_HIT_1618_T_FS_25.webp",
+      "FS 22": "img/Pöttinger_HIT_1618_T_FS_22.webp"
     }
   },
   {
@@ -32207,7 +32207,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_IMPRESS_185VC_PRO_FS_22.png",
+    "image": "img/Pöttinger_IMPRESS_185VC_PRO_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/impress185VCPro/impress185VCPro.xml",
     "mass": 7370,
     "fillTypes": [
@@ -32217,7 +32217,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_IMPRESS_185VC_PRO_FS_22.png"
+      "FS 22": "img/Pöttinger_IMPRESS_185VC_PRO_FS_22.webp"
     }
   },
   {
@@ -32236,7 +32236,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_JUMBO_10020_D_COMBILINE_FS_22.png",
+    "image": "img/Pöttinger_JUMBO_10020_D_COMBILINE_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/jumbo10020Tridem/jumbo10020Tridem.xml",
     "mass": 11300,
     "fillTypes": [
@@ -32247,7 +32247,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_JUMBO_10020_D_COMBILINE_FS_22.png"
+      "FS 22": "img/Pöttinger_JUMBO_10020_D_COMBILINE_FS_22.webp"
     }
   },
   {
@@ -32266,14 +32266,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_NOVACAT_301_AM_ED_Pro_FS_22.png",
+    "image": "img/Pöttinger_NOVACAT_301_AM_ED_Pro_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/novacat301/novacat301.xml",
     "mass": 1130,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_NOVACAT_301_AM_ED_Pro_FS_22.png"
+      "FS 22": "img/Pöttinger_NOVACAT_301_AM_ED_Pro_FS_22.webp"
     }
   },
   {
@@ -32292,14 +32292,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_NOVACAT_A10_Cross_Flow_FS_22.png",
+    "image": "img/Pöttinger_NOVACAT_A10_Cross_Flow_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/novacatA10CrossFlow/novacatA10CrossFlow.xml",
     "mass": 3310,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_NOVACAT_A10_Cross_Flow_FS_22.png"
+      "FS 22": "img/Pöttinger_NOVACAT_A10_Cross_Flow_FS_22.webp"
     }
   },
   {
@@ -32319,15 +32319,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Terradisc_10001T_FS_25.png",
+    "image": "img/Pöttinger_Terradisc_10001T_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/terradisc10001T/terradisc10001T.xml",
     "mass": 11790,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Pöttinger_Terradisc_10001T_FS_25.png",
-      "FS 22": "img/Pöttinger_Terradisc_10001T_FS_22.png"
+      "FS 25": "img/Pöttinger_Terradisc_10001T_FS_25.webp",
+      "FS 22": "img/Pöttinger_Terradisc_10001T_FS_22.webp"
     }
   },
   {
@@ -32346,7 +32346,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Terrasem_C6F_FS_22.png",
+    "image": "img/Pöttinger_Terrasem_C6F_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/terrasemC6F/terrasemC6F.xml",
     "mass": 8640,
     "fillTypes": [
@@ -32358,7 +32358,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Pöttinger_Terrasem_C6F_FS_22.png"
+      "FS 22": "img/Pöttinger_Terrasem_C6F_FS_22.webp"
     }
   },
   {
@@ -32378,12 +32378,12 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Ponsse_Bison_Active_Frame_FS_25.png",
+    "image": "img/Ponsse_Bison_Active_Frame_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/ponsse/bison/bison.xml",
     "mass": 20852,
     "images": {
-      "FS 25": "img/Ponsse_Bison_Active_Frame_FS_25.png",
-      "FS 22": "img/Ponsse_Bison_Active_Frame_FS_22.png"
+      "FS 25": "img/Ponsse_Bison_Active_Frame_FS_25.webp",
+      "FS 22": "img/Ponsse_Bison_Active_Frame_FS_22.webp"
     }
   },
   {
@@ -32402,11 +32402,11 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Ponsse_Cobra_FS_22.png",
+    "image": "img/Ponsse_Cobra_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ponsse/cobra/cobra.xml",
     "mass": 19150,
     "images": {
-      "FS 22": "img/Ponsse_Cobra_FS_22.png"
+      "FS 22": "img/Ponsse_Cobra_FS_22.webp"
     }
   },
   {
@@ -32425,7 +32425,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Porsche-Diesel_Junior_108_FS_22.png",
+    "image": "img/Porsche-Diesel_Junior_108_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/porscheDiesel/junior108/junior108.xml",
     "mass": 780,
     "attacherTypes": [
@@ -32433,7 +32433,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Porsche-Diesel_Junior_108_FS_22.png"
+      "FS 22": "img/Porsche-Diesel_Junior_108_FS_22.webp"
     }
   },
   {
@@ -32453,7 +32453,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Prinoth_Leitwolf_Agripower_FS_25.png",
+    "image": "img/Prinoth_Leitwolf_Agripower_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/prinoth/leitwolf/leitwolf.xml",
     "mass": 6765,
     "fillTypes": [
@@ -32461,8 +32461,8 @@ const machines = [
       "windrow"
     ],
     "images": {
-      "FS 25": "img/Prinoth_Leitwolf_Agripower_FS_25.png",
-      "FS 22": "img/Prinoth_Leitwolf_Agripower_FS_22.png"
+      "FS 25": "img/Prinoth_Leitwolf_Agripower_FS_25.webp",
+      "FS 22": "img/Prinoth_Leitwolf_Agripower_FS_22.webp"
     }
   },
   {
@@ -32481,14 +32481,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Prinoth_M650_FS_22.png",
+    "image": "img/Prinoth_M650_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/prinoth/m650/m650.xml",
     "mass": 2900,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Prinoth_M650_FS_22.png"
+      "FS 22": "img/Prinoth_M650_FS_22.webp"
     }
   },
   {
@@ -32507,11 +32507,11 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Prinoth_RAPTOR_300_FS_22.png",
+    "image": "img/Prinoth_RAPTOR_300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/prinoth/raptor300/raptor300.xml",
     "mass": 14140,
     "images": {
-      "FS 22": "img/Prinoth_RAPTOR_300_FS_22.png"
+      "FS 22": "img/Prinoth_RAPTOR_300_FS_22.webp"
     }
   },
   {
@@ -32531,15 +32531,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Prinoth_SF900_FS_25.png",
+    "image": "img/Prinoth_SF900_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/prinoth/sf900/sf900.xml",
     "mass": 1300,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Prinoth_SF900_FS_25.png",
-      "FS 22": "img/Prinoth_SF900_FS_22.png"
+      "FS 25": "img/Prinoth_SF900_FS_25.webp",
+      "FS 22": "img/Prinoth_SF900_FS_22.webp"
     }
   },
   {
@@ -32559,15 +32559,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Provitis_MP_122_OCEA_FS_25.png",
+    "image": "img/Provitis_MP_122_OCEA_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/provitis/mp122Ocea/mp122Ocea.xml",
     "mass": 270,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Provitis_MP_122_OCEA_FS_25.png",
-      "FS 22": "img/Provitis_MP_122_OCEA_FS_22.png"
+      "FS 25": "img/Provitis_MP_122_OCEA_FS_25.webp",
+      "FS 22": "img/Provitis_MP_122_OCEA_FS_22.webp"
     }
   },
   {
@@ -32587,7 +32587,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_25.png",
+    "image": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/quicke/bagLifter/bagLifter.xml",
     "mass": 150,
     "attacherTypes": [
@@ -32595,8 +32595,8 @@ const machines = [
       "bigBag"
     ],
     "images": {
-      "FS 25": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_25.png",
-      "FS 22": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_22.png"
+      "FS 25": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_25.webp",
+      "FS 22": "img/Quicke_BIG_BAG_LIFTER_-_SINGLE_FS_22.webp"
     }
   },
   {
@@ -32616,7 +32616,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_25.png",
+    "image": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/quicke/bagLifterDual/bagLifterDual.xml",
     "mass": 300,
     "attacherTypes": [
@@ -32624,8 +32624,8 @@ const machines = [
       "bigBag"
     ],
     "images": {
-      "FS 25": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_25.png",
-      "FS 22": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_22.png"
+      "FS 25": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_25.webp",
+      "FS 22": "img/Quicke_BIG_BAG_LIFTER_-_DUAL_FS_22.webp"
     }
   },
   {
@@ -32647,7 +32647,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_Q3M_FS_22.png",
+    "image": "img/Quicke_Q3M_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/quicke/q3M/q3M.xml",
     "mass": 520,
     "attacherTypes": [
@@ -32655,7 +32655,7 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 22": "img/Quicke_Q3M_FS_22.png"
+      "FS 22": "img/Quicke_Q3M_FS_22.webp"
     }
   },
   {
@@ -32678,7 +32678,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_Q4M_FS_25.png",
+    "image": "img/Quicke_Q4M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/quicke/q4M/q4M.xml",
     "mass": 575,
     "attacherTypes": [
@@ -32686,8 +32686,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Quicke_Q4M_FS_25.png",
-      "FS 22": "img/Quicke_Q4M_FS_22.png"
+      "FS 25": "img/Quicke_Q4M_FS_25.webp",
+      "FS 22": "img/Quicke_Q4M_FS_22.webp"
     }
   },
   {
@@ -32709,7 +32709,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_Q5M_FS_22.png",
+    "image": "img/Quicke_Q5M_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/quicke/q5M/q5M.xml",
     "mass": 620,
     "attacherTypes": [
@@ -32717,7 +32717,7 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 22": "img/Quicke_Q5M_FS_22.png"
+      "FS 22": "img/Quicke_Q5M_FS_22.webp"
     }
   },
   {
@@ -32740,7 +32740,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_Q6M_FS_25.png",
+    "image": "img/Quicke_Q6M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/quicke/q6M/q6M.xml",
     "mass": 720,
     "attacherTypes": [
@@ -32748,8 +32748,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Quicke_Q6M_FS_25.png",
-      "FS 22": "img/Quicke_Q6M_FS_22.png"
+      "FS 25": "img/Quicke_Q6M_FS_25.webp",
+      "FS 22": "img/Quicke_Q6M_FS_22.webp"
     }
   },
   {
@@ -32772,7 +32772,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Quicke_Q7M_FS_25.png",
+    "image": "img/Quicke_Q7M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/quicke/q7M/q7M.xml",
     "mass": 760,
     "attacherTypes": [
@@ -32780,8 +32780,8 @@ const machines = [
       "frontloader"
     ],
     "images": {
-      "FS 25": "img/Quicke_Q7M_FS_25.png",
-      "FS 22": "img/Quicke_Q7M_FS_22.png"
+      "FS 25": "img/Quicke_Q7M_FS_25.webp",
+      "FS 22": "img/Quicke_Q7M_FS_22.webp"
     }
   },
   {
@@ -32800,14 +32800,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rabe_EG_3-9_FS_22.png",
+    "image": "img/Rabe_EG_3-9_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rabe/eg39/eg39.xml",
     "mass": 429,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Rabe_EG_3-9_FS_22.png"
+      "FS 22": "img/Rabe_EG_3-9_FS_22.webp"
     }
   },
   {
@@ -32827,7 +32827,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_Tiger_6S_FS_25.png",
+    "image": "img/Ropa_Tiger_6S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/ropa/tiger6S/tiger6S.xml",
     "mass": 29535,
     "fillTypes": [
@@ -32838,8 +32838,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Ropa_Tiger_6S_FS_25.png",
-      "FS 22": "img/Ropa_Tiger_6S_FS_22.png"
+      "FS 25": "img/Ropa_Tiger_6S_FS_25.webp",
+      "FS 22": "img/Ropa_Tiger_6S_FS_22.webp"
     }
   },
   {
@@ -32858,14 +32858,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_K-12200_FS_22.png",
+    "image": "img/Rostselmash_K-12200_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/k12200/k12200.xml",
     "mass": 8850,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Rostselmash_K-12200_FS_22.png"
+      "FS 22": "img/Rostselmash_K-12200_FS_22.webp"
     }
   },
   {
@@ -32884,7 +32884,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_Power_Stream_500_FS_22.png",
+    "image": "img/Rostselmash_Power_Stream_500_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/powerStream500/powerStream500.xml",
     "mass": 1200,
     "fillTypes": [
@@ -32894,7 +32894,7 @@ const machines = [
       "cutter"
     ],
     "images": {
-      "FS 22": "img/Rostselmash_Power_Stream_500_FS_22.png"
+      "FS 22": "img/Rostselmash_Power_Stream_500_FS_22.webp"
     }
   },
   {
@@ -32913,7 +32913,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rostselmash_RSM_2375_FS_22.png",
+    "image": "img/Rostselmash_RSM_2375_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rostselmash/rsm2375/rsm2375.xml",
     "mass": 9530,
     "attacherTypes": [
@@ -32921,7 +32921,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Rostselmash_RSM_2375_FS_22.png"
+      "FS 22": "img/Rostselmash_RSM_2375_FS_22.webp"
     }
   },
   {
@@ -32943,7 +32943,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Schouten_Spider_SP_6834_FS_22.png",
+    "image": "img/Schouten_Spider_SP_6834_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rudolfSchouten/sp6834/sp6834.xml",
     "mass": 1110,
     "fillTypes": [
@@ -32953,7 +32953,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Schouten_Spider_SP_6834_FS_22.png"
+      "FS 22": "img/Schouten_Spider_SP_6834_FS_22.webp"
     }
   },
   {
@@ -32975,7 +32975,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Schouten_VT130_FS_22.png",
+    "image": "img/Schouten_VT130_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rudolfSchouten/vt130/vt130.xml",
     "mass": 4690,
     "fillTypes": [
@@ -32986,7 +32986,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Schouten_VT130_FS_22.png"
+      "FS 22": "img/Schouten_VT130_FS_22.webp"
     }
   },
   {
@@ -33005,7 +33005,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Rudolph_DK_280_RL_FS_22.png",
+    "image": "img/Rudolph_DK_280_RL_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/rudolphSohn/dk280RL/dk280RL.xml",
     "mass": 4110,
     "fillTypes": [
@@ -33015,7 +33015,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Rudolph_DK_280_RL_FS_22.png"
+      "FS 22": "img/Rudolph_DK_280_RL_FS_22.webp"
     }
   },
   {
@@ -33035,7 +33035,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Rudolph_TDK_301_RA_FS_25.png",
+    "image": "img/Rudolph_TDK_301_RA_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/rudolphSohn/tdk301RA/tdk301RA.xml",
     "mass": 4830,
     "fillTypes": [
@@ -33045,8 +33045,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Rudolph_TDK_301_RA_FS_25.png",
-      "FS 22": "img/Rudolph_TDK_301_RA_FS_22.png"
+      "FS 25": "img/Rudolph_TDK_301_RA_FS_25.webp",
+      "FS 22": "img/Rudolph_TDK_301_RA_FS_22.webp"
     }
   },
   {
@@ -33066,7 +33066,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Rudolph_TDK_301_RP_FS_25.png",
+    "image": "img/Rudolph_TDK_301_RP_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/rudolphSohn/tdk301RP/tdk301RP.xml",
     "mass": 4830,
     "fillTypes": [
@@ -33076,8 +33076,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Rudolph_TDK_301_RP_FS_25.png",
-      "FS 22": "img/Rudolph_TDK_301_RP_FS_22.png"
+      "FS 25": "img/Rudolph_TDK_301_RP_FS_25.webp",
+      "FS 22": "img/Rudolph_TDK_301_RP_FS_22.webp"
     }
   },
   {
@@ -33097,15 +33097,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Salek_AKP-122_FS_25.png",
+    "image": "img/Salek_AKP-122_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/salek/akp122/akp122.xml",
     "mass": 80,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Salek_AKP-122_FS_25.png",
-      "FS 22": "img/Salek_AKP-122_FS_22.png"
+      "FS 25": "img/Salek_AKP-122_FS_25.webp",
+      "FS 22": "img/Salek_AKP-122_FS_22.webp"
     }
   },
   {
@@ -33125,7 +33125,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Salek_ANS-1900_FS_25.png",
+    "image": "img/Salek_ANS-1900_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/salek/ans1900/ans1900.xml",
     "mass": 306,
     "fillTypes": [
@@ -33135,8 +33135,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Salek_ANS-1900_FS_25.png",
-      "FS 22": "img/Salek_ANS-1900_FS_22.png"
+      "FS 25": "img/Salek_ANS-1900_FS_25.webp",
+      "FS 22": "img/Salek_ANS-1900_FS_22.webp"
     }
   },
   {
@@ -33156,15 +33156,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Salek_MUL-1000_FS_25.png",
+    "image": "img/Salek_MUL-1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/salek/mul1000/mul1000.xml",
     "mass": 120,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Salek_MUL-1000_FS_25.png",
-      "FS 22": "img/Salek_MUL-1000_FS_22.png"
+      "FS 25": "img/Salek_MUL-1000_FS_25.webp",
+      "FS 22": "img/Salek_MUL-1000_FS_22.webp"
     }
   },
   {
@@ -33183,14 +33183,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Salek_PN_2-300_FS_22.png",
+    "image": "img/Salek_PN_2-300_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/salek/pn2300/pn2300.xml",
     "mass": 72,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Salek_PN_2-300_FS_22.png"
+      "FS 22": "img/Salek_PN_2-300_FS_22.webp"
     }
   },
   {
@@ -33210,15 +33210,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Salek_TB-100_FS_25.png",
+    "image": "img/Salek_TB-100_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/salek/tb100/tb100.xml",
     "mass": 70,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Salek_TB-100_FS_25.png",
-      "FS 22": "img/Salek_TB-100_FS_22.png"
+      "FS 25": "img/Salek_TB-100_FS_25.webp",
+      "FS 22": "img/Salek_TB-100_FS_22.webp"
     }
   },
   {
@@ -33237,7 +33237,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_CITY_180_FS_22.png",
+    "image": "img/Samasz_CITY_180_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samasz/city180/city180.xml",
     "mass": 145,
     "fillTypes": [
@@ -33247,7 +33247,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Samasz_CITY_180_FS_22.png"
+      "FS 22": "img/Samasz_CITY_180_FS_22.webp"
     }
   },
   {
@@ -33267,7 +33267,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_JUMP_320_FS_25.png",
+    "image": "img/Samasz_JUMP_320_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samasz/jump320/jump320.xml",
     "mass": 620,
     "fillTypes": [
@@ -33277,8 +33277,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Samasz_JUMP_320_FS_25.png",
-      "FS 22": "img/Samasz_JUMP_320_FS_22.png"
+      "FS 25": "img/Samasz_JUMP_320_FS_25.webp",
+      "FS 22": "img/Samasz_JUMP_320_FS_22.webp"
     }
   },
   {
@@ -33297,7 +33297,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_OLIMP_330_FS_22.png",
+    "image": "img/Samasz_OLIMP_330_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/samasz/olimp330/olimp330.xml",
     "mass": 925,
     "fillTypes": [
@@ -33307,7 +33307,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Samasz_OLIMP_330_FS_22.png"
+      "FS 22": "img/Samasz_OLIMP_330_FS_22.webp"
     }
   },
   {
@@ -33327,7 +33327,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_Tornado_252_FS_25.png",
+    "image": "img/Samasz_Tornado_252_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samasz/tornado251/tornado251.xml",
     "mass": 720,
     "fillTypes": [
@@ -33337,8 +33337,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Samasz_Tornado_252_FS_25.png",
-      "FS 22": "img/Samasz_Tornado_252_FS_22.png"
+      "FS 25": "img/Samasz_Tornado_252_FS_25.webp",
+      "FS 22": "img/Samasz_Tornado_252_FS_22.webp"
     }
   },
   {
@@ -33358,15 +33358,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_Z2-840_H_FS_25.png",
+    "image": "img/Samasz_Z2-840_H_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samasz/z2840/z2840.xml",
     "mass": 2050,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Samasz_Z2-840_H_FS_25.png",
-      "FS 22": "img/Samasz_Z2-840_H_FS_22.png"
+      "FS 25": "img/Samasz_Z2-840_H_FS_25.webp",
+      "FS 22": "img/Samasz_Z2-840_H_FS_22.webp"
     }
   },
   {
@@ -33386,7 +33386,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_US_235_Dynamic_FS_25.png",
+    "image": "img/Samson_Agro_US_235_Dynamic_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/us235/us235.xml",
     "mass": 12620,
     "fillTypes": [
@@ -33396,8 +33396,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Samson_Agro_US_235_Dynamic_FS_25.png",
-      "FS 22": "img/Samson_Agro_US_235_Dynamic_FS_22.png"
+      "FS 25": "img/Samson_Agro_US_235_Dynamic_FS_25.webp",
+      "FS 22": "img/Samson_Agro_US_235_Dynamic_FS_22.webp"
     }
   },
   {
@@ -33420,7 +33420,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Schäffer_23E_FS_25.png",
+    "image": "img/Schäffer_23E_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/schaeffer/loader23E/loader23E.xml",
     "mass": 2065,
     "attacherTypes": [
@@ -33428,8 +33428,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Schäffer_23E_FS_25.png",
-      "FS 22": "img/Schäffer_23E_FS_22.png"
+      "FS 25": "img/Schäffer_23E_FS_25.webp",
+      "FS 22": "img/Schäffer_23E_FS_22.webp"
     }
   },
   {
@@ -33451,7 +33451,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Schäffer_2630_FS_22.png",
+    "image": "img/Schäffer_2630_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/schaeffer/loader2630/loader2630.xml",
     "mass": 1950,
     "attacherTypes": [
@@ -33459,7 +33459,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Schäffer_2630_FS_22.png"
+      "FS 22": "img/Schäffer_2630_FS_22.webp"
     }
   },
   {
@@ -33478,7 +33478,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Schäffer_4670_T_FS_22.png",
+    "image": "img/Schäffer_4670_T_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/schaeffer/loader4670T/loader4670T.xml",
     "mass": 3615,
     "attacherTypes": [
@@ -33487,7 +33487,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Schäffer_4670_T_FS_22.png"
+      "FS 22": "img/Schäffer_4670_T_FS_22.webp"
     }
   },
   {
@@ -33507,7 +33507,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Schäffer_9660_T-2_FS_25.png",
+    "image": "img/Schäffer_9660_T-2_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/schaeffer/loader9660T/loader9660T.xml",
     "mass": 11550,
     "attacherTypes": [
@@ -33515,8 +33515,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Schäffer_9660_T-2_FS_25.png",
-      "FS 22": "img/Schäffer_9660_T-2_FS_22.png"
+      "FS 25": "img/Schäffer_9660_T-2_FS_25.webp",
+      "FS 22": "img/Schäffer_9660_T-2_FS_22.webp"
     }
   },
   {
@@ -33538,14 +33538,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Siloking_SelfLine_40_Premium_2215-22_FS_22.png",
+    "image": "img/Siloking_SelfLine_40_Premium_2215-22_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/siloking/sf4Premium/sf4Premium.xml",
     "mass": 13500,
     "fillTypes": [
       "MIXERWAGON"
     ],
     "images": {
-      "FS 22": "img/Siloking_SelfLine_40_Premium_2215-22_FS_22.png"
+      "FS 22": "img/Siloking_SelfLine_40_Premium_2215-22_FS_22.webp"
     }
   },
   {
@@ -33567,7 +33567,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Siloking_TrailedLine_40_Premium_221822_FS_22.png",
+    "image": "img/Siloking_TrailedLine_40_Premium_221822_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/siloking/tl4Premium/tl4Premium.xml",
     "mass": 6850,
     "fillTypes": [
@@ -33577,7 +33577,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Siloking_TrailedLine_40_Premium_221822_FS_22.png"
+      "FS 22": "img/Siloking_TrailedLine_40_Premium_221822_FS_22.webp"
     }
   },
   {
@@ -33596,7 +33596,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_8150_FS_22.png",
+    "image": "img/Steyr_8150_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/steyr/series8150/series8150.xml",
     "mass": 4760,
     "attacherTypes": [
@@ -33605,7 +33605,7 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 22": "img/Steyr_8150_FS_22.png"
+      "FS 22": "img/Steyr_8150_FS_22.webp"
     }
   },
   {
@@ -33624,7 +33624,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Strautmann_Magnon_CFS_530_DO_FS_22.png",
+    "image": "img/Strautmann_Magnon_CFS_530_DO_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/strautmann/magnon530/magnon530.xml",
     "mass": 12330,
     "fillTypes": [
@@ -33635,7 +33635,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Strautmann_Magnon_CFS_530_DO_FS_22.png"
+      "FS 22": "img/Strautmann_Magnon_CFS_530_DO_FS_22.webp"
     }
   },
   {
@@ -33655,15 +33655,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_PAC-1000_FS_25.png",
+    "image": "img/Tenwinkel_PAC-1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/weight1000/weight1000.xml",
     "mass": 1000,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Tenwinkel_PAC-1000_FS_25.png",
-      "FS 22": "img/Tenwinkel_PAC-1000_FS_22.png"
+      "FS 25": "img/Tenwinkel_PAC-1000_FS_25.webp",
+      "FS 22": "img/Tenwinkel_PAC-1000_FS_22.webp"
     }
   },
   {
@@ -33683,15 +33683,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_PAC-1500_FS_25.png",
+    "image": "img/Tenwinkel_PAC-1500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/weight1500/weight1500.xml",
     "mass": 1500,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Tenwinkel_PAC-1500_FS_25.png",
-      "FS 22": "img/Tenwinkel_PAC-1500_FS_22.png"
+      "FS 25": "img/Tenwinkel_PAC-1500_FS_25.webp",
+      "FS 22": "img/Tenwinkel_PAC-1500_FS_22.webp"
     }
   },
   {
@@ -33711,7 +33711,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_B2500_FS_25.png",
+    "image": "img/Tenwinkel_B2500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/weight2500/weight2500.xml",
     "mass": 2500,
     "attacherTypes": [
@@ -33719,8 +33719,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Tenwinkel_B2500_FS_25.png",
-      "FS 22": "img/Tenwinkel_B2500_FS_22.png"
+      "FS 25": "img/Tenwinkel_B2500_FS_25.webp",
+      "FS 22": "img/Tenwinkel_B2500_FS_22.webp"
     }
   },
   {
@@ -33740,7 +33740,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_FGB_600_FS_25.png",
+    "image": "img/Tenwinkel_FGB_600_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/weight600/weight600.xml",
     "mass": 600,
     "attacherTypes": [
@@ -33748,8 +33748,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Tenwinkel_FGB_600_FS_25.png",
-      "FS 22": "img/Tenwinkel_FGB_600_FS_22.png"
+      "FS 25": "img/Tenwinkel_FGB_600_FS_25.webp",
+      "FS 22": "img/Tenwinkel_FGB_600_FS_22.webp"
     }
   },
   {
@@ -33769,15 +33769,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_PAC-750_FS_25.png",
+    "image": "img/Tenwinkel_PAC-750_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/weight750/weight750.xml",
     "mass": 750,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Tenwinkel_PAC-750_FS_25.png",
-      "FS 22": "img/Tenwinkel_PAC-750_FS_22.png"
+      "FS 25": "img/Tenwinkel_PAC-750_FS_25.webp",
+      "FS 22": "img/Tenwinkel_PAC-750_FS_22.webp"
     }
   },
   {
@@ -33797,15 +33797,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TDE-220_FS_25.png",
+    "image": "img/TMC_Cancela_TDE-220_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tde220/tde220.xml",
     "mass": 995,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/TMC_Cancela_TDE-220_FS_25.png",
-      "FS 22": "img/TMC_Cancela_TDE-220_FS_22.png"
+      "FS 25": "img/TMC_Cancela_TDE-220_FS_25.webp",
+      "FS 22": "img/TMC_Cancela_TDE-220_FS_22.webp"
     }
   },
   {
@@ -33824,14 +33824,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TFK_200_FS_22.png",
+    "image": "img/TMC_Cancela_TFK_200_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tfk200/tfk200.xml",
     "mass": 1745,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/TMC_Cancela_TFK_200_FS_22.png"
+      "FS 22": "img/TMC_Cancela_TFK_200_FS_22.webp"
     }
   },
   {
@@ -33850,14 +33850,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TJP_610_FS_22.png",
+    "image": "img/TMC_Cancela_TJP_610_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tjp610/tjp610.xml",
     "mass": 3860,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/TMC_Cancela_TJP_610_FS_22.png"
+      "FS 22": "img/TMC_Cancela_TJP_610_FS_22.webp"
     }
   },
   {
@@ -33877,15 +33877,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TMS2-300D_FS_25.png",
+    "image": "img/TMC_Cancela_TMS2-300D_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tms2_300d/tms2_300d.xml",
     "mass": 1910,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/TMC_Cancela_TMS2-300D_FS_25.png",
-      "FS 22": "img/TMC_Cancela_TMS2-300D_FS_22.png"
+      "FS 25": "img/TMC_Cancela_TMS2-300D_FS_25.webp",
+      "FS 22": "img/TMC_Cancela_TMS2-300D_FS_22.webp"
     }
   },
   {
@@ -33905,15 +33905,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TPN_140_FS_25.png",
+    "image": "img/TMC_Cancela_TPN_140_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tpn140/tpn140.xml",
     "mass": 280,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 25": "img/TMC_Cancela_TPN_140_FS_25.png",
-      "FS 22": "img/TMC_Cancela_TPN_140_FS_22.png"
+      "FS 25": "img/TMC_Cancela_TPN_140_FS_25.webp",
+      "FS 22": "img/TMC_Cancela_TPN_140_FS_22.webp"
     }
   },
   {
@@ -33933,15 +33933,15 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_NZ_Extreme_1425_FS_25.png",
+    "image": "img/Väderstad_NZ_Extreme_1425_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/nzExtreme1425/nzExtreme1425.xml",
     "mass": 9250,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 25": "img/Väderstad_NZ_Extreme_1425_FS_25.png",
-      "FS 22": "img/Väderstad_NZ_Extreme_1425_FS_22.png"
+      "FS 25": "img/Väderstad_NZ_Extreme_1425_FS_25.webp",
+      "FS 22": "img/Väderstad_NZ_Extreme_1425_FS_22.webp"
     }
   },
   {
@@ -33963,7 +33963,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Väderstad Rapid A800S"
     ],
-    "image": "img/Väderstad_Rapid_A_800S_FS_25.png",
+    "image": "img/Väderstad_Rapid_A_800S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/rapidA800S/rapidA800S.xml",
     "mass": 6900,
     "fillTypes": [
@@ -33974,8 +33974,8 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 25": "img/Väderstad_Rapid_A_800S_FS_25.png",
-      "FS 22": "img/Väderstad_Rapid_A_800S_FS_22.png"
+      "FS 25": "img/Väderstad_Rapid_A_800S_FS_25.webp",
+      "FS 22": "img/Väderstad_Rapid_A_800S_FS_22.webp"
     }
   },
   {
@@ -33997,7 +33997,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Valtra Q Series"
     ],
-    "image": "img/Valtra_Q_Series_FS_25.png",
+    "image": "img/Valtra_Q_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/valtra/qSeries/qSeries.xml",
     "mass": 7365,
     "attacherTypes": [
@@ -34006,8 +34006,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Valtra_Q_Series_FS_25.png",
-      "FS 22": "img/Valtra_Q_Series_FS_22.png"
+      "FS 25": "img/Valtra_Q_Series_FS_25.webp",
+      "FS 22": "img/Valtra_Q_Series_FS_22.webp"
     }
   },
   {
@@ -34029,7 +34029,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Valtra Valmet Series 8750"
     ],
-    "image": "img/Valtra_Valmet_8750_FS_25.png",
+    "image": "img/Valtra_Valmet_8750_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/valtra/series8750/series8750.xml",
     "mass": 4350,
     "attacherTypes": [
@@ -34038,8 +34038,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Valtra_Valmet_8750_FS_25.png",
-      "FS 22": "img/Valtra_Valmet_8750_FS_22.png"
+      "FS 25": "img/Valtra_Valmet_8750_FS_25.webp",
+      "FS 22": "img/Valtra_Valmet_8750_FS_22.webp"
     }
   },
   {
@@ -34061,7 +34061,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Veenhuis_Premium_Integral_20000_FS_22.png",
+    "image": "img/Veenhuis_Premium_Integral_20000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/veenhuis/premiumIntegral20000/premiumIntegral20000.xml",
     "mass": 8500,
     "fillTypes": [
@@ -34072,7 +34072,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Veenhuis_Premium_Integral_20000_FS_22.png"
+      "FS 22": "img/Veenhuis_Premium_Integral_20000_FS_22.webp"
     }
   },
   {
@@ -34094,7 +34094,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Veenhuis_Premium_Integral_30000_FS_22.png",
+    "image": "img/Veenhuis_Premium_Integral_30000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/veenhuis/premiumIntegral30000/premiumIntegral30000.xml",
     "mass": 10700,
     "fillTypes": [
@@ -34105,7 +34105,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Veenhuis_Premium_Integral_30000_FS_22.png"
+      "FS 22": "img/Veenhuis_Premium_Integral_30000_FS_22.webp"
     }
   },
   {
@@ -34124,7 +34124,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Versatile_4WD_FS_22.png",
+    "image": "img/Versatile_4WD_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/versatile/wd4/wd4.xml",
     "mass": 14785,
     "attacherTypes": [
@@ -34132,7 +34132,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Versatile_4WD_FS_22.png"
+      "FS 22": "img/Versatile_4WD_FS_22.webp"
     }
   },
   {
@@ -34154,15 +34154,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Vervaet Hydro Trike 5x5"
     ],
-    "image": "img/Vervaet_Hydro_Trike_5x5_FS_25.png",
+    "image": "img/Vervaet_Hydro_Trike_5x5_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vervaet/hydroTrikeXL/hydroTrikeXL.xml",
     "mass": 15570,
     "fillTypes": [
       "slurryTank"
     ],
     "images": {
-      "FS 25": "img/Vervaet_Hydro_Trike_5x5_FS_25.png",
-      "FS 22": "img/Vervaet_Hydro_Trike_5x5_FS_22.png"
+      "FS 25": "img/Vervaet_Hydro_Trike_5x5_FS_25.webp",
+      "FS 22": "img/Vervaet_Hydro_Trike_5x5_FS_22.webp"
     }
   },
   {
@@ -34181,14 +34181,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Vicon_Fanex_904_FS_22.png",
+    "image": "img/Vicon_Fanex_904_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/vicon/fanex904/fanex904.xml",
     "mass": 810,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Vicon_Fanex_904_FS_22.png"
+      "FS 22": "img/Vicon_Fanex_904_FS_22.webp"
     }
   },
   {
@@ -34210,7 +34210,7 @@ const machines = [
     "dlcTags": [
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_LM_845_FS_25.png",
+    "image": "img/Volvo_LM_845_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/volvo/lm845/lm845.xml",
     "mass": 8100,
     "attacherTypes": [
@@ -34218,8 +34218,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Volvo_LM_845_FS_25.png",
-      "FS 22": "img/Volvo_LM_845_FS_22.png"
+      "FS 25": "img/Volvo_LM_845_FS_25.webp",
+      "FS 22": "img/Volvo_LM_845_FS_22.webp"
     }
   },
   {
@@ -34241,15 +34241,15 @@ const machines = [
     "dlcTags": [
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_T_425_Krabat_FS_25.png",
+    "image": "img/Volvo_T_425_Krabat_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/volvo/t425/t425.xml",
     "mass": 1125,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Volvo_T_425_Krabat_FS_25.png",
-      "FS 22": "img/Volvo_T_425_Krabat_FS_22.png"
+      "FS 25": "img/Volvo_T_425_Krabat_FS_25.webp",
+      "FS 22": "img/Volvo_T_425_Krabat_FS_22.webp"
     }
   },
   {
@@ -34269,7 +34269,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Walkabout_WMB_4000_FS_25.png",
+    "image": "img/Walkabout_WMB_4000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/walkabout/motherBin4000/motherBin4000.xml",
     "mass": 18000,
     "fillTypes": [
@@ -34279,8 +34279,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Walkabout_WMB_4000_FS_25.png",
-      "FS 22": "img/Walkabout_WMB_4000_FS_22.png"
+      "FS 25": "img/Walkabout_WMB_4000_FS_25.webp",
+      "FS 22": "img/Walkabout_WMB_4000_FS_22.webp"
     }
   },
   {
@@ -34299,7 +34299,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Walkabout_WMB_6000_FS_22.png",
+    "image": "img/Walkabout_WMB_6000_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/walkabout/motherBin6000/motherBin6000.xml",
     "mass": 22000,
     "fillTypes": [
@@ -34309,7 +34309,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Walkabout_WMB_6000_FS_22.png"
+      "FS 22": "img/Walkabout_WMB_6000_FS_22.webp"
     }
   },
   {
@@ -34328,7 +34328,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Weber_MT_DSC_180_FS_22.png",
+    "image": "img/Weber_MT_DSC_180_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/weberMT/dsc180/dsc180.xml",
     "mass": 2890,
     "fillTypes": [
@@ -34339,7 +34339,7 @@ const machines = [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Weber_MT_DSC_180_FS_22.png"
+      "FS 22": "img/Weber_MT_DSC_180_FS_22.webp"
     }
   },
   {
@@ -34358,7 +34358,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Welger_DK_115_FS_22.png",
+    "image": "img/Welger_DK_115_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/welger/dk115/dk115.xml",
     "mass": 2100,
     "fillTypes": [
@@ -34368,7 +34368,7 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Welger_DK_115_FS_22.png"
+      "FS 22": "img/Welger_DK_115_FS_22.webp"
     }
   },
   {
@@ -34388,7 +34388,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_CRYSTAL_HD_FS_25.png",
+    "image": "img/Zetor_CRYSTAL_HD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/zetor/crystal/crystal.xml",
     "mass": 5300,
     "attacherTypes": [
@@ -34397,8 +34397,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Zetor_CRYSTAL_HD_FS_25.png",
-      "FS 22": "img/Zetor_CRYSTAL_HD_FS_22.png"
+      "FS 25": "img/Zetor_CRYSTAL_HD_FS_25.webp",
+      "FS 22": "img/Zetor_CRYSTAL_HD_FS_22.webp"
     }
   },
   {
@@ -34418,7 +34418,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_FORTERRA_HSX_FS_25.png",
+    "image": "img/Zetor_FORTERRA_HSX_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/zetor/forterraHSX140/forterraHSX140.xml",
     "mass": 4440,
     "attacherTypes": [
@@ -34427,8 +34427,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Zetor_FORTERRA_HSX_FS_25.png",
-      "FS 22": "img/Zetor_FORTERRA_HSX_FS_22.png"
+      "FS 25": "img/Zetor_FORTERRA_HSX_FS_25.webp",
+      "FS 22": "img/Zetor_FORTERRA_HSX_FS_22.webp"
     }
   },
   {
@@ -34447,7 +34447,7 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_MAJOR_CL_FS_22.png",
+    "image": "img/Zetor_MAJOR_CL_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/zetor/majorCL80/majorCL80.xml",
     "mass": 3030,
     "attacherTypes": [
@@ -34455,7 +34455,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Zetor_MAJOR_CL_FS_22.png"
+      "FS 22": "img/Zetor_MAJOR_CL_FS_22.webp"
     }
   },
   {
@@ -34475,7 +34475,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_PROXIMA_HS_FS_25.png",
+    "image": "img/Zetor_PROXIMA_HS_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/zetor/proximaHS120/proximaHS120.xml",
     "mass": 3800,
     "attacherTypes": [
@@ -34484,8 +34484,8 @@ const machines = [
       "attachableFrontloader"
     ],
     "images": {
-      "FS 25": "img/Zetor_PROXIMA_HS_FS_25.png",
-      "FS 22": "img/Zetor_PROXIMA_HS_FS_22.png"
+      "FS 25": "img/Zetor_PROXIMA_HS_FS_25.webp",
+      "FS 22": "img/Zetor_PROXIMA_HS_FS_22.webp"
     }
   },
   {
@@ -34504,14 +34504,14 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Zetor_Z-25K_FS_22.png",
+    "image": "img/Zetor_Z-25K_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/zetor/z25k/z25k.xml",
     "mass": 1456,
     "attacherTypes": [
       "trailer"
     ],
     "images": {
-      "FS 22": "img/Zetor_Z-25K_FS_22.png"
+      "FS 22": "img/Zetor_Z-25K_FS_22.webp"
     }
   },
   {
@@ -34534,7 +34534,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Zunhammer_ULT_18_FS_25.png",
+    "image": "img/Zunhammer_ULT_18_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/zunhammer/ult18/ult18.xml",
     "mass": 3150,
     "fillTypes": [
@@ -34544,8 +34544,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Zunhammer_ULT_18_FS_25.png",
-      "FS 22": "img/Zunhammer_ULT_18_FS_22.png"
+      "FS 25": "img/Zunhammer_ULT_18_FS_25.webp",
+      "FS 22": "img/Zunhammer_ULT_18_FS_22.webp"
     }
   },
   {
@@ -34568,7 +34568,7 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Zunhammer_ULT_24_FS_25.png",
+    "image": "img/Zunhammer_ULT_24_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/zunhammer/ult24/ult24.xml",
     "mass": 4230,
     "fillTypes": [
@@ -34578,8 +34578,8 @@ const machines = [
       "trailer"
     ],
     "images": {
-      "FS 25": "img/Zunhammer_ULT_24_FS_25.png",
-      "FS 22": "img/Zunhammer_ULT_24_FS_22.png"
+      "FS 25": "img/Zunhammer_ULT_24_FS_25.webp",
+      "FS 22": "img/Zunhammer_ULT_24_FS_22.webp"
     }
   },
   {
@@ -34600,10 +34600,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Alpego Jet-M Pack"
     ],
-    "image": "img/Alpego_Jet-M_FS_22.png",
+    "image": "img/Alpego_Jet-M_FS_22.webp",
     "notes": "ZIP: FS22_alpegoJetM.zip -> jetM/jetM.xml",
     "images": {
-      "FS 22": "img/Alpego_Jet-M_FS_22.png"
+      "FS 22": "img/Alpego_Jet-M_FS_22.webp"
     }
   },
   {
@@ -34624,10 +34624,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Alpego Jet-M Pack"
     ],
-    "image": "img/Alpego_RK_300__Jet-M_FS_22.png",
+    "image": "img/Alpego_RK_300__Jet-M_FS_22.webp",
     "notes": "ZIP: FS22_alpegoJetM.zip -> jetM/jetMBundle.xml",
     "images": {
-      "FS 22": "img/Alpego_RK_300__Jet-M_FS_22.png"
+      "FS 22": "img/Alpego_RK_300__Jet-M_FS_22.webp"
     }
   },
   {
@@ -34648,10 +34648,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Alpego Jet-M Pack"
     ],
-    "image": "img/Alpego_RK_300_FS_22.png",
+    "image": "img/Alpego_RK_300_FS_22.webp",
     "notes": "ZIP: FS22_alpegoJetM.zip -> rk300/rk300.xml",
     "images": {
-      "FS 22": "img/Alpego_RK_300_FS_22.png"
+      "FS 22": "img/Alpego_RK_300_FS_22.webp"
     }
   },
   {
@@ -34672,10 +34672,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Bourgault SPS360-40"
     ],
-    "image": "img/Bourgault_SPS360-40_FS_22.png",
+    "image": "img/Bourgault_SPS360-40_FS_22.webp",
     "notes": "ZIP: FS22_bourgaultSps360_50.zip -> sps360_50.xml",
     "images": {
-      "FS 22": "img/Bourgault_SPS360-40_FS_22.png"
+      "FS 22": "img/Bourgault_SPS360-40_FS_22.webp"
     }
   },
   {
@@ -34696,10 +34696,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Brochard EV 2200-120WR"
     ],
-    "image": "img/Brochard_EV_2200-120WR_FS_22.png",
+    "image": "img/Brochard_EV_2200-120WR_FS_22.webp",
     "notes": "ZIP: FS22_brochardEV2200.zip -> brochardEV2200.xml",
     "images": {
-      "FS 22": "img/Brochard_EV_2200-120WR_FS_22.png"
+      "FS 22": "img/Brochard_EV_2200-120WR_FS_22.webp"
     }
   },
   {
@@ -34722,11 +34722,11 @@ const machines = [
       "FS 22: Deutz Series 6185 TTV",
       "FS 25: Deutz-Fahr Series 6 TTV"
     ],
-    "image": "img/Deutz-Fahr_Series_6_TTV_FS_25.png",
+    "image": "img/Deutz-Fahr_Series_6_TTV_FS_25.webp",
     "notes": "ZIP: FS22_deutzFahrSeries6185TTV.zip -> series6185TTV.xml",
     "images": {
-      "FS 25": "img/Deutz-Fahr_Series_6_TTV_FS_25.png",
-      "FS 22": "img/Deutz-Fahr_Series_6_TTV_FS_22.png"
+      "FS 25": "img/Deutz-Fahr_Series_6_TTV_FS_25.webp",
+      "FS 22": "img/Deutz-Fahr_Series_6_TTV_FS_22.webp"
     }
   },
   {
@@ -34749,11 +34749,11 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Fendt_380_GTA_Turbo_FS_25.png",
+    "image": "img/Fendt_380_GTA_Turbo_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/fendt/gta380/gta380.xml",
     "images": {
-      "FS 25": "img/Fendt_380_GTA_Turbo_FS_25.png",
-      "FS 22": "img/Fendt_380_GTA_Turbo_FS_22.png"
+      "FS 25": "img/Fendt_380_GTA_Turbo_FS_25.webp",
+      "FS 22": "img/Fendt_380_GTA_Turbo_FS_22.webp"
     }
   },
   {
@@ -34779,10 +34779,10 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Fendt_GTA_s_FS_25.png",
+    "image": "img/Fendt_GTA_s_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/fendt/gta380Frontloader/gta380Frontloader.xml",
     "images": {
-      "FS 25": "img/Fendt_GTA_s_FS_25.png"
+      "FS 25": "img/Fendt_GTA_s_FS_25.webp"
     }
   },
   {
@@ -34805,11 +34805,11 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Fendt_Xylon_524_FS_25.png",
+    "image": "img/Fendt_Xylon_524_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/fendt/xylon/xylon.xml",
     "images": {
-      "FS 25": "img/Fendt_Xylon_524_FS_25.png",
-      "FS 22": "img/Fendt_Xylon_524_FS_22.png"
+      "FS 25": "img/Fendt_Xylon_524_FS_25.webp",
+      "FS 22": "img/Fendt_Xylon_524_FS_22.webp"
     }
   },
   {
@@ -34835,10 +34835,10 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Fendt_Xylon_s_FS_25.png",
+    "image": "img/Fendt_Xylon_s_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/fendt/xylonFrontloader/xylonFrontloader.xml",
     "images": {
-      "FS 25": "img/Fendt_Xylon_s_FS_25.png"
+      "FS 25": "img/Fendt_Xylon_s_FS_25.webp"
     }
   },
   {
@@ -34861,10 +34861,10 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Rau_Spridoport_s_GTA_FS_25.png",
+    "image": "img/Rau_Spridoport_s_GTA_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/rau/fronttankGTA/fronttankGTA.xml",
     "images": {
-      "FS 25": "img/Rau_Spridoport_s_GTA_FS_25.png"
+      "FS 25": "img/Rau_Spridoport_s_GTA_FS_25.webp"
     }
   },
   {
@@ -34887,10 +34887,10 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Rau_Spridoport_s_Xylon_FS_25.png",
+    "image": "img/Rau_Spridoport_s_Xylon_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/rau/fronttankXylon/fronttankXylon.xml",
     "images": {
-      "FS 25": "img/Rau_Spridoport_s_Xylon_FS_25.png"
+      "FS 25": "img/Rau_Spridoport_s_Xylon_FS_25.webp"
     }
   },
   {
@@ -34913,11 +34913,11 @@ const machines = [
       "FS 22: FarmCon24 - Fendt Pack",
       "FS 25: FarmCon24 - Fendt Pack"
     ],
-    "image": "img/Rau_Spridoport_FS_25.png",
+    "image": "img/Rau_Spridoport_FS_25.webp",
     "notes": "ZIP: FS22_fendtFarmConPack.zip -> vehicles/rau/spridoport/spridoport.xml",
     "images": {
-      "FS 25": "img/Rau_Spridoport_FS_25.png",
-      "FS 22": "img/Rau_Spridoport_FS_22.png"
+      "FS 25": "img/Rau_Spridoport_FS_25.webp",
+      "FS 22": "img/Rau_Spridoport_FS_22.webp"
     }
   },
   {
@@ -34941,10 +34941,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Annaburger_XM3_FS_22.png",
+    "image": "img/Annaburger_XM3_FS_22.webp",
     "notes": "ZIP: FS22_holmerPack.zip -> annaburger/xm3/xm3.xml",
     "images": {
-      "FS 22": "img/Annaburger_XM3_FS_22.png"
+      "FS 22": "img/Annaburger_XM3_FS_22.webp"
     }
   },
   {
@@ -34965,10 +34965,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Holmer_GB_25_FS_22.png",
+    "image": "img/Holmer_GB_25_FS_22.webp",
     "notes": "ZIP: FS22_holmerPack.zip -> holmer/gb25/gb25.xml",
     "images": {
-      "FS 22": "img/Holmer_GB_25_FS_22.png"
+      "FS 22": "img/Holmer_GB_25_FS_22.webp"
     }
   },
   {
@@ -34989,10 +34989,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Holmer_MB_35_FS_22.png",
+    "image": "img/Holmer_MB_35_FS_22.webp",
     "notes": "ZIP: FS22_holmerPack.zip -> holmer/mb35/mb35.xml",
     "images": {
-      "FS 22": "img/Holmer_MB_35_FS_22.png"
+      "FS 22": "img/Holmer_MB_35_FS_22.webp"
     }
   },
   {
@@ -35016,10 +35016,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Holmer Pack"
     ],
-    "image": "img/Zunhammer_TV_585_FS_22.png",
+    "image": "img/Zunhammer_TV_585_FS_22.webp",
     "notes": "ZIP: FS22_holmerPack.zip -> zunhammer/tv585/tv585.xml",
     "images": {
-      "FS 22": "img/Zunhammer_TV_585_FS_22.png"
+      "FS 22": "img/Zunhammer_TV_585_FS_22.webp"
     }
   },
   {
@@ -35040,10 +35040,10 @@ const machines = [
     "dlcTags": [
       "FS 22: FarmCon22 - John Deere 5M Series"
     ],
-    "image": "img/John_Deere_5M_Series_FS_22.png",
+    "image": "img/John_Deere_5M_Series_FS_22.webp",
     "notes": "ZIP: FS22_johnDeereSeries5M.zip -> series5M.xml",
     "images": {
-      "FS 22": "img/John_Deere_5M_Series_FS_22.png"
+      "FS 22": "img/John_Deere_5M_Series_FS_22.webp"
     }
   },
   {
@@ -35064,10 +35064,10 @@ const machines = [
     "dlcTags": [
       "FS 22: FarmCon22 - John Deere 710"
     ],
-    "image": "img/John_Deere_Series_710_FS_22.png",
+    "image": "img/John_Deere_Series_710_FS_22.webp",
     "notes": "ZIP: FS22_johnDeereSeries710.zip -> series710.xml",
     "images": {
-      "FS 22": "img/John_Deere_Series_710_FS_22.png"
+      "FS 22": "img/John_Deere_Series_710_FS_22.webp"
     }
   },
   {
@@ -35088,10 +35088,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kverneland DF 2"
     ],
-    "image": "img/Kverneland_DF_2_FS_22.png",
+    "image": "img/Kverneland_DF_2_FS_22.webp",
     "notes": "ZIP: FS22_kvernelandDF2.zip -> df2FrontTank/df2FrontTank.xml",
     "images": {
-      "FS 22": "img/Kverneland_DF_2_FS_22.png"
+      "FS 22": "img/Kverneland_DF_2_FS_22.webp"
     }
   },
   {
@@ -35112,10 +35112,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kverneland e-drill maxi"
     ],
-    "image": "img/Kverneland_H_Series_FS_22.png",
+    "image": "img/Kverneland_H_Series_FS_22.webp",
     "notes": "ZIP: FS22_kvernelandEDrill.zip -> hSeries.xml",
     "images": {
-      "FS 22": "img/Kverneland_H_Series_FS_22.png"
+      "FS 22": "img/Kverneland_H_Series_FS_22.webp"
     }
   },
   {
@@ -35136,10 +35136,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kverneland TLX Geospread"
     ],
-    "image": "img/Kverneland_Exacta_TLX_GEOSPREAD_TL_3900_FS_22.png",
+    "image": "img/Kverneland_Exacta_TLX_GEOSPREAD_TL_3900_FS_22.webp",
     "notes": "ZIP: FS22_kvernelandTLXGeospread.zip -> tlxGeospread.xml",
     "images": {
-      "FS 22": "img/Kverneland_Exacta_TLX_GEOSPREAD_TL_3900_FS_22.png"
+      "FS 22": "img/Kverneland_Exacta_TLX_GEOSPREAD_TL_3900_FS_22.webp"
     }
   },
   {
@@ -35160,10 +35160,10 @@ const machines = [
     "dlcTags": [
       "FS 22: LodeKing Distinction"
     ],
-    "image": "img/Lodeking_Distinction_Double_Hopper_FS_22.png",
+    "image": "img/Lodeking_Distinction_Double_Hopper_FS_22.webp",
     "notes": "ZIP: FS22_lodeKingDistinction.zip -> distinction.xml",
     "images": {
-      "FS 22": "img/Lodeking_Distinction_Double_Hopper_FS_22.png"
+      "FS 22": "img/Lodeking_Distinction_Double_Hopper_FS_22.webp"
     }
   },
   {
@@ -35186,11 +35186,11 @@ const machines = [
       "FS 22: Precision Farming DLC",
       "FS 25: Precision Farming"
     ],
-    "image": "img/ISARIA_PRO_Active_FS_25.png",
+    "image": "img/ISARIA_PRO_Active_FS_25.webp",
     "notes": "ZIP: FS22_precisionFarming.zip -> vehicles/fritzmeier/isariaProActive/isariaProActive.xml",
     "images": {
-      "FS 25": "img/ISARIA_PRO_Active_FS_25.png",
-      "FS 22": "img/ISARIA_PRO_Active_FS_22.png"
+      "FS 25": "img/ISARIA_PRO_Active_FS_25.webp",
+      "FS 22": "img/ISARIA_PRO_Active_FS_22.webp"
     }
   },
   {
@@ -35213,11 +35213,11 @@ const machines = [
       "FS 22: Precision Farming DLC",
       "FS 25: Precision Farming"
     ],
-    "image": "img/John_Deere_R732i_PowrSpray_FS_25.png",
+    "image": "img/John_Deere_R732i_PowrSpray_FS_25.webp",
     "notes": "ZIP: FS22_precisionFarming.zip -> vehicles/johnDeere/r700i/r700i.xml",
     "images": {
-      "FS 25": "img/John_Deere_R732i_PowrSpray_FS_25.png",
-      "FS 22": "img/John_Deere_R732i_PowrSpray_FS_22.png"
+      "FS 25": "img/John_Deere_R732i_PowrSpray_FS_25.webp",
+      "FS 22": "img/John_Deere_R732i_PowrSpray_FS_22.webp"
     }
   },
   {
@@ -35241,10 +35241,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Precision Farming DLC"
     ],
-    "image": "img/Kotte_PTR_30000_FS_22.png",
+    "image": "img/Kotte_PTR_30000_FS_22.webp",
     "notes": "ZIP: FS22_precisionFarming.zip -> vehicles/kotte/ptr30000/ptr30000.xml",
     "images": {
-      "FS 22": "img/Kotte_PTR_30000_FS_22.png"
+      "FS 22": "img/Kotte_PTR_30000_FS_22.webp"
     }
   },
   {
@@ -35265,10 +35265,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Vicon EXTRA Pack"
     ],
-    "image": "img/Vicon_EXTRA_7100T_VARIO_FS_22.png",
+    "image": "img/Vicon_EXTRA_7100T_VARIO_FS_22.webp",
     "notes": "ZIP: FS22_viconExtraPack.zip -> extra7100TBX/extra7100TBX.xml",
     "images": {
-      "FS 22": "img/Vicon_EXTRA_7100T_VARIO_FS_22.png"
+      "FS 22": "img/Vicon_EXTRA_7100T_VARIO_FS_22.webp"
     }
   },
   {
@@ -35289,10 +35289,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Mach_2R_FS_22.png",
+    "image": "img/Antonio_Carraro_Mach_2R_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/mach2R/mach2R.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_Mach_2R_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_Mach_2R_FS_22.webp"
     }
   },
   {
@@ -35314,11 +35314,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Mach_4R_FS_25.png",
+    "image": "img/Antonio_Carraro_Mach_4R_FS_25.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/mach4R/mach4R.xml",
     "images": {
-      "FS 25": "img/Antonio_Carraro_Mach_4R_FS_25.png",
-      "FS 22": "img/Antonio_Carraro_Mach_4R_FS_22.png"
+      "FS 25": "img/Antonio_Carraro_Mach_4R_FS_25.webp",
+      "FS 22": "img/Antonio_Carraro_Mach_4R_FS_22.webp"
     }
   },
   {
@@ -35339,10 +35339,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_SuperTigre_635_FS_22.png",
+    "image": "img/Antonio_Carraro_SuperTigre_635_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/superTigre635/superTigre635.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_SuperTigre_635_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_SuperTigre_635_FS_22.webp"
     }
   },
   {
@@ -35363,10 +35363,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_TGF_10900_R_FS_22.png",
+    "image": "img/Antonio_Carraro_TGF_10900_R_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/tgf10900R/tgf10900R.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_TGF_10900_R_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_TGF_10900_R_FS_22.webp"
     }
   },
   {
@@ -35388,11 +35388,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_25.png",
+    "image": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_25.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/tigrecar3200/tigrecar3200.xml",
     "images": {
-      "FS 25": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_25.png",
-      "FS 22": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_22.png"
+      "FS 25": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_25.webp",
+      "FS 22": "img/Antonio_Carraro_Tigrecar_3200_GST_FS_22.webp"
     }
   },
   {
@@ -35413,10 +35413,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Tony_10900_SR_FS_22.png",
+    "image": "img/Antonio_Carraro_Tony_10900_SR_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/tony10900SR/tony10900SR.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_Tony_10900_SR_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_Tony_10900_SR_FS_22.webp"
     }
   },
   {
@@ -35437,10 +35437,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Tony_10900_TR_FS_22.png",
+    "image": "img/Antonio_Carraro_Tony_10900_TR_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/tony10900TR/tony10900TR.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_Tony_10900_TR_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_Tony_10900_TR_FS_22.webp"
     }
   },
   {
@@ -35462,11 +35462,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_Tony_10900_TTR_FS_25.png",
+    "image": "img/Antonio_Carraro_Tony_10900_TTR_FS_25.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/tony10900TTR/tony10900TTR.xml",
     "images": {
-      "FS 25": "img/Antonio_Carraro_Tony_10900_TTR_FS_25.png",
-      "FS 22": "img/Antonio_Carraro_Tony_10900_TTR_FS_22.png"
+      "FS 25": "img/Antonio_Carraro_Tony_10900_TTR_FS_25.webp",
+      "FS 22": "img/Antonio_Carraro_Tony_10900_TTR_FS_22.webp"
     }
   },
   {
@@ -35487,10 +35487,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_TTR_4400_FS_22.png",
+    "image": "img/Antonio_Carraro_TTR_4400_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/ttr4400/ttr4400.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_TTR_4400_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_TTR_4400_FS_22.webp"
     }
   },
   {
@@ -35511,10 +35511,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Antonio Carraro"
     ],
-    "image": "img/Antonio_Carraro_TTR_7600_Infinity_FS_22.png",
+    "image": "img/Antonio_Carraro_TTR_7600_Infinity_FS_22.webp",
     "notes": "Ścieżka: vehicles/antonioCarraro/ttr7600Infinity/ttr7600Infinity.xml",
     "images": {
-      "FS 22": "img/Antonio_Carraro_TTR_7600_Infinity_FS_22.png"
+      "FS 22": "img/Antonio_Carraro_TTR_7600_Infinity_FS_22.webp"
     }
   },
   {
@@ -35537,11 +35537,11 @@ const machines = [
       "FS 22: CLAAS SaddleTrac",
       "FS 25: CLAAS XERION SADDLE TRAC Pack"
     ],
-    "image": "img/Claas_XERION_4200_SADDLE_TRAC_FS_25.png",
+    "image": "img/Claas_XERION_4200_SADDLE_TRAC_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/xerion4000/xerion4000.xml",
     "images": {
-      "FS 25": "img/Claas_XERION_4200_SADDLE_TRAC_FS_25.png",
-      "FS 22": "img/Claas_XERION_4200_SADDLE_TRAC_FS_22.png"
+      "FS 25": "img/Claas_XERION_4200_SADDLE_TRAC_FS_25.webp",
+      "FS 22": "img/Claas_XERION_4200_SADDLE_TRAC_FS_22.webp"
     }
   },
   {
@@ -35567,11 +35567,11 @@ const machines = [
       "FS 22: CLAAS SaddleTrac",
       "FS 25: CLAAS XERION SADDLE TRAC Pack"
     ],
-    "image": "img/Kaweco_OPTI-JECT_800_FS_25.png",
+    "image": "img/Kaweco_OPTI-JECT_800_FS_25.webp",
     "notes": "Ścieżka: vehicles/kaweco/optiJect8/optiJect8.xml",
     "images": {
-      "FS 25": "img/Kaweco_OPTI-JECT_800_FS_25.png",
-      "FS 22": "img/Kaweco_OPTI-JECT_800_FS_22.png"
+      "FS 25": "img/Kaweco_OPTI-JECT_800_FS_25.webp",
+      "FS 22": "img/Kaweco_OPTI-JECT_800_FS_22.webp"
     }
   },
   {
@@ -35597,10 +35597,10 @@ const machines = [
       "FS 22: CLAAS SaddleTrac",
       "FS 25: CLAAS XERION SADDLE TRAC Pack"
     ],
-    "image": "img/Kaweco_XERION_SADDLE_TRAC_s_FS_25.png",
+    "image": "img/Kaweco_XERION_SADDLE_TRAC_s_FS_25.webp",
     "notes": "Ścieżka: vehicles/kaweco/saddleTracTanker/saddleTracTankerBack.xml",
     "images": {
-      "FS 25": "img/Kaweco_XERION_SADDLE_TRAC_s_FS_25.png"
+      "FS 25": "img/Kaweco_XERION_SADDLE_TRAC_s_FS_25.webp"
     }
   },
   {
@@ -35626,11 +35626,11 @@ const machines = [
       "FS 22: CLAAS SaddleTrac",
       "FS 25: CLAAS XERION SADDLE TRAC Pack"
     ],
-    "image": "img/Kaweco_Moduł_przedni_FS_25.png",
+    "image": "img/Kaweco_Moduł_przedni_FS_25.webp",
     "notes": "Ścieżka: vehicles/kaweco/saddleTracTanker/saddleTracTankerFront.xml",
     "images": {
-      "FS 25": "img/Kaweco_Moduł_przedni_FS_25.png",
-      "FS 22": "img/Kaweco_Moduł_przedni_FS_22.png"
+      "FS 25": "img/Kaweco_Moduł_przedni_FS_25.webp",
+      "FS 22": "img/Kaweco_Moduł_przedni_FS_22.webp"
     }
   },
   {
@@ -35652,11 +35652,11 @@ const machines = [
     "dlcTags": [
       "FS 22: ERO"
     ],
-    "image": "img/ERO_Grapeliner_Series_7000_FS_25.png",
+    "image": "img/ERO_Grapeliner_Series_7000_FS_25.webp",
     "notes": "Ścieżka: vehicles/ero/grapeliner7000/grapeliner7000.xml",
     "images": {
-      "FS 25": "img/ERO_Grapeliner_Series_7000_FS_25.png",
-      "FS 22": "img/ERO_Grapeliner_Series_7000_FS_22.png"
+      "FS 25": "img/ERO_Grapeliner_Series_7000_FS_25.webp",
+      "FS 22": "img/ERO_Grapeliner_Series_7000_FS_22.webp"
     }
   },
   {
@@ -35678,11 +35678,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Impex_Hannibal_T50_FS_25.png",
+    "image": "img/Impex_Hannibal_T50_FS_25.webp",
     "notes": "Ścieżka: vehicles/impex/hannibalT50/hannibalT50.xml",
     "images": {
-      "FS 25": "img/Impex_Hannibal_T50_FS_25.png",
-      "FS 22": "img/Impex_Hannibal_T50_FS_22.png"
+      "FS 25": "img/Impex_Hannibal_T50_FS_25.webp",
+      "FS 22": "img/Impex_Hannibal_T50_FS_22.webp"
     }
   },
   {
@@ -35704,11 +35704,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/John_Deere_843L-II_FS_25.png",
+    "image": "img/John_Deere_843L-II_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/fellerBuncher843L/fellerBuncher843L.xml",
     "images": {
-      "FS 25": "img/John_Deere_843L-II_FS_25.png",
-      "FS 22": "img/John_Deere_843L-II_FS_22.png"
+      "FS 25": "img/John_Deere_843L-II_FS_25.webp",
+      "FS 22": "img/John_Deere_843L-II_FS_22.webp"
     }
   },
   {
@@ -35730,11 +35730,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/John_Deere_848L-II_FS_25.png",
+    "image": "img/John_Deere_848L-II_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series848L/series848L.xml",
     "images": {
-      "FS 25": "img/John_Deere_848L-II_FS_25.png",
-      "FS 22": "img/John_Deere_848L-II_FS_22.png"
+      "FS 25": "img/John_Deere_848L-II_FS_25.webp",
+      "FS 22": "img/John_Deere_848L-II_FS_22.webp"
     }
   },
   {
@@ -35756,11 +35756,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Koller_K_300-T__SKA_1-Z_FS_25.png",
+    "image": "img/Koller_K_300-T__SKA_1-Z_FS_25.webp",
     "notes": "Ścieżka: vehicles/koller/k300/k300.xml",
     "images": {
-      "FS 25": "img/Koller_K_300-T__SKA_1-Z_FS_25.png",
-      "FS 22": "img/Koller_K_300-T__SKA_1-Z_FS_22.png"
+      "FS 25": "img/Koller_K_300-T__SKA_1-Z_FS_25.webp",
+      "FS 22": "img/Koller_K_300-T__SKA_1-Z_FS_22.webp"
     }
   },
   {
@@ -35782,11 +35782,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Koller_K_307c-H__ECKO_FLEX_FS_25.png",
+    "image": "img/Koller_K_307c-H__ECKO_FLEX_FS_25.webp",
     "notes": "Ścieżka: vehicles/koller/k307/k307.xml",
     "images": {
-      "FS 25": "img/Koller_K_307c-H__ECKO_FLEX_FS_25.png",
-      "FS 22": "img/Koller_K_307c-H__ECKO_FLEX_FS_22.png"
+      "FS 25": "img/Koller_K_307c-H__ECKO_FLEX_FS_25.webp",
+      "FS 22": "img/Koller_K_307c-H__ECKO_FLEX_FS_22.webp"
     }
   },
   {
@@ -35809,11 +35809,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Komatsu Harvester 911"
     ],
-    "image": "img/Komatsu_9115_X3M_2011_FS_25.png",
+    "image": "img/Komatsu_9115_X3M_2011_FS_25.webp",
     "notes": "Ścieżka: vehicles/komatsu/harvester911/harvester911.xml",
     "images": {
-      "FS 25": "img/Komatsu_9115_X3M_2011_FS_25.png",
-      "FS 22": "img/Komatsu_9115_X3M_2011_FS_22.png"
+      "FS 25": "img/Komatsu_9115_X3M_2011_FS_25.webp",
+      "FS 22": "img/Komatsu_9115_X3M_2011_FS_22.webp"
     }
   },
   {
@@ -35835,11 +35835,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Komatsu_951_FS_25.png",
+    "image": "img/Komatsu_951_FS_25.webp",
     "notes": "Ścieżka: vehicles/komatsu/harvester951/harvester951.xml",
     "images": {
-      "FS 25": "img/Komatsu_951_FS_25.png",
-      "FS 22": "img/Komatsu_951_FS_22.png"
+      "FS 25": "img/Komatsu_951_FS_25.webp",
+      "FS 22": "img/Komatsu_951_FS_22.webp"
     }
   },
   {
@@ -35862,11 +35862,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Kotschenreuther K300r"
     ],
-    "image": "img/Kotschenreuther_K_300R_Gen2_FS_25.png",
+    "image": "img/Kotschenreuther_K_300R_Gen2_FS_25.webp",
     "notes": "Ścieżka: vehicles/kotschenreuther/k300R/k300R.xml",
     "images": {
-      "FS 25": "img/Kotschenreuther_K_300R_Gen2_FS_25.png",
-      "FS 22": "img/Kotschenreuther_K_300R_Gen2_FS_22.png"
+      "FS 25": "img/Kotschenreuther_K_300R_Gen2_FS_25.webp",
+      "FS 22": "img/Kotschenreuther_K_300R_Gen2_FS_22.webp"
     }
   },
   {
@@ -35888,11 +35888,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Manitou_M50-4_FS_25.png",
+    "image": "img/Manitou_M50-4_FS_25.webp",
     "notes": "Ścieżka: vehicles/manitou/m504/m504.xml",
     "images": {
-      "FS 25": "img/Manitou_M50-4_FS_25.png",
-      "FS 22": "img/Manitou_M50-4_FS_22.png"
+      "FS 25": "img/Manitou_M50-4_FS_25.webp",
+      "FS 22": "img/Manitou_M50-4_FS_22.webp"
     }
   },
   {
@@ -35914,11 +35914,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Paladin_SFB_750_FS_25.png",
+    "image": "img/Paladin_SFB_750_FS_25.webp",
     "notes": "Ścieżka: vehicles/paladin/sfb750/sfb750.xml",
     "images": {
-      "FS 25": "img/Paladin_SFB_750_FS_25.png",
-      "FS 22": "img/Paladin_SFB_750_FS_22.png"
+      "FS 25": "img/Paladin_SFB_750_FS_25.webp",
+      "FS 22": "img/Paladin_SFB_750_FS_22.webp"
     }
   },
   {
@@ -35940,11 +35940,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Pfanzelt_DW_P_186_FS_25.png",
+    "image": "img/Pfanzelt_DW_P_186_FS_25.webp",
     "notes": "Ścieżka: vehicles/pfanzelt/dwp186/dwp186.xml",
     "images": {
-      "FS 25": "img/Pfanzelt_DW_P_186_FS_25.png",
-      "FS 22": "img/Pfanzelt_DW_P_186_FS_22.png"
+      "FS 25": "img/Pfanzelt_DW_P_186_FS_25.webp",
+      "FS 22": "img/Pfanzelt_DW_P_186_FS_22.webp"
     }
   },
   {
@@ -35966,11 +35966,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Pfanzelt_Felix_FS_25.png",
+    "image": "img/Pfanzelt_Felix_FS_25.webp",
     "notes": "Ścieżka: vehicles/pfanzelt/felix/felix.xml",
     "images": {
-      "FS 25": "img/Pfanzelt_Felix_FS_25.png",
-      "FS 22": "img/Pfanzelt_Felix_FS_22.png"
+      "FS 25": "img/Pfanzelt_Felix_FS_25.webp",
+      "FS 22": "img/Pfanzelt_Felix_FS_22.webp"
     }
   },
   {
@@ -35992,11 +35992,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Pfanzelt_Pm_Trac_III_FS_25.png",
+    "image": "img/Pfanzelt_Pm_Trac_III_FS_25.webp",
     "notes": "Ścieżka: vehicles/pfanzelt/pmTraclll/pmTraclll.xml",
     "images": {
-      "FS 25": "img/Pfanzelt_Pm_Trac_III_FS_25.png",
-      "FS 22": "img/Pfanzelt_Pm_Trac_III_FS_22.png"
+      "FS 25": "img/Pfanzelt_Pm_Trac_III_FS_25.webp",
+      "FS 22": "img/Pfanzelt_Pm_Trac_III_FS_22.webp"
     }
   },
   {
@@ -36018,11 +36018,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Pfanzelt_P13_4272_FS_25.png",
+    "image": "img/Pfanzelt_P13_4272_FS_25.webp",
     "notes": "Ścieżka: vehicles/pfanzelt/rwgP13/rwgP13.xml",
     "images": {
-      "FS 25": "img/Pfanzelt_P13_4272_FS_25.png",
-      "FS 22": "img/Pfanzelt_P13_4272_FS_22.png"
+      "FS 25": "img/Pfanzelt_P13_4272_FS_25.webp",
+      "FS 22": "img/Pfanzelt_P13_4272_FS_22.webp"
     }
   },
   {
@@ -36044,11 +36044,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Risutec_SKB-240_FS_25.png",
+    "image": "img/Risutec_SKB-240_FS_25.webp",
     "notes": "Ścieżka: vehicles/risutec/skb240A/skb240A.xml",
     "images": {
-      "FS 25": "img/Risutec_SKB-240_FS_25.png",
-      "FS 22": "img/Risutec_SKB-240_FS_22.png"
+      "FS 25": "img/Risutec_SKB-240_FS_25.webp",
+      "FS 22": "img/Risutec_SKB-240_FS_22.webp"
     }
   },
   {
@@ -36070,10 +36070,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Schwarzmüller_s_4A_FS_25.png",
+    "image": "img/Schwarzmüller_s_4A_FS_25.webp",
     "notes": "Ścieżka: vehicles/schwarzmueller/lowloader4A/lowloader4A.xml",
     "images": {
-      "FS 25": "img/Schwarzmüller_s_4A_FS_25.png"
+      "FS 25": "img/Schwarzmüller_s_4A_FS_25.webp"
     }
   },
   {
@@ -36096,10 +36096,10 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Schwarzmüller Semi Lowloader 3A"
     ],
-    "image": "img/Schwarzmüller_s_3A_FS_25.png",
+    "image": "img/Schwarzmüller_s_3A_FS_25.webp",
     "notes": "Ścieżka: vehicles/schwarzmueller/semiLowloader3A/semiLowloader3A.xml",
     "images": {
-      "FS 25": "img/Schwarzmüller_s_3A_FS_25.png"
+      "FS 25": "img/Schwarzmüller_s_3A_FS_25.webp"
     }
   },
   {
@@ -36121,11 +36121,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Schwarzmüller_timberTrailer_FS_25.png",
+    "image": "img/Schwarzmüller_timberTrailer_FS_25.webp",
     "notes": "Ścieżka: vehicles/schwarzmueller/timberTrailer/timberTrailer.xml",
     "images": {
-      "FS 25": "img/Schwarzmüller_timberTrailer_FS_25.png",
-      "FS 22": "img/Schwarzmüller_timberTrailer_FS_22.png"
+      "FS 25": "img/Schwarzmüller_timberTrailer_FS_25.webp",
+      "FS 22": "img/Schwarzmüller_timberTrailer_FS_22.webp"
     }
   },
   {
@@ -36148,11 +36148,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Schwarzmüller Timber Trailer Semi"
     ],
-    "image": "img/Schwarzmüller_timberTrailerSemi_FS_25.png",
+    "image": "img/Schwarzmüller_timberTrailerSemi_FS_25.webp",
     "notes": "Ścieżka: vehicles/schwarzmueller/timberTrailerSemi/timberTrailerSemi.xml",
     "images": {
-      "FS 25": "img/Schwarzmüller_timberTrailerSemi_FS_25.png",
-      "FS 22": "img/Schwarzmüller_timberTrailerSemi_FS_22.png"
+      "FS 25": "img/Schwarzmüller_timberTrailerSemi_FS_25.webp",
+      "FS 22": "img/Schwarzmüller_timberTrailerSemi_FS_22.webp"
     }
   },
   {
@@ -36174,11 +36174,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Tajfun_EGV_65_AHK_SG_FS_25.png",
+    "image": "img/Tajfun_EGV_65_AHK_SG_FS_25.webp",
     "notes": "Ścieżka: vehicles/tajfun/egv65AHK_SG/egv65AHK_SG.xml",
     "images": {
-      "FS 25": "img/Tajfun_EGV_65_AHK_SG_FS_25.png",
-      "FS 22": "img/Tajfun_EGV_65_AHK_SG_FS_22.png"
+      "FS 25": "img/Tajfun_EGV_65_AHK_SG_FS_25.webp",
+      "FS 22": "img/Tajfun_EGV_65_AHK_SG_FS_22.webp"
     }
   },
   {
@@ -36200,11 +36200,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/TMC_Cancela_THX-180_FS_25.png",
+    "image": "img/TMC_Cancela_THX-180_FS_25.webp",
     "notes": "Ścieżka: vehicles/tmcCancela/thx180/thx180.xml",
     "images": {
-      "FS 25": "img/TMC_Cancela_THX-180_FS_25.png",
-      "FS 22": "img/TMC_Cancela_THX-180_FS_22.png"
+      "FS 25": "img/TMC_Cancela_THX-180_FS_25.webp",
+      "FS 22": "img/TMC_Cancela_THX-180_FS_22.webp"
     }
   },
   {
@@ -36227,11 +36227,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_BM_2654_FS_25.png",
+    "image": "img/Volvo_BM_2654_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/bm2654/bm2654.xml",
     "images": {
-      "FS 25": "img/Volvo_BM_2654_FS_25.png",
-      "FS 22": "img/Volvo_BM_2654_FS_22.png"
+      "FS 25": "img/Volvo_BM_2654_FS_25.webp",
+      "FS 22": "img/Volvo_BM_2654_FS_22.webp"
     }
   },
   {
@@ -36254,11 +36254,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_DR_631_FS_25.png",
+    "image": "img/Volvo_DR_631_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/dr631/dr631.xml",
     "images": {
-      "FS 25": "img/Volvo_DR_631_FS_25.png",
-      "FS 22": "img/Volvo_DR_631_FS_22.png"
+      "FS 25": "img/Volvo_DR_631_FS_25.webp",
+      "FS 22": "img/Volvo_DR_631_FS_22.webp"
     }
   },
   {
@@ -36280,11 +36280,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_EC250DL_FS_25.png",
+    "image": "img/Volvo_EC250DL_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/ec250DL/ec250DL.xml",
     "images": {
-      "FS 25": "img/Volvo_EC250DL_FS_25.png",
-      "FS 22": "img/Volvo_EC250DL_FS_22.png"
+      "FS 25": "img/Volvo_EC250DL_FS_25.webp",
+      "FS 22": "img/Volvo_EC250DL_FS_22.webp"
     }
   },
   {
@@ -36306,11 +36306,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_EC380DL_FS_25.png",
+    "image": "img/Volvo_EC380DL_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/ec380DL/ec380DL.xml",
     "images": {
-      "FS 25": "img/Volvo_EC380DL_FS_25.png",
-      "FS 22": "img/Volvo_EC380DL_FS_22.png"
+      "FS 25": "img/Volvo_EC380DL_FS_25.webp",
+      "FS 22": "img/Volvo_EC380DL_FS_22.webp"
     }
   },
   {
@@ -36333,11 +36333,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Volvo F16 Globetrotter"
     ],
-    "image": "img/Volvo_F16_Globetrotter_FS_25.png",
+    "image": "img/Volvo_F16_Globetrotter_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/f16/f16.xml",
     "images": {
-      "FS 25": "img/Volvo_F16_Globetrotter_FS_25.png",
-      "FS 22": "img/Volvo_F16_Globetrotter_FS_22.png"
+      "FS 25": "img/Volvo_F16_Globetrotter_FS_25.webp",
+      "FS 22": "img/Volvo_F16_Globetrotter_FS_22.webp"
     }
   },
   {
@@ -36359,11 +36359,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_FH16_FS_25.png",
+    "image": "img/Volvo_FH16_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/fh16/fh16.xml",
     "images": {
-      "FS 25": "img/Volvo_FH16_FS_25.png",
-      "FS 22": "img/Volvo_FH16_FS_22.png"
+      "FS 25": "img/Volvo_FH16_FS_25.webp",
+      "FS 22": "img/Volvo_FH16_FS_22.webp"
     }
   },
   {
@@ -36385,11 +36385,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_L120H_FS_25.png",
+    "image": "img/Volvo_L120H_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120H/l120H.xml",
     "images": {
-      "FS 25": "img/Volvo_L120H_FS_25.png",
-      "FS 22": "img/Volvo_L120H_FS_22.png"
+      "FS 25": "img/Volvo_L120H_FS_25.webp",
+      "FS 22": "img/Volvo_L120H_FS_22.webp"
     }
   },
   {
@@ -36411,11 +36411,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_l120HBagLifter_FS_25.png",
+    "image": "img/Volvo_l120HBagLifter_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120HBagLifter/l120HBagLifter.xml",
     "images": {
-      "FS 25": "img/Volvo_l120HBagLifter_FS_25.png",
-      "FS 22": "img/Volvo_l120HBagLifter_FS_22.png"
+      "FS 25": "img/Volvo_l120HBagLifter_FS_25.webp",
+      "FS 22": "img/Volvo_l120HBagLifter_FS_22.webp"
     }
   },
   {
@@ -36437,11 +36437,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_l120HHighTipShovel_FS_25.png",
+    "image": "img/Volvo_l120HHighTipShovel_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120HHighTipShovel/l120HHighTipShovel.xml",
     "images": {
-      "FS 25": "img/Volvo_l120HHighTipShovel_FS_25.png",
-      "FS 22": "img/Volvo_l120HHighTipShovel_FS_22.png"
+      "FS 25": "img/Volvo_l120HHighTipShovel_FS_25.webp",
+      "FS 22": "img/Volvo_l120HHighTipShovel_FS_22.webp"
     }
   },
   {
@@ -36463,11 +36463,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_l120HPalletFork_FS_25.png",
+    "image": "img/Volvo_l120HPalletFork_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120HPalletFork/l120HPalletFork.xml",
     "images": {
-      "FS 25": "img/Volvo_l120HPalletFork_FS_25.png",
-      "FS 22": "img/Volvo_l120HPalletFork_FS_22.png"
+      "FS 25": "img/Volvo_l120HPalletFork_FS_25.webp",
+      "FS 22": "img/Volvo_l120HPalletFork_FS_22.webp"
     }
   },
   {
@@ -36489,11 +36489,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_l120HRockShovel_FS_25.png",
+    "image": "img/Volvo_l120HRockShovel_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120HRockShovel/l120HRockShovel.xml",
     "images": {
-      "FS 25": "img/Volvo_l120HRockShovel_FS_25.png",
-      "FS 22": "img/Volvo_l120HRockShovel_FS_22.png"
+      "FS 25": "img/Volvo_l120HRockShovel_FS_25.webp",
+      "FS 22": "img/Volvo_l120HRockShovel_FS_22.webp"
     }
   },
   {
@@ -36515,11 +36515,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_l120HShovel_FS_25.png",
+    "image": "img/Volvo_l120HShovel_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l120HShovel/l120HShovel.xml",
     "images": {
-      "FS 25": "img/Volvo_l120HShovel_FS_25.png",
-      "FS 22": "img/Volvo_l120HShovel_FS_22.png"
+      "FS 25": "img/Volvo_l120HShovel_FS_25.webp",
+      "FS 22": "img/Volvo_l120HShovel_FS_22.webp"
     }
   },
   {
@@ -36541,11 +36541,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_L180H_FS_25.png",
+    "image": "img/Volvo_L180H_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l180H/l180H.xml",
     "images": {
-      "FS 25": "img/Volvo_L180H_FS_25.png",
-      "FS 22": "img/Volvo_L180H_FS_22.png"
+      "FS 25": "img/Volvo_L180H_FS_25.webp",
+      "FS 22": "img/Volvo_L180H_FS_22.webp"
     }
   },
   {
@@ -36567,11 +36567,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_s_s_FS_25.png",
+    "image": "img/Volvo_s_s_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l180HBagLifter/l180HBagLifter.xml",
     "images": {
-      "FS 25": "img/Volvo_s_s_FS_25.png",
-      "FS 22": "img/Volvo_s_s_FS_22.png"
+      "FS 25": "img/Volvo_s_s_FS_25.webp",
+      "FS 22": "img/Volvo_s_s_FS_22.webp"
     }
   },
   {
@@ -36593,11 +36593,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_L200H_High_Lift_FS_25.png",
+    "image": "img/Volvo_L200H_High_Lift_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/l200H/l200H.xml",
     "images": {
-      "FS 25": "img/Volvo_L200H_High_Lift_FS_25.png",
-      "FS 22": "img/Volvo_L200H_High_Lift_FS_22.png"
+      "FS 25": "img/Volvo_L200H_High_Lift_FS_25.webp",
+      "FS 22": "img/Volvo_L200H_High_Lift_FS_22.webp"
     }
   },
   {
@@ -36620,11 +36620,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_LM_841_FS_25.png",
+    "image": "img/Volvo_LM_841_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/lm841/lm841.xml",
     "images": {
-      "FS 25": "img/Volvo_LM_841_FS_25.png",
-      "FS 22": "img/Volvo_LM_841_FS_22.png"
+      "FS 25": "img/Volvo_LM_841_FS_25.webp",
+      "FS 22": "img/Volvo_LM_841_FS_22.webp"
     }
   },
   {
@@ -36647,11 +36647,11 @@ const machines = [
       "FS 22: Platinum",
       "FS 25: Volvo Pack"
     ],
-    "image": "img/Volvo_SM_462_FS_25.png",
+    "image": "img/Volvo_SM_462_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/sm462/sm462.xml",
     "images": {
-      "FS 25": "img/Volvo_SM_462_FS_25.png",
-      "FS 22": "img/Volvo_SM_462_FS_22.png"
+      "FS 25": "img/Volvo_SM_462_FS_25.webp",
+      "FS 22": "img/Volvo_SM_462_FS_22.webp"
     }
   },
   {
@@ -36673,11 +36673,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Volvo_VNX_300_FS_25.png",
+    "image": "img/Volvo_VNX_300_FS_25.webp",
     "notes": "Ścieżka: vehicles/volvo/vnx300/vnx300.xml",
     "images": {
-      "FS 25": "img/Volvo_VNX_300_FS_25.png",
-      "FS 22": "img/Volvo_VNX_300_FS_22.png"
+      "FS 25": "img/Volvo_VNX_300_FS_25.webp",
+      "FS 22": "img/Volvo_VNX_300_FS_22.webp"
     }
   },
   {
@@ -36699,11 +36699,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Westtech_WOODCRACKER_C550_FS_25.png",
+    "image": "img/Westtech_WOODCRACKER_C550_FS_25.webp",
     "notes": "Ścieżka: vehicles/westtech/c550/c550.xml",
     "images": {
-      "FS 25": "img/Westtech_WOODCRACKER_C550_FS_25.png",
-      "FS 22": "img/Westtech_WOODCRACKER_C550_FS_22.png"
+      "FS 25": "img/Westtech_WOODCRACKER_C550_FS_25.webp",
+      "FS 22": "img/Westtech_WOODCRACKER_C550_FS_22.webp"
     }
   },
   {
@@ -36725,11 +36725,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Platinum"
     ],
-    "image": "img/Westtech_WOODCRACKER_G1650_FS_25.png",
+    "image": "img/Westtech_WOODCRACKER_G1650_FS_25.webp",
     "notes": "Ścieżka: vehicles/westtech/g1650/g1650.xml",
     "images": {
-      "FS 25": "img/Westtech_WOODCRACKER_G1650_FS_25.png",
-      "FS 22": "img/Westtech_WOODCRACKER_G1650_FS_22.png"
+      "FS 25": "img/Westtech_WOODCRACKER_G1650_FS_25.webp",
+      "FS 22": "img/Westtech_WOODCRACKER_G1650_FS_22.webp"
     }
   },
   {
@@ -36751,11 +36751,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_s_s_FS_25.png",
+    "image": "img/Göweil_s_s_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/btgqu/btgqu.xml",
     "images": {
-      "FS 25": "img/Göweil_s_s_FS_25.png",
-      "FS 22": "img/Göweil_s_s_FS_22.png"
+      "FS 25": "img/Göweil_s_s_FS_25.webp",
+      "FS 22": "img/Göweil_s_s_FS_22.webp"
     }
   },
   {
@@ -36777,11 +36777,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_G1015_FS_25.png",
+    "image": "img/Göweil_G1015_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/g1015/g1015.xml",
     "images": {
-      "FS 25": "img/Göweil_G1015_FS_25.png",
-      "FS 22": "img/Göweil_G1015_FS_22.png"
+      "FS 25": "img/Göweil_G1015_FS_25.webp",
+      "FS 22": "img/Göweil_G1015_FS_22.webp"
     }
   },
   {
@@ -36803,11 +36803,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_G-1_F125_FS_25.png",
+    "image": "img/Göweil_G-1_F125_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/g1F125/g1F125.xml",
     "images": {
-      "FS 25": "img/Göweil_G-1_F125_FS_25.png",
-      "FS 22": "img/Göweil_G-1_F125_FS_22.png"
+      "FS 25": "img/Göweil_G-1_F125_FS_25.webp",
+      "FS 22": "img/Göweil_G-1_F125_FS_22.webp"
     }
   },
   {
@@ -36829,11 +36829,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_G-1_F125_Kombi_FS_25.png",
+    "image": "img/Göweil_G-1_F125_Kombi_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/g1F125Kombi/g1F125Kombi.xml",
     "images": {
-      "FS 25": "img/Göweil_G-1_F125_Kombi_FS_25.png",
-      "FS 22": "img/Göweil_G-1_F125_Kombi_FS_22.png"
+      "FS 25": "img/Göweil_G-1_F125_Kombi_FS_25.webp",
+      "FS 22": "img/Göweil_G-1_F125_Kombi_FS_22.webp"
     }
   },
   {
@@ -36855,11 +36855,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_G4010_Q_Profi_FS_25.png",
+    "image": "img/Göweil_G4010_Q_Profi_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/g4010Q/g4010Q.xml",
     "images": {
-      "FS 25": "img/Göweil_G4010_Q_Profi_FS_25.png",
-      "FS 22": "img/Göweil_G4010_Q_Profi_FS_22.png"
+      "FS 25": "img/Göweil_G4010_Q_Profi_FS_25.webp",
+      "FS 22": "img/Göweil_G4010_Q_Profi_FS_22.webp"
     }
   },
   {
@@ -36881,11 +36881,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_G5020_FS_25.png",
+    "image": "img/Göweil_G5020_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/g5020/g5020.xml",
     "images": {
-      "FS 25": "img/Göweil_G5020_FS_25.png",
-      "FS 22": "img/Göweil_G5020_FS_22.png"
+      "FS 25": "img/Göweil_G5020_FS_25.webp",
+      "FS 22": "img/Göweil_G5020_FS_22.webp"
     }
   },
   {
@@ -36906,10 +36906,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_LT-Master_F115_FS_22.png",
+    "image": "img/Göweil_LT-Master_F115_FS_22.webp",
     "notes": "Ścieżka: vehicles/goeweil/ltMaster/ltMaster.xml",
     "images": {
-      "FS 22": "img/Göweil_LT-Master_F115_FS_22.png"
+      "FS 22": "img/Göweil_LT-Master_F115_FS_22.webp"
     }
   },
   {
@@ -36931,11 +36931,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Göweil"
     ],
-    "image": "img/Göweil_VARIO-Master_V140_FS_25.png",
+    "image": "img/Göweil_VARIO-Master_V140_FS_25.webp",
     "notes": "Ścieżka: vehicles/goeweil/varioMaster/varioMaster.xml",
     "images": {
-      "FS 25": "img/Göweil_VARIO-Master_V140_FS_25.png",
-      "FS 22": "img/Göweil_VARIO-Master_V140_FS_22.png"
+      "FS 25": "img/Göweil_VARIO-Master_V140_FS_25.webp",
+      "FS 22": "img/Göweil_VARIO-Master_V140_FS_22.webp"
     }
   },
   {
@@ -36957,11 +36957,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Avatar_1225_SD_FS_25.png",
+    "image": "img/Horsch_Avatar_1225_SD_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/avatar1225/avatar1225.xml",
     "images": {
-      "FS 25": "img/Horsch_Avatar_1225_SD_FS_25.png",
-      "FS 22": "img/Horsch_Avatar_1225_SD_FS_22.png"
+      "FS 25": "img/Horsch_Avatar_1225_SD_FS_25.webp",
+      "FS 22": "img/Horsch_Avatar_1225_SD_FS_22.webp"
     }
   },
   {
@@ -36983,11 +36983,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Cultro_12_TC_FS_25.png",
+    "image": "img/Horsch_Cultro_12_TC_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/cultro12TC/cultro12TC.xml",
     "images": {
-      "FS 25": "img/Horsch_Cultro_12_TC_FS_25.png",
-      "FS 22": "img/Horsch_Cultro_12_TC_FS_22.png"
+      "FS 25": "img/Horsch_Cultro_12_TC_FS_25.webp",
+      "FS 22": "img/Horsch_Cultro_12_TC_FS_22.webp"
     }
   },
   {
@@ -37008,10 +37008,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Cultro_9_TC_FS_22.png",
+    "image": "img/Horsch_Cultro_9_TC_FS_22.webp",
     "notes": "Ścieżka: vehicles/horsch/cultro9TC/cultro9TC.xml",
     "images": {
-      "FS 22": "img/Horsch_Cultro_9_TC_FS_22.png"
+      "FS 22": "img/Horsch_Cultro_9_TC_FS_22.webp"
     }
   },
   {
@@ -37034,11 +37034,11 @@ const machines = [
       "FS 22: Horsch Agrovation",
       "FS 25: Horsch Cura 24 ST"
     ],
-    "image": "img/Horsch_Cura_24_ST_FS_25.png",
+    "image": "img/Horsch_Cura_24_ST_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/cura24ST/cura24ST.xml",
     "images": {
-      "FS 25": "img/Horsch_Cura_24_ST_FS_25.png",
-      "FS 22": "img/Horsch_Cura_24_ST_FS_22.png"
+      "FS 25": "img/Horsch_Cura_24_ST_FS_25.webp",
+      "FS 22": "img/Horsch_Cura_24_ST_FS_22.webp"
     }
   },
   {
@@ -37060,11 +37060,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Finer_6_SL_FS_25.png",
+    "image": "img/Horsch_Finer_6_SL_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/finer6SL/finer6SL.xml",
     "images": {
-      "FS 25": "img/Horsch_Finer_6_SL_FS_25.png",
-      "FS 22": "img/Horsch_Finer_6_SL_FS_22.png"
+      "FS 25": "img/Horsch_Finer_6_SL_FS_25.webp",
+      "FS 22": "img/Horsch_Finer_6_SL_FS_22.webp"
     }
   },
   {
@@ -37087,11 +37087,11 @@ const machines = [
       "FS 22: Horsch Agrovation",
       "FS 25: Horsch Joker 8 RT"
     ],
-    "image": "img/Horsch_Joker_8_RT_FS_25.png",
+    "image": "img/Horsch_Joker_8_RT_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/joker8RT/joker8RT.xml",
     "images": {
-      "FS 25": "img/Horsch_Joker_8_RT_FS_25.png",
-      "FS 22": "img/Horsch_Joker_8_RT_FS_22.png"
+      "FS 25": "img/Horsch_Joker_8_RT_FS_25.webp",
+      "FS 22": "img/Horsch_Joker_8_RT_FS_22.webp"
     }
   },
   {
@@ -37113,11 +37113,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Maestro_2450_SV_FS_25.png",
+    "image": "img/Horsch_Maestro_2450_SV_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/maestro2450SV/maestro2450SV.xml",
     "images": {
-      "FS 25": "img/Horsch_Maestro_2450_SV_FS_25.png",
-      "FS 22": "img/Horsch_Maestro_2450_SV_FS_22.png"
+      "FS 25": "img/Horsch_Maestro_2450_SV_FS_25.webp",
+      "FS 22": "img/Horsch_Maestro_2450_SV_FS_22.webp"
     }
   },
   {
@@ -37139,11 +37139,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Maestro_975_RX_FS_25.png",
+    "image": "img/Horsch_Maestro_975_RX_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/maestro975RX/maestro975RX.xml",
     "images": {
-      "FS 25": "img/Horsch_Maestro_975_RX_FS_25.png",
-      "FS 22": "img/Horsch_Maestro_975_RX_FS_22.png"
+      "FS 25": "img/Horsch_Maestro_975_RX_FS_25.webp",
+      "FS 22": "img/Horsch_Maestro_975_RX_FS_22.webp"
     }
   },
   {
@@ -37165,11 +37165,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Partner_1600_FT_FS_25.png",
+    "image": "img/Horsch_Partner_1600_FT_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/partner1600FT/partner1600FT.xml",
     "images": {
-      "FS 25": "img/Horsch_Partner_1600_FT_FS_25.png",
-      "FS 22": "img/Horsch_Partner_1600_FT_FS_22.png"
+      "FS 25": "img/Horsch_Partner_1600_FT_FS_25.webp",
+      "FS 22": "img/Horsch_Partner_1600_FT_FS_22.webp"
     }
   },
   {
@@ -37192,11 +37192,11 @@ const machines = [
       "FS 22: Horsch Agrovation",
       "FS 25: Horsch Pronto Pack"
     ],
-    "image": "img/Horsch_Pronto_3_DC_FS_25.png",
+    "image": "img/Horsch_Pronto_3_DC_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/pronto3DC/pronto3DC.xml",
     "images": {
-      "FS 25": "img/Horsch_Pronto_3_DC_FS_25.png",
-      "FS 22": "img/Horsch_Pronto_3_DC_FS_22.png"
+      "FS 25": "img/Horsch_Pronto_3_DC_FS_25.webp",
+      "FS 22": "img/Horsch_Pronto_3_DC_FS_22.webp"
     }
   },
   {
@@ -37219,11 +37219,11 @@ const machines = [
       "FS 22: Horsch Agrovation",
       "FS 25: Horsch Pronto Pack"
     ],
-    "image": "img/Horsch_Pronto_6_DC_FS_25.png",
+    "image": "img/Horsch_Pronto_6_DC_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/pronto6DC/pronto6DC.xml",
     "images": {
-      "FS 25": "img/Horsch_Pronto_6_DC_FS_25.png",
-      "FS 22": "img/Horsch_Pronto_6_DC_FS_22.png"
+      "FS 25": "img/Horsch_Pronto_6_DC_FS_25.webp",
+      "FS 22": "img/Horsch_Pronto_6_DC_FS_22.webp"
     }
   },
   {
@@ -37244,10 +37244,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Taro_6_SL_FS_22.png",
+    "image": "img/Horsch_Taro_6_SL_FS_22.webp",
     "notes": "Ścieżka: vehicles/horsch/taro6SL/taro6SL.xml",
     "images": {
-      "FS 22": "img/Horsch_Taro_6_SL_FS_22.png"
+      "FS 22": "img/Horsch_Taro_6_SL_FS_22.webp"
     }
   },
   {
@@ -37269,11 +37269,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Horsch Agrovation"
     ],
-    "image": "img/Horsch_Tiger_8_MT_FS_25.png",
+    "image": "img/Horsch_Tiger_8_MT_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/tiger8MT/tiger8MT.xml",
     "images": {
-      "FS 25": "img/Horsch_Tiger_8_MT_FS_25.png",
-      "FS 22": "img/Horsch_Tiger_8_MT_FS_22.png"
+      "FS 25": "img/Horsch_Tiger_8_MT_FS_25.webp",
+      "FS 22": "img/Horsch_Tiger_8_MT_FS_22.webp"
     }
   },
   {
@@ -37296,11 +37296,11 @@ const machines = [
       "FS 22: Horsch Agrovation",
       "FS 25: Horsch Transformer 12 VF"
     ],
-    "image": "img/Horsch_Transformer_12_VF_FS_25.png",
+    "image": "img/Horsch_Transformer_12_VF_FS_25.webp",
     "notes": "Ścieżka: vehicles/horsch/transformer12VF/transformer12VF.xml",
     "images": {
-      "FS 25": "img/Horsch_Transformer_12_VF_FS_25.png",
-      "FS 22": "img/Horsch_Transformer_12_VF_FS_22.png"
+      "FS 25": "img/Horsch_Transformer_12_VF_FS_25.webp",
+      "FS 22": "img/Horsch_Transformer_12_VF_FS_22.webp"
     }
   },
   {
@@ -37322,11 +37322,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Agrio_DINO_II_FS_25.png",
+    "image": "img/Agrio_DINO_II_FS_25.webp",
     "notes": "Ścieżka: vehicles/agrio/dinoII/dinoII.xml",
     "images": {
-      "FS 25": "img/Agrio_DINO_II_FS_25.png",
-      "FS 22": "img/Agrio_DINO_II_FS_22.png"
+      "FS 25": "img/Agrio_DINO_II_FS_25.webp",
+      "FS 22": "img/Agrio_DINO_II_FS_22.webp"
     }
   },
   {
@@ -37349,11 +37349,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Agrio Gigant"
     ],
-    "image": "img/Agrio_GIGANT_13500_FS_25.png",
+    "image": "img/Agrio_GIGANT_13500_FS_25.webp",
     "notes": "Ścieżka: vehicles/agrio/gigant/gigant.xml",
     "images": {
-      "FS 25": "img/Agrio_GIGANT_13500_FS_25.png",
-      "FS 22": "img/Agrio_GIGANT_13500_FS_22.png"
+      "FS 25": "img/Agrio_GIGANT_13500_FS_25.webp",
+      "FS 22": "img/Agrio_GIGANT_13500_FS_22.webp"
     }
   },
   {
@@ -37376,11 +37376,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Agrio Mamut XL"
     ],
-    "image": "img/Agrio_MAMUT_XL_8000_FS_25.png",
+    "image": "img/Agrio_MAMUT_XL_8000_FS_25.webp",
     "notes": "Ścieżka: vehicles/agrio/mamutXL/mamutXL.xml",
     "images": {
-      "FS 25": "img/Agrio_MAMUT_XL_8000_FS_25.png",
-      "FS 22": "img/Agrio_MAMUT_XL_8000_FS_22.png"
+      "FS 25": "img/Agrio_MAMUT_XL_8000_FS_25.webp",
+      "FS 22": "img/Agrio_MAMUT_XL_8000_FS_22.webp"
     }
   },
   {
@@ -37403,11 +37403,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: BEDNAR COMBO SYSTEM CS 5000"
     ],
-    "image": "img/Bednar_CORSA_CN_9000_FS_25.png",
+    "image": "img/Bednar_CORSA_CN_9000_FS_25.webp",
     "notes": "Ścieżka: vehicles/bednar/cn9/cn9.xml",
     "images": {
-      "FS 25": "img/Bednar_CORSA_CN_9000_FS_25.png",
-      "FS 22": "img/Bednar_CORSA_CN_9000_FS_22.png"
+      "FS 25": "img/Bednar_CORSA_CN_9000_FS_25.webp",
+      "FS 22": "img/Bednar_CORSA_CN_9000_FS_22.webp"
     }
   },
   {
@@ -37430,11 +37430,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: BEDNAR COMBO SYSTEM CS 5000"
     ],
-    "image": "img/Bednar_CS_5000_FS_25.png",
+    "image": "img/Bednar_CS_5000_FS_25.webp",
     "notes": "Ścieżka: vehicles/bednar/cs5000/cs5000.xml",
     "images": {
-      "FS 25": "img/Bednar_CS_5000_FS_25.png",
-      "FS 22": "img/Bednar_CS_5000_FS_22.png"
+      "FS 25": "img/Bednar_CS_5000_FS_25.webp",
+      "FS 22": "img/Bednar_CS_5000_FS_22.webp"
     }
   },
   {
@@ -37456,11 +37456,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_25.png",
+    "image": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_25.webp",
     "notes": "Ścieżka: vehicles/bednar/katorKNProfi8000/katorKNProfi8000.xml",
     "images": {
-      "FS 25": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_25.png",
-      "FS 22": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_22.png"
+      "FS 25": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_25.webp",
+      "FS 22": "img/Bednar_KATOR_KN_8000Q_PROFI_FS_22.webp"
     }
   },
   {
@@ -37483,11 +37483,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: BEDNAR COMBO SYSTEM CS 5000"
     ],
-    "image": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_25.png",
+    "image": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_25.webp",
     "notes": "Ścieżka: vehicles/bednar/tn3000Profi/tn3000Profi.xml",
     "images": {
-      "FS 25": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_25.png",
-      "FS 22": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_22.png"
+      "FS 25": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_25.webp",
+      "FS 22": "img/Bednar_TERRALAND_TN_3000_HD7R_PROFI_FS_22.webp"
     }
   },
   {
@@ -37509,11 +37509,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_GBC_FS_25.png",
+    "image": "img/Dewulf_GBC_FS_25.webp",
     "notes": "Ścieżka: vehicles/dewulf/gbc/gbc.xml",
     "images": {
-      "FS 25": "img/Dewulf_GBC_FS_25.png",
-      "FS 22": "img/Dewulf_GBC_FS_22.png"
+      "FS 25": "img/Dewulf_GBC_FS_25.webp",
+      "FS 22": "img/Dewulf_GBC_FS_22.webp"
     }
   },
   {
@@ -37535,11 +37535,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_GCCI_FS_25.png",
+    "image": "img/Dewulf_GCCI_FS_25.webp",
     "notes": "Ścieżka: vehicles/dewulf/gcciGii/gcciGii.xml",
     "images": {
-      "FS 25": "img/Dewulf_GCCI_FS_25.png",
-      "FS 22": "img/Dewulf_GCCI_FS_22.png"
+      "FS 25": "img/Dewulf_GCCI_FS_25.webp",
+      "FS 22": "img/Dewulf_GCCI_FS_22.webp"
     }
   },
   {
@@ -37560,10 +37560,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_GKIIS_FS_22.png",
+    "image": "img/Dewulf_GKIIS_FS_22.webp",
     "notes": "Ścieżka: vehicles/dewulf/gkiis/gkiis.xml",
     "images": {
-      "FS 22": "img/Dewulf_GKIIS_FS_22.png"
+      "FS 22": "img/Dewulf_GKIIS_FS_22.webp"
     }
   },
   {
@@ -37585,11 +37585,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_P3CL_Profi_FS_25.png",
+    "image": "img/Dewulf_P3CL_Profi_FS_25.webp",
     "notes": "Ścieżka: vehicles/dewulf/p3Profi/p3CLProfi.xml",
     "images": {
-      "FS 25": "img/Dewulf_P3CL_Profi_FS_25.png",
-      "FS 22": "img/Dewulf_P3CL_Profi_FS_22.png"
+      "FS 25": "img/Dewulf_P3CL_Profi_FS_25.webp",
+      "FS 22": "img/Dewulf_P3CL_Profi_FS_22.webp"
     }
   },
   {
@@ -37611,11 +37611,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_P3K_Profi_FS_25.png",
+    "image": "img/Dewulf_P3K_Profi_FS_25.webp",
     "notes": "Ścieżka: vehicles/dewulf/p3Profi/p3Profi.xml",
     "images": {
-      "FS 25": "img/Dewulf_P3K_Profi_FS_25.png",
-      "FS 22": "img/Dewulf_P3K_Profi_FS_22.png"
+      "FS 25": "img/Dewulf_P3K_Profi_FS_25.webp",
+      "FS 22": "img/Dewulf_P3K_Profi_FS_22.webp"
     }
   },
   {
@@ -37637,11 +37637,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Dewulf_ZKIVSE_FS_25.png",
+    "image": "img/Dewulf_ZKIVSE_FS_25.webp",
     "notes": "Ścieżka: vehicles/dewulf/zkivSe/zkivSe.xml",
     "images": {
-      "FS 25": "img/Dewulf_ZKIVSE_FS_25.png",
-      "FS 22": "img/Dewulf_ZKIVSE_FS_22.png"
+      "FS 25": "img/Dewulf_ZKIVSE_FS_25.webp",
+      "FS 22": "img/Dewulf_ZKIVSE_FS_22.webp"
     }
   },
   {
@@ -37664,11 +37664,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Farmet Falcon 6 PRO Fert+"
     ],
-    "image": "img/Farmet_Falcon_6_PRO_Fert_FS_25.png",
+    "image": "img/Farmet_Falcon_6_PRO_Fert_FS_25.webp",
     "notes": "Ścieżka: vehicles/farmet/falcon6Pro/falcon6Pro.xml",
     "images": {
-      "FS 25": "img/Farmet_Falcon_6_PRO_Fert_FS_25.png",
-      "FS 22": "img/Farmet_Falcon_6_PRO_Fert_FS_22.png"
+      "FS 25": "img/Farmet_Falcon_6_PRO_Fert_FS_25.webp",
+      "FS 22": "img/Farmet_Falcon_6_PRO_Fert_FS_22.webp"
     }
   },
   {
@@ -37691,11 +37691,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Farmet Fantom 1250Pro"
     ],
-    "image": "img/Farmet_Fantom_1250_Pro_FS_25.png",
+    "image": "img/Farmet_Fantom_1250_Pro_FS_25.webp",
     "notes": "Ścieżka: vehicles/farmet/fantom1250Pro/fantom1250Pro.xml",
     "images": {
-      "FS 25": "img/Farmet_Fantom_1250_Pro_FS_25.png",
-      "FS 22": "img/Farmet_Fantom_1250_Pro_FS_22.png"
+      "FS 25": "img/Farmet_Fantom_1250_Pro_FS_25.webp",
+      "FS 22": "img/Farmet_Fantom_1250_Pro_FS_22.webp"
     }
   },
   {
@@ -37717,11 +37717,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Farmet_Softer_11_PS_FS_25.png",
+    "image": "img/Farmet_Softer_11_PS_FS_25.webp",
     "notes": "Ścieżka: vehicles/farmet/softer11/softer11.xml",
     "images": {
-      "FS 25": "img/Farmet_Softer_11_PS_FS_25.png",
-      "FS 22": "img/Farmet_Softer_11_PS_FS_22.png"
+      "FS 25": "img/Farmet_Softer_11_PS_FS_25.webp",
+      "FS 22": "img/Farmet_Softer_11_PS_FS_22.webp"
     }
   },
   {
@@ -37743,11 +37743,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Farmtech_DDK_2400_FS_25.png",
+    "image": "img/Farmtech_DDK_2400_FS_25.webp",
     "notes": "Ścieżka: vehicles/farmtech/ddk2400/ddk2400.xml",
     "images": {
-      "FS 25": "img/Farmtech_DDK_2400_FS_25.png",
-      "FS 22": "img/Farmtech_DDK_2400_FS_22.png"
+      "FS 25": "img/Farmtech_DDK_2400_FS_25.webp",
+      "FS 22": "img/Farmtech_DDK_2400_FS_22.webp"
     }
   },
   {
@@ -37769,11 +37769,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Fiat_160-90_DT_FS_25.png",
+    "image": "img/Fiat_160-90_DT_FS_25.webp",
     "notes": "Ścieżka: vehicles/fiat/series90/series90.xml",
     "images": {
-      "FS 25": "img/Fiat_160-90_DT_FS_25.png",
-      "FS 22": "img/Fiat_160-90_DT_FS_22.png"
+      "FS 25": "img/Fiat_160-90_DT_FS_25.webp",
+      "FS 22": "img/Fiat_160-90_DT_FS_22.webp"
     }
   },
   {
@@ -37794,10 +37794,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Gorenc_Puler_450_FS_22.png",
+    "image": "img/Gorenc_Puler_450_FS_22.webp",
     "notes": "Ścieżka: vehicles/gorenc/puler450/puler450.xml",
     "images": {
-      "FS 22": "img/Gorenc_Puler_450_FS_22.png"
+      "FS 22": "img/Gorenc_Puler_450_FS_22.webp"
     }
   },
   {
@@ -37819,11 +37819,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Gorenc_Puler_600_FS_25.png",
+    "image": "img/Gorenc_Puler_600_FS_25.webp",
     "notes": "Ścieżka: vehicles/gorenc/puler600/puler600.xml",
     "images": {
-      "FS 25": "img/Gorenc_Puler_600_FS_25.png",
-      "FS 22": "img/Gorenc_Puler_600_FS_22.png"
+      "FS 25": "img/Gorenc_Puler_600_FS_25.webp",
+      "FS 22": "img/Gorenc_Puler_600_FS_22.webp"
     }
   },
   {
@@ -37845,11 +37845,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Grimme_GF_400_FS_25.png",
+    "image": "img/Grimme_GF_400_FS_25.webp",
     "notes": "Ścieżka: vehicles/grimme/gf400/gf400.xml",
     "images": {
-      "FS 25": "img/Grimme_GF_400_FS_25.png",
-      "FS 22": "img/Grimme_GF_400_FS_22.png"
+      "FS 25": "img/Grimme_GF_400_FS_25.webp",
+      "FS 22": "img/Grimme_GF_400_FS_22.webp"
     }
   },
   {
@@ -37871,11 +37871,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Grimme_GF_800_FS_25.png",
+    "image": "img/Grimme_GF_800_FS_25.webp",
     "notes": "Ścieżka: vehicles/grimme/gf800/gf800.xml",
     "images": {
-      "FS 25": "img/Grimme_GF_800_FS_25.png",
-      "FS 22": "img/Grimme_GF_800_FS_22.png"
+      "FS 25": "img/Grimme_GF_800_FS_25.webp",
+      "FS 22": "img/Grimme_GF_800_FS_22.webp"
     }
   },
   {
@@ -37897,10 +37897,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Kverneland_Miniair_Nova_s_FS_25.png",
+    "image": "img/Kverneland_Miniair_Nova_s_FS_25.webp",
     "notes": "Ścieżka: vehicles/kverneland/miniairNova3m/miniairNova3m.xml",
     "images": {
-      "FS 25": "img/Kverneland_Miniair_Nova_s_FS_25.png"
+      "FS 25": "img/Kverneland_Miniair_Nova_s_FS_25.webp"
     }
   },
   {
@@ -37921,10 +37921,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Lizard_Pickup_1984_FS_22.png",
+    "image": "img/Lizard_Pickup_1984_FS_22.webp",
     "notes": "Ścieżka: vehicles/lizard/pickup1984/pickup1984.xml",
     "images": {
-      "FS 22": "img/Lizard_Pickup_1984_FS_22.png"
+      "FS 22": "img/Lizard_Pickup_1984_FS_22.webp"
     }
   },
   {
@@ -37947,11 +37947,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Salek Winea 57 HTD Excellent"
     ],
-    "image": "img/Salek_Winea_57_HTD_Excellent_FS_25.png",
+    "image": "img/Salek_Winea_57_HTD_Excellent_FS_25.webp",
     "notes": "Ścieżka: vehicles/salek/wineaExcellent/wineaExcellent.xml",
     "images": {
-      "FS 25": "img/Salek_Winea_57_HTD_Excellent_FS_25.png",
-      "FS 22": "img/Salek_Winea_57_HTD_Excellent_FS_22.png"
+      "FS 25": "img/Salek_Winea_57_HTD_Excellent_FS_25.webp",
+      "FS 22": "img/Salek_Winea_57_HTD_Excellent_FS_22.webp"
     }
   },
   {
@@ -37973,11 +37973,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Samasz_KDD_941_STH_FS_25.png",
+    "image": "img/Samasz_KDD_941_STH_FS_25.webp",
     "notes": "Ścieżka: vehicles/samasz/kdd941STH/kdd941STH.xml",
     "images": {
-      "FS 25": "img/Samasz_KDD_941_STH_FS_25.png",
-      "FS 22": "img/Samasz_KDD_941_STH_FS_22.png"
+      "FS 25": "img/Samasz_KDD_941_STH_FS_25.webp",
+      "FS 22": "img/Samasz_KDD_941_STH_FS_22.webp"
     }
   },
   {
@@ -37999,11 +37999,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Samasz_KDF_341_S_FS_25.png",
+    "image": "img/Samasz_KDF_341_S_FS_25.webp",
     "notes": "Ścieżka: vehicles/samasz/kdf341S/kdf341S.xml",
     "images": {
-      "FS 25": "img/Samasz_KDF_341_S_FS_25.png",
-      "FS 22": "img/Samasz_KDF_341_S_FS_22.png"
+      "FS 25": "img/Samasz_KDF_341_S_FS_25.webp",
+      "FS 22": "img/Samasz_KDF_341_S_FS_22.webp"
     }
   },
   {
@@ -38025,11 +38025,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Samasz_P8_-_890_FS_25.png",
+    "image": "img/Samasz_P8_-_890_FS_25.webp",
     "notes": "Ścieżka: vehicles/samasz/p8890Tedder/p8890Tedder.xml",
     "images": {
-      "FS 25": "img/Samasz_P8_-_890_FS_25.png",
-      "FS 22": "img/Samasz_P8_-_890_FS_22.png"
+      "FS 25": "img/Samasz_P8_-_890_FS_25.webp",
+      "FS 22": "img/Samasz_P8_-_890_FS_22.webp"
     }
   },
   {
@@ -38052,11 +38052,11 @@ const machines = [
       "FS 22: Premium",
       "FS 25: Unia Apollo 16 Premium"
     ],
-    "image": "img/Unia_APOLLO_16_Premium_FS_25.png",
+    "image": "img/Unia_APOLLO_16_Premium_FS_25.webp",
     "notes": "Ścieżka: vehicles/unia/apollo16Premium/apollo16Premium.xml",
     "images": {
-      "FS 25": "img/Unia_APOLLO_16_Premium_FS_25.png",
-      "FS 22": "img/Unia_APOLLO_16_Premium_FS_22.png"
+      "FS 25": "img/Unia_APOLLO_16_Premium_FS_25.webp",
+      "FS 22": "img/Unia_APOLLO_16_Premium_FS_22.webp"
     }
   },
   {
@@ -38078,11 +38078,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Unia_ARES_XL_FS_25.png",
+    "image": "img/Unia_ARES_XL_FS_25.webp",
     "notes": "Ścieżka: vehicles/unia/aresXL/aresXL.xml",
     "images": {
-      "FS 25": "img/Unia_ARES_XL_FS_25.png",
-      "FS 22": "img/Unia_ARES_XL_FS_22.png"
+      "FS 25": "img/Unia_ARES_XL_FS_25.webp",
+      "FS 22": "img/Unia_ARES_XL_FS_22.webp"
     }
   },
   {
@@ -38103,10 +38103,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Unia_FENIX_3000-4_FS_22.png",
+    "image": "img/Unia_FENIX_3000-4_FS_22.webp",
     "notes": "Ścieżka: vehicles/unia/fenix3000/fenix3000.xml",
     "images": {
-      "FS 22": "img/Unia_FENIX_3000-4_FS_22.png"
+      "FS 22": "img/Unia_FENIX_3000-4_FS_22.webp"
     }
   },
   {
@@ -38128,11 +38128,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Wifo_HMZ_340-3000_FS_25.png",
+    "image": "img/Wifo_HMZ_340-3000_FS_25.webp",
     "notes": "Ścieżka: vehicles/wifo/hmz3403000/hmz3403000.xml",
     "images": {
-      "FS 25": "img/Wifo_HMZ_340-3000_FS_25.png",
-      "FS 22": "img/Wifo_HMZ_340-3000_FS_22.png"
+      "FS 25": "img/Wifo_HMZ_340-3000_FS_25.webp",
+      "FS 22": "img/Wifo_HMZ_340-3000_FS_22.webp"
     }
   },
   {
@@ -38153,10 +38153,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Wifo_HOD-V-275_FS_22.png",
+    "image": "img/Wifo_HOD-V-275_FS_22.webp",
     "notes": "Ścieżka: vehicles/wifo/hodV275/hodV275.xml",
     "images": {
-      "FS 22": "img/Wifo_HOD-V-275_FS_22.png"
+      "FS 22": "img/Wifo_HOD-V-275_FS_22.webp"
     }
   },
   {
@@ -38177,10 +38177,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Wifo_P46B_FS_22.png",
+    "image": "img/Wifo_P46B_FS_22.webp",
     "notes": "Ścieżka: vehicles/wifo/p46B/p46B.xml",
     "images": {
-      "FS 22": "img/Wifo_P46B_FS_22.png"
+      "FS 22": "img/Wifo_P46B_FS_22.webp"
     }
   },
   {
@@ -38202,11 +38202,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Premium"
     ],
-    "image": "img/Zetor_Crystal_16045_FS_25.png",
+    "image": "img/Zetor_Crystal_16045_FS_25.webp",
     "notes": "Ścieżka: vehicles/zetor/crystal16045/crystal16045.xml",
     "images": {
-      "FS 25": "img/Zetor_Crystal_16045_FS_25.png",
-      "FS 22": "img/Zetor_Crystal_16045_FS_22.png"
+      "FS 25": "img/Zetor_Crystal_16045_FS_25.webp",
+      "FS 22": "img/Zetor_Crystal_16045_FS_22.webp"
     }
   },
   {
@@ -38225,10 +38225,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agco_8010_Series_FS_25.png",
+    "image": "img/Agco_8010_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agco/series8000/series8000.xml",
     "images": {
-      "FS 25": "img/Agco_8010_Series_FS_25.png"
+      "FS 25": "img/Agco_8010_Series_FS_25.webp"
     }
   },
   {
@@ -38247,10 +38247,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/AGI_Batco_BCX³_1549_-_MY2022_FS_25.png",
+    "image": "img/AGI_Batco_BCX³_1549_-_MY2022_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agi/bcx3/bcx3.xml",
     "images": {
-      "FS 25": "img/AGI_Batco_BCX³_1549_-_MY2022_FS_25.png"
+      "FS 25": "img/AGI_Batco_BCX³_1549_-_MY2022_FS_25.webp"
     }
   },
   {
@@ -38269,10 +38269,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/AGI_Westfield_MKX_13-94_-_MY2022_FS_25.png",
+    "image": "img/AGI_Westfield_MKX_13-94_-_MY2022_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agi/mkx13/mkx13.xml",
     "images": {
-      "FS 25": "img/AGI_Westfield_MKX_13-94_-_MY2022_FS_25.png"
+      "FS 25": "img/AGI_Westfield_MKX_13-94_-_MY2022_FS_25.webp"
     }
   },
   {
@@ -38294,11 +38294,11 @@ const machines = [
     "dlcTags": [
       "FS 22: AGI"
     ],
-    "image": "img/AGI_Storm_FX_Seed_Treater_FS_25.png",
+    "image": "img/AGI_Storm_FX_Seed_Treater_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agi/stormFX/stormFX.xml",
     "images": {
-      "FS 22": "img/AGI_Storm_FX_Seed_Treater_FS_22.png",
-      "FS 25": "img/AGI_Storm_FX_Seed_Treater_FS_25.png"
+      "FS 22": "img/AGI_Storm_FX_Seed_Treater_FS_22.webp",
+      "FS 25": "img/AGI_Storm_FX_Seed_Treater_FS_25.webp"
     }
   },
   {
@@ -38320,11 +38320,11 @@ const machines = [
     "dlcTags": [
       "FS 22: AGI"
     ],
-    "image": "img/AGI_Westfield_STX²_10-51_FS_25.png",
+    "image": "img/AGI_Westfield_STX²_10-51_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agi/stx2/stx2.xml",
     "images": {
-      "FS 22": "img/AGI_Westfield_STX²_10-51_FS_22.png",
-      "FS 25": "img/AGI_Westfield_STX²_10-51_FS_25.png"
+      "FS 22": "img/AGI_Westfield_STX²_10-51_FS_22.webp",
+      "FS 25": "img/AGI_Westfield_STX²_10-51_FS_25.webp"
     }
   },
   {
@@ -38346,11 +38346,11 @@ const machines = [
     "dlcTags": [
       "FS 22: AGI"
     ],
-    "image": "img/AGI_Westfield_UTX_44_FS_25.png",
+    "image": "img/AGI_Westfield_UTX_44_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agi/utx44/utx44.xml",
     "images": {
-      "FS 22": "img/AGI_Westfield_UTX_44_FS_22.png",
-      "FS 25": "img/AGI_Westfield_UTX_44_FS_25.png"
+      "FS 22": "img/AGI_Westfield_UTX_44_FS_22.webp",
+      "FS 25": "img/AGI_Westfield_UTX_44_FS_25.webp"
     }
   },
   {
@@ -38369,10 +38369,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agrifac_Condor_Endurance_II_FS_25.png",
+    "image": "img/Agrifac_Condor_Endurance_II_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agrifac/condorEndurance2/condorEndurance2.xml",
     "images": {
-      "FS 25": "img/Agrifac_Condor_Endurance_II_FS_25.png"
+      "FS 25": "img/Agrifac_Condor_Endurance_II_FS_25.webp"
     }
   },
   {
@@ -38391,10 +38391,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agrifac_LightTraxx_FS_25.png",
+    "image": "img/Agrifac_LightTraxx_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agrifac/lightOptitraxx/lightOptitraxx.xml",
     "images": {
-      "FS 25": "img/Agrifac_LightTraxx_FS_25.png"
+      "FS 25": "img/Agrifac_LightTraxx_FS_25.webp"
     }
   },
   {
@@ -38413,10 +38413,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agrisem_Combiplow_Gold_FS_25.png",
+    "image": "img/Agrisem_Combiplow_Gold_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agrisem/combiplow/combiplow.xml",
     "images": {
-      "FS 25": "img/Agrisem_Combiplow_Gold_FS_25.png"
+      "FS 25": "img/Agrisem_Combiplow_Gold_FS_25.webp"
     }
   },
   {
@@ -38435,10 +38435,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_AQUILA_DRIVE_400_FS_25.png",
+    "image": "img/Agro-Masz_AQUILA_DRIVE_400_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/aquilaDrive400/aquilaDrive400.xml",
     "images": {
-      "FS 25": "img/Agro-Masz_AQUILA_DRIVE_400_FS_25.png"
+      "FS 25": "img/Agro-Masz_AQUILA_DRIVE_400_FS_25.webp"
     }
   },
   {
@@ -38457,10 +38457,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Agro-Masz_GRIZZLY_X4_FS_25.png",
+    "image": "img/Agro-Masz_GRIZZLY_X4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/agromasz/grizzlyX4/grizzlyX4.xml",
     "images": {
-      "FS 25": "img/Agro-Masz_GRIZZLY_X4_FS_25.png"
+      "FS 25": "img/Agro-Masz_GRIZZLY_X4_FS_25.webp"
     }
   },
   {
@@ -38479,10 +38479,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_s_s_s_FS_25.png",
+    "image": "img/Albutt_s_s_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/f155A/f155A.xml",
     "images": {
-      "FS 25": "img/Albutt_s_s_s_FS_25.png"
+      "FS 25": "img/Albutt_s_s_s_FS_25.webp"
     }
   },
   {
@@ -38501,10 +38501,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_F155A_Telehandler_FS_25.png",
+    "image": "img/Albutt_F155A_Telehandler_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/f155A/f155A_telehandler.xml",
     "images": {
-      "FS 25": "img/Albutt_F155A_Telehandler_FS_25.png"
+      "FS 25": "img/Albutt_F155A_Telehandler_FS_25.webp"
     }
   },
   {
@@ -38523,10 +38523,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_F155A_Wheel_Loader_FS_25.png",
+    "image": "img/Albutt_F155A_Wheel_Loader_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/f155A/f155A_wheelLoader.xml",
     "images": {
-      "FS 25": "img/Albutt_F155A_Wheel_Loader_FS_25.png"
+      "FS 25": "img/Albutt_F155A_Wheel_Loader_FS_25.webp"
     }
   },
   {
@@ -38545,10 +38545,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Albutt_SitePro_FS_25.png",
+    "image": "img/Albutt_SitePro_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/albutt/wheelLoaderLogFork/wheelLoaderLogFork.xml",
     "images": {
-      "FS 25": "img/Albutt_SitePro_FS_25.png"
+      "FS 25": "img/Albutt_SitePro_FS_25.webp"
     }
   },
   {
@@ -38567,10 +38567,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Alpego_K-Dyno_5-200_FS_25.png",
+    "image": "img/Alpego_K-Dyno_5-200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/alpego/kDyno200/kDyno200.xml",
     "images": {
-      "FS 25": "img/Alpego_K-Dyno_5-200_FS_25.png"
+      "FS 25": "img/Alpego_K-Dyno_5-200_FS_25.webp"
     }
   },
   {
@@ -38589,10 +38589,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Alpego_K-Extreme_11-500_FS_25.png",
+    "image": "img/Alpego_K-Extreme_11-500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/alpego/kExtreme500/kExtreme500.xml",
     "images": {
-      "FS 25": "img/Alpego_K-Extreme_11-500_FS_25.png"
+      "FS 25": "img/Alpego_K-Extreme_11-500_FS_25.webp"
     }
   },
   {
@@ -38611,10 +38611,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Alpego_K-Force_400_FS_25.png",
+    "image": "img/Alpego_K-Force_400_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/alpego/kForce400/kForce400.xml",
     "images": {
-      "FS 25": "img/Alpego_K-Force_400_FS_25.png"
+      "FS 25": "img/Alpego_K-Force_400_FS_25.webp"
     }
   },
   {
@@ -38633,10 +38633,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amazone_UX_5201_Super_FS_25.png",
+    "image": "img/Amazone_UX_5201_Super_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amazone/ux5201Super/ux5201Super.xml",
     "images": {
-      "FS 25": "img/Amazone_UX_5201_Super_FS_25.png"
+      "FS 25": "img/Amazone_UX_5201_Super_FS_25.webp"
     }
   },
   {
@@ -38655,10 +38655,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amity_Tech_Crop_Chaser_1000_FS_25.png",
+    "image": "img/Amity_Tech_Crop_Chaser_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amityTechnology/cc1000/cc1000.xml",
     "images": {
-      "FS 25": "img/Amity_Tech_Crop_Chaser_1000_FS_25.png"
+      "FS 25": "img/Amity_Tech_Crop_Chaser_1000_FS_25.webp"
     }
   },
   {
@@ -38677,10 +38677,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amity_Tech_3750_Defoliator_FS_25.png",
+    "image": "img/Amity_Tech_3750_Defoliator_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amityTechnology/defoliator3750/defoliator3750.xml",
     "images": {
-      "FS 25": "img/Amity_Tech_3750_Defoliator_FS_25.png"
+      "FS 25": "img/Amity_Tech_3750_Defoliator_FS_25.webp"
     }
   },
   {
@@ -38699,10 +38699,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Amity_Tech_2720_Harvester_Scrub_FS_25.png",
+    "image": "img/Amity_Tech_2720_Harvester_Scrub_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/amityTechnology/hrv12R/hrv12R.xml",
     "images": {
-      "FS 25": "img/Amity_Tech_2720_Harvester_Scrub_FS_25.png"
+      "FS 25": "img/Amity_Tech_2720_Harvester_Scrub_FS_25.webp"
     }
   },
   {
@@ -38721,10 +38721,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Anderson_Group_MERGEPRO_915_FS_25.png",
+    "image": "img/Anderson_Group_MERGEPRO_915_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/andersonGroup/mergePro915/mergePro915.xml",
     "images": {
-      "FS 25": "img/Anderson_Group_MERGEPRO_915_FS_25.png"
+      "FS 25": "img/Anderson_Group_MERGEPRO_915_FS_25.webp"
     }
   },
   {
@@ -38743,10 +38743,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_AW_2207_FS_25.png",
+    "image": "img/Annaburger_AW_2207_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/aw2207/aw2207.xml",
     "images": {
-      "FS 25": "img/Annaburger_AW_2207_FS_25.png"
+      "FS 25": "img/Annaburger_AW_2207_FS_25.webp"
     }
   },
   {
@@ -38765,10 +38765,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_AW_2216_FS_25.png",
+    "image": "img/Annaburger_AW_2216_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/aw2216/aw2216.xml",
     "images": {
-      "FS 25": "img/Annaburger_AW_2216_FS_25.png"
+      "FS 25": "img/Annaburger_AW_2216_FS_25.webp"
     }
   },
   {
@@ -38787,10 +38787,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_AW_2217_FS_25.png",
+    "image": "img/Annaburger_AW_2217_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/aw2217/aw2217.xml",
     "images": {
-      "FS 25": "img/Annaburger_AW_2217_FS_25.png"
+      "FS 25": "img/Annaburger_AW_2217_FS_25.webp"
     }
   },
   {
@@ -38809,10 +38809,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_AW_2227_FS_25.png",
+    "image": "img/Annaburger_AW_2227_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/aw2227/aw2227.xml",
     "images": {
-      "FS 25": "img/Annaburger_AW_2227_FS_25.png"
+      "FS 25": "img/Annaburger_AW_2227_FS_25.webp"
     }
   },
   {
@@ -38831,10 +38831,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Annaburger_HTS_22B79_FS_25.png",
+    "image": "img/Annaburger_HTS_22B79_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/annaburger/hts22b79/hts22b79.xml",
     "images": {
-      "FS 25": "img/Annaburger_HTS_22B79_FS_25.png"
+      "FS 25": "img/Annaburger_HTS_22B79_FS_25.webp"
     }
   },
   {
@@ -38853,10 +38853,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Aprilia_RX_125_FS_25.png",
+    "image": "img/Aprilia_RX_125_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/aprilia/rx125/rx125.xml",
     "images": {
-      "FS 25": "img/Aprilia_RX_125_FS_25.png"
+      "FS 25": "img/Aprilia_RX_125_FS_25.webp"
     }
   },
   {
@@ -38875,10 +38875,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bednar_MULCHER_MM_7000_FS_25.png",
+    "image": "img/Bednar_MULCHER_MM_7000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bednar/mm7000/mm7000.xml",
     "images": {
-      "FS 25": "img/Bednar_MULCHER_MM_7000_FS_25.png"
+      "FS 25": "img/Bednar_MULCHER_MM_7000_FS_25.webp"
     }
   },
   {
@@ -38897,10 +38897,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bednar_OMEGA_OO_6000_FL_FS_25.png",
+    "image": "img/Bednar_OMEGA_OO_6000_FL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bednar/omega6000FL/omega6000FL.xml",
     "images": {
-      "FS 25": "img/Bednar_OMEGA_OO_6000_FL_FS_25.png"
+      "FS 25": "img/Bednar_OMEGA_OO_6000_FL_FS_25.webp"
     }
   },
   {
@@ -38919,10 +38919,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Bednar_SWIFTERDISC_XE_18400_MEGA_FS_25.png",
+    "image": "img/Bednar_SWIFTERDISC_XE_18400_MEGA_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/bednar/swifterdiscXEmega/swifterdiscXEmega.xml",
     "images": {
-      "FS 25": "img/Bednar_SWIFTERDISC_XE_18400_MEGA_FS_25.png"
+      "FS 25": "img/Bednar_SWIFTERDISC_XE_18400_MEGA_FS_25.webp"
     }
   },
   {
@@ -38941,10 +38941,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Berthoud_WinAir_1000_FS_25.png",
+    "image": "img/Berthoud_WinAir_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/berthoud/winAir/winAir.xml",
     "images": {
-      "FS 25": "img/Berthoud_WinAir_1000_FS_25.png"
+      "FS 25": "img/Berthoud_WinAir_1000_FS_25.webp"
     }
   },
   {
@@ -38963,10 +38963,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brandt_H550_Beavertail_FS_25.png",
+    "image": "img/Brandt_H550_Beavertail_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brandt/h550/h550.xml",
     "images": {
-      "FS 25": "img/Brandt_H550_Beavertail_FS_25.png"
+      "FS 25": "img/Brandt_H550_Beavertail_FS_25.webp"
     }
   },
   {
@@ -38985,10 +38985,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brandt_H550_Gooseneck_FS_25.png",
+    "image": "img/Brandt_H550_Gooseneck_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brandt/h550/h550Gooseneck.xml",
     "images": {
-      "FS 25": "img/Brandt_H550_Gooseneck_FS_25.png"
+      "FS 25": "img/Brandt_H550_Gooseneck_FS_25.webp"
     }
   },
   {
@@ -39007,10 +39007,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brandt_LandRoller_591A_FS_25.png",
+    "image": "img/Brandt_LandRoller_591A_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brandt/landRoller591A/landRoller591A.xml",
     "images": {
-      "FS 25": "img/Brandt_LandRoller_591A_FS_25.png"
+      "FS 25": "img/Brandt_LandRoller_591A_FS_25.webp"
     }
   },
   {
@@ -39029,10 +39029,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brantner_TR_34090-2_PT_FS_25.png",
+    "image": "img/Brantner_TR_34090-2_PT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brantner/tr34090/tr34090.xml",
     "images": {
-      "FS 25": "img/Brantner_TR_34090-2_PT_FS_25.png"
+      "FS 25": "img/Brantner_TR_34090-2_PT_FS_25.webp"
     }
   },
   {
@@ -39051,10 +39051,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Brielmaier_29_EFI_FS_25.png",
+    "image": "img/Brielmaier_29_EFI_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/brielmaier/motorMower29EFI/motorMower29EFI.xml",
     "images": {
-      "FS 25": "img/Brielmaier_29_EFI_FS_25.png"
+      "FS 25": "img/Brielmaier_29_EFI_FS_25.webp"
     }
   },
   {
@@ -39073,10 +39073,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_AF11_FS_25.png",
+    "image": "img/Case_IH_AF11_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/af11/af11.xml",
     "images": {
-      "FS 25": "img/Case_IH_AF11_FS_25.png"
+      "FS 25": "img/Case_IH_AF11_FS_25.webp"
     }
   },
   {
@@ -39095,10 +39095,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Axial-Flow_7160_FS_25.png",
+    "image": "img/Case_IH_Axial-Flow_7160_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/axialFlow150/axialFlow150.xml",
     "images": {
-      "FS 25": "img/Case_IH_Axial-Flow_7160_FS_25.png"
+      "FS 25": "img/Case_IH_Axial-Flow_7160_FS_25.webp"
     }
   },
   {
@@ -39117,10 +39117,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_FD250_FlexDraper_FS_25.png",
+    "image": "img/Case_IH_FD250_FlexDraper_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/fd250/fd250.xml",
     "images": {
-      "FS 25": "img/Case_IH_FD250_FlexDraper_FS_25.png"
+      "FS 25": "img/Case_IH_FD250_FlexDraper_FS_25.webp"
     }
   },
   {
@@ -39139,10 +39139,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Patriot_4450_FS_25.png",
+    "image": "img/Case_IH_Patriot_4450_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/patriot50/patriot50.xml",
     "images": {
-      "FS 25": "img/Case_IH_Patriot_4450_FS_25.png"
+      "FS 25": "img/Case_IH_Patriot_4450_FS_25.webp"
     }
   },
   {
@@ -39161,10 +39161,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_Steiger_Series_FS_25.png",
+    "image": "img/Case_IH_Steiger_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/quadtrac715/quadtrac715.xml",
     "images": {
-      "FS 25": "img/Case_IH_Steiger_Series_FS_25.png"
+      "FS 25": "img/Case_IH_Steiger_Series_FS_25.webp"
     }
   },
   {
@@ -39183,10 +39183,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_RB_456_HD_Pro_FS_25.png",
+    "image": "img/Case_IH_RB_456_HD_Pro_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/rb456/rb456.xml",
     "images": {
-      "FS 25": "img/Case_IH_RB_456_HD_Pro_FS_25.png"
+      "FS 25": "img/Case_IH_RB_456_HD_Pro_FS_25.webp"
     }
   },
   {
@@ -39205,10 +39205,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_vestrum130_FS_25.png",
+    "image": "img/Case_IH_vestrum130_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/vestrum130/vestrum130.xml",
     "images": {
-      "FS 25": "img/Case_IH_vestrum130_FS_25.png"
+      "FS 25": "img/Case_IH_vestrum130_FS_25.webp"
     }
   },
   {
@@ -39227,10 +39227,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Case_IH_1000_FS_25.png",
+    "image": "img/Case_IH_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/caseIH/weight1000/weight1000.xml",
     "images": {
-      "FS 25": "img/Case_IH_1000_FS_25.png"
+      "FS 25": "img/Case_IH_1000_FS_25.webp"
     }
   },
   {
@@ -39249,10 +39249,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Challenger_MT600_Series_FS_25.png",
+    "image": "img/Challenger_MT600_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/challenger/mt655/mt655.xml",
     "images": {
-      "FS 25": "img/Challenger_MT600_Series_FS_25.png"
+      "FS 25": "img/Challenger_MT600_Series_FS_25.webp"
     }
   },
   {
@@ -39271,10 +39271,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_ARION_470-410_FS_25.png",
+    "image": "img/Claas_ARION_470-410_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/arion400/arion400.xml",
     "images": {
-      "FS 25": "img/Claas_ARION_470-410_FS_25.png"
+      "FS 25": "img/Claas_ARION_470-410_FS_25.webp"
     }
   },
   {
@@ -39293,10 +39293,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_ARION_570-530_FS_25.png",
+    "image": "img/Claas_ARION_570-530_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/arion550/arion550.xml",
     "images": {
-      "FS 25": "img/Claas_ARION_570-530_FS_25.png"
+      "FS 25": "img/Claas_ARION_570-530_FS_25.webp"
     }
   },
   {
@@ -39315,10 +39315,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_EVION_450_FS_25.png",
+    "image": "img/Claas_EVION_450_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/evion450/evion450.xml",
     "images": {
-      "FS 25": "img/Claas_EVION_450_FS_25.png"
+      "FS 25": "img/Claas_EVION_450_FS_25.webp"
     }
   },
   {
@@ -39337,10 +39337,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_JAGUAR_990_TERRA_TRAC_FS_25.png",
+    "image": "img/Claas_JAGUAR_990_TERRA_TRAC_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/jaguar990TT/jaguar990TT.xml",
     "images": {
-      "FS 25": "img/Claas_JAGUAR_990_TERRA_TRAC_FS_25.png"
+      "FS 25": "img/Claas_JAGUAR_990_TERRA_TRAC_FS_25.webp"
     }
   },
   {
@@ -39359,10 +39359,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_LEXION_6900_FS_25.png",
+    "image": "img/Claas_LEXION_6900_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/lexion6900/lexion6900.xml",
     "images": {
-      "FS 25": "img/Claas_LEXION_6900_FS_25.png"
+      "FS 25": "img/Claas_LEXION_6900_FS_25.webp"
     }
   },
   {
@@ -39381,10 +39381,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_LEXION_8000_FS_25.png",
+    "image": "img/Claas_LEXION_8000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/lexion8900/lexion8900.xml",
     "images": {
-      "FS 25": "img/Claas_LEXION_8000_FS_25.png"
+      "FS 25": "img/Claas_LEXION_8000_FS_25.webp"
     }
   },
   {
@@ -39403,10 +39403,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_VARIO_620_FS_25.png",
+    "image": "img/Claas_VARIO_620_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/vario620/vario620.xml",
     "images": {
-      "FS 25": "img/Claas_VARIO_620_FS_25.png"
+      "FS 25": "img/Claas_VARIO_620_FS_25.webp"
     }
   },
   {
@@ -39425,10 +39425,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_XERION_12_FS_25.png",
+    "image": "img/Claas_XERION_12_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/xerion12/xerion12.xml",
     "images": {
-      "FS 25": "img/Claas_XERION_12_FS_25.png"
+      "FS 25": "img/Claas_XERION_12_FS_25.webp"
     }
   },
   {
@@ -39447,10 +39447,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Dalbo_POWERCHAIN_800_FS_25.png",
+    "image": "img/Dalbo_POWERCHAIN_800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/dalbo/powerchain800/powerchain800.xml",
     "images": {
-      "FS 25": "img/Dalbo_POWERCHAIN_800_FS_25.png"
+      "FS 25": "img/Dalbo_POWERCHAIN_800_FS_25.webp"
     }
   },
   {
@@ -39469,10 +39469,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Demco_HDHT_52_FS_25.png",
+    "image": "img/Demco_HDHT_52_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/demco/hdht52/hdht52.xml",
     "images": {
-      "FS 25": "img/Demco_HDHT_52_FS_25.png"
+      "FS 25": "img/Demco_HDHT_52_FS_25.webp"
     }
   },
   {
@@ -39491,10 +39491,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Demco_850_Single_Auger_Grain_Cart_FS_25.png",
+    "image": "img/Demco_850_Single_Auger_Grain_Cart_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/demco/series850/series850.xml",
     "images": {
-      "FS 25": "img/Demco_850_Single_Auger_Grain_Cart_FS_25.png"
+      "FS 25": "img/Demco_850_Single_Auger_Grain_Cart_FS_25.webp"
     }
   },
   {
@@ -39513,10 +39513,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_AgroStar_831_FS_25.png",
+    "image": "img/Deutz-Fahr_AgroStar_831_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/agroStar831/agroStar831.xml",
     "images": {
-      "FS 25": "img/Deutz-Fahr_AgroStar_831_FS_25.png"
+      "FS 25": "img/Deutz-Fahr_AgroStar_831_FS_25.webp"
     }
   },
   {
@@ -39535,10 +39535,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_6C_RVshift_FS_25.png",
+    "image": "img/Deutz-Fahr_6C_RVshift_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/series6C/series6C.xml",
     "images": {
-      "FS 25": "img/Deutz-Fahr_6C_RVshift_FS_25.png"
+      "FS 25": "img/Deutz-Fahr_6C_RVshift_FS_25.webp"
     }
   },
   {
@@ -39557,10 +39557,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_AEROSTAR-CLASSIC_XXL_2400_FS_25.png",
+    "image": "img/Einböck_AEROSTAR-CLASSIC_XXL_2400_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/einboeck/aerostar2400/aerostar2400.xml",
     "images": {
-      "FS 25": "img/Einböck_AEROSTAR-CLASSIC_XXL_2400_FS_25.png"
+      "FS 25": "img/Einböck_AEROSTAR-CLASSIC_XXL_2400_FS_25.webp"
     }
   },
   {
@@ -39579,10 +39579,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Einböck_TAIFUN_900_RP58_FS_25.png",
+    "image": "img/Einböck_TAIFUN_900_RP58_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/einboeck/taifun900/taifun900.xml",
     "images": {
-      "FS 25": "img/Einböck_TAIFUN_900_RP58_FS_25.png"
+      "FS 25": "img/Einböck_TAIFUN_900_RP58_FS_25.webp"
     }
   },
   {
@@ -39601,10 +39601,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Elmers_Mfg_Ravage_FS_25.png",
+    "image": "img/Elmers_Mfg_Ravage_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/elmersMfg/ravage/ravage.xml",
     "images": {
-      "FS 25": "img/Elmers_Mfg_Ravage_FS_25.png"
+      "FS 25": "img/Elmers_Mfg_Ravage_FS_25.webp"
     }
   },
   {
@@ -39623,10 +39623,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Elmers_Mfg_Super_7_FS_25.png",
+    "image": "img/Elmers_Mfg_Super_7_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/elmersMfg/super7/super7.xml",
     "images": {
-      "FS 25": "img/Elmers_Mfg_Super_7_FS_25.png"
+      "FS 25": "img/Elmers_Mfg_Super_7_FS_25.webp"
     }
   },
   {
@@ -39645,10 +39645,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Farmtech_EDK_650_FS_25.png",
+    "image": "img/Farmtech_EDK_650_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/farmtech/edk650/edk650.xml",
     "images": {
-      "FS 25": "img/Farmtech_EDK_650_FS_25.png"
+      "FS 25": "img/Farmtech_EDK_650_FS_25.webp"
     }
   },
   {
@@ -39667,10 +39667,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Cargo_T740_FS_25.png",
+    "image": "img/Fendt_Cargo_T740_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/cargoT740/cargoT740.xml",
     "images": {
-      "FS 25": "img/Fendt_Cargo_T740_FS_25.png"
+      "FS 25": "img/Fendt_Cargo_T740_FS_25.webp"
     }
   },
   {
@@ -39689,10 +39689,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Katana_FS_25.png",
+    "image": "img/Fendt_Katana_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/katana/katana.xml",
     "images": {
-      "FS 25": "img/Fendt_Katana_FS_25.png"
+      "FS 25": "img/Fendt_Katana_FS_25.webp"
     }
   },
   {
@@ -39711,10 +39711,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_5275_C_SL_FS_25.png",
+    "image": "img/Fendt_5275_C_SL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/series5275csl/series5275csl.xml",
     "images": {
-      "FS 25": "img/Fendt_5275_C_SL_FS_25.png"
+      "FS 25": "img/Fendt_5275_C_SL_FS_25.webp"
     }
   },
   {
@@ -39733,10 +39733,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Squadra_1290_N_UD_FS_25.png",
+    "image": "img/Fendt_Squadra_1290_N_UD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/squadra1290/squadra1290.xml",
     "images": {
-      "FS 25": "img/Fendt_Squadra_1290_N_UD_FS_25.png"
+      "FS 25": "img/Fendt_Squadra_1290_N_UD_FS_25.webp"
     }
   },
   {
@@ -39755,10 +39755,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_Tigo_75_VR_D_FS_25.png",
+    "image": "img/Fendt_Tigo_75_VR_D_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/tigo75VR/tigo75VR.xml",
     "images": {
-      "FS 25": "img/Fendt_Tigo_75_VR_D_FS_25.png"
+      "FS 25": "img/Fendt_Tigo_75_VR_D_FS_25.webp"
     }
   },
   {
@@ -39777,10 +39777,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fendt_500_Vario_FS_25.png",
+    "image": "img/Fendt_500_Vario_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fendt/vario500/vario500.xml",
     "images": {
-      "FS 25": "img/Fendt_500_Vario_FS_25.png"
+      "FS 25": "img/Fendt_500_Vario_FS_25.webp"
     }
   },
   {
@@ -39799,10 +39799,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Büffel_FS_25.png",
+    "image": "img/Fliegl_Büffel_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/bueffel/bueffel.xml",
     "images": {
-      "FS 25": "img/Fliegl_Büffel_FS_25.png"
+      "FS 25": "img/Fliegl_Büffel_FS_25.webp"
     }
   },
   {
@@ -39821,10 +39821,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Fliegl_Vario_Chassis_V2_FS_25.png",
+    "image": "img/Fliegl_Vario_Chassis_V2_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/fliegl/varioV2/varioV2.xml",
     "images": {
-      "FS 25": "img/Fliegl_Vario_Chassis_V2_FS_25.png"
+      "FS 25": "img/Fliegl_Vario_Chassis_V2_FS_25.webp"
     }
   },
   {
@@ -39843,10 +39843,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Geringhoff_MiloStar_1630_FS_25.png",
+    "image": "img/Geringhoff_MiloStar_1630_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/geringhoff/miloStar1630/miloStar1630.xml",
     "images": {
-      "FS 25": "img/Geringhoff_MiloStar_1630_FS_25.png"
+      "FS 25": "img/Geringhoff_MiloStar_1630_FS_25.webp"
     }
   },
   {
@@ -39865,10 +39865,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Geringhoff_NorthStar_1230_FB_FS_25.png",
+    "image": "img/Geringhoff_NorthStar_1230_FB_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/geringhoff/northStar1230FB/northStar1230FB.xml",
     "images": {
-      "FS 25": "img/Geringhoff_NorthStar_1230_FB_FS_25.png"
+      "FS 25": "img/Geringhoff_NorthStar_1230_FB_FS_25.webp"
     }
   },
   {
@@ -39887,10 +39887,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Geringhoff_NorthStar_1830_FS_25.png",
+    "image": "img/Geringhoff_NorthStar_1830_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/geringhoff/northStar1830/northStar1830.xml",
     "images": {
-      "FS 25": "img/Geringhoff_NorthStar_1830_FS_25.png"
+      "FS 25": "img/Geringhoff_NorthStar_1830_FS_25.webp"
     }
   },
   {
@@ -39909,10 +39909,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Geringhoff_SunLite_40_FS_25.png",
+    "image": "img/Geringhoff_SunLite_40_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/geringhoff/sunLite40/sunLite40.xml",
     "images": {
-      "FS 25": "img/Geringhoff_SunLite_40_FS_25.png"
+      "FS 25": "img/Geringhoff_SunLite_40_FS_25.webp"
     }
   },
   {
@@ -39931,10 +39931,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Göweil_BTGQU_Telehandler_FS_25.png",
+    "image": "img/Göweil_BTGQU_Telehandler_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/goeweil/btgqu/btgqu_telehandler.xml",
     "images": {
-      "FS 25": "img/Göweil_BTGQU_Telehandler_FS_25.png"
+      "FS 25": "img/Göweil_BTGQU_Telehandler_FS_25.webp"
     }
   },
   {
@@ -39953,10 +39953,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Göweil_RBG_Telehandler_FS_25.png",
+    "image": "img/Göweil_RBG_Telehandler_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/goeweil/rbg/rbg_telehandler.xml",
     "images": {
-      "FS 25": "img/Göweil_RBG_Telehandler_FS_25.png"
+      "FS 25": "img/Göweil_RBG_Telehandler_FS_25.webp"
     }
   },
   {
@@ -39975,10 +39975,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Great_Plains_SOLID_STAND_1500_FS_25.png",
+    "image": "img/Great_Plains_SOLID_STAND_1500_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/greatPlains/seeder1500/seeder1500.xml",
     "images": {
-      "FS 25": "img/Great_Plains_SOLID_STAND_1500_FS_25.png"
+      "FS 25": "img/Great_Plains_SOLID_STAND_1500_FS_25.webp"
     }
   },
   {
@@ -39997,10 +39997,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grégoire_GL_FS_25.png",
+    "image": "img/Grégoire_GL_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/gregoire/gl86/gl86.xml",
     "images": {
-      "FS 25": "img/Grégoire_GL_FS_25.png"
+      "FS 25": "img/Grégoire_GL_FS_25.webp"
     }
   },
   {
@@ -40019,10 +40019,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_MATRIX_1800_FS_25.png",
+    "image": "img/Grimme_MATRIX_1800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/matrix1800/matrix1800.xml",
     "images": {
-      "FS 25": "img/Grimme_MATRIX_1800_FS_25.png"
+      "FS 25": "img/Grimme_MATRIX_1800_FS_25.webp"
     }
   },
   {
@@ -40041,10 +40041,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Grimme_Prios_440_FS_25.png",
+    "image": "img/Grimme_Prios_440_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/grimme/prios440/prios440.xml",
     "images": {
-      "FS 25": "img/Grimme_Prios_440_FS_25.png"
+      "FS 25": "img/Grimme_Prios_440_FS_25.webp"
     }
   },
   {
@@ -40063,10 +40063,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Heizomat_HM_10-500_KF_FS_25.png",
+    "image": "img/Heizomat_HM_10-500_KF_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/heizomat/hm10500KF/hm10500KF.xml",
     "images": {
-      "FS 25": "img/Heizomat_HM_10-500_KF_FS_25.png"
+      "FS 25": "img/Heizomat_HM_10-500_KF_FS_25.webp"
     }
   },
   {
@@ -40085,10 +40085,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Holmer_Terra_Dos_540_FS_25.png",
+    "image": "img/Holmer_Terra_Dos_540_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/holmer/terraDosT540/terraDosT540.xml",
     "images": {
-      "FS 25": "img/Holmer_Terra_Dos_540_FS_25.png"
+      "FS 25": "img/Holmer_Terra_Dos_540_FS_25.webp"
     }
   },
   {
@@ -40107,10 +40107,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Holmer_HR_6_FS_25.png",
+    "image": "img/Holmer_HR_6_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/holmer/terraDosT540Header/terraDosT540Header.xml",
     "images": {
-      "FS 25": "img/Holmer_HR_6_FS_25.png"
+      "FS 25": "img/Holmer_HR_6_FS_25.webp"
     }
   },
   {
@@ -40129,10 +40129,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Kredo_3_FS_25.png",
+    "image": "img/Horsch_Kredo_3_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/horsch/versa3KR/kredo.xml",
     "images": {
-      "FS 25": "img/Horsch_Kredo_3_FS_25.png"
+      "FS 25": "img/Horsch_Kredo_3_FS_25.webp"
     }
   },
   {
@@ -40151,10 +40151,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Versa_FS_25.png",
+    "image": "img/Horsch_Versa_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/horsch/versa3KR/versa.xml",
     "images": {
-      "FS 25": "img/Horsch_Versa_FS_25.png"
+      "FS 25": "img/Horsch_Versa_FS_25.webp"
     }
   },
   {
@@ -40173,10 +40173,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Horsch_Versa_3_KR_FS_25.png",
+    "image": "img/Horsch_Versa_3_KR_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/horsch/versa3KR/versa3KR.xml",
     "images": {
-      "FS 25": "img/Horsch_Versa_3_KR_FS_25.png"
+      "FS 25": "img/Horsch_Versa_3_KR_FS_25.webp"
     }
   },
   {
@@ -40195,10 +40195,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/International_CV_Series_FS_25.png",
+    "image": "img/International_CV_Series_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/international/cvSeries/cvSeries.xml",
     "images": {
-      "FS 25": "img/International_CV_Series_FS_25.png"
+      "FS 25": "img/International_CV_Series_FS_25.webp"
     }
   },
   {
@@ -40217,10 +40217,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/International_Series_200_FS_25.png",
+    "image": "img/International_Series_200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/international/series200/series200.xml",
     "images": {
-      "FS 25": "img/International_Series_200_FS_25.png"
+      "FS 25": "img/International_Series_200_FS_25.webp"
     }
   },
   {
@@ -40239,10 +40239,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/International_Transtar_II_Eagle_FS_25.png",
+    "image": "img/International_Transtar_II_Eagle_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/international/transtarII/transtarIIEagle.xml",
     "images": {
-      "FS 25": "img/International_Transtar_II_Eagle_FS_25.png"
+      "FS 25": "img/International_Transtar_II_Eagle_FS_25.webp"
     }
   },
   {
@@ -40261,10 +40261,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Iseki_HJ6130_FS_25.png",
+    "image": "img/Iseki_HJ6130_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/iseki/hj6130/hj6130.xml",
     "images": {
-      "FS 25": "img/Iseki_HJ6130_FS_25.png"
+      "FS 25": "img/Iseki_HJ6130_FS_25.webp"
     }
   },
   {
@@ -40283,10 +40283,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Iseki_PRJ8D_FS_25.png",
+    "image": "img/Iseki_PRJ8D_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/iseki/prj8d/prj8d.xml",
     "images": {
-      "FS 25": "img/Iseki_PRJ8D_FS_25.png"
+      "FS 25": "img/Iseki_PRJ8D_FS_25.webp"
     }
   },
   {
@@ -40305,10 +40305,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Iseki_TJW_FS_25.png",
+    "image": "img/Iseki_TJW_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/iseki/seriesTJW/seriesTJW.xml",
     "images": {
-      "FS 25": "img/Iseki_TJW_FS_25.png"
+      "FS 25": "img/Iseki_TJW_FS_25.webp"
     }
   },
   {
@@ -40327,10 +40327,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/JM_Manufacturing_X-Tended_Reach_1112_FS_25.png",
+    "image": "img/JM_Manufacturing_X-Tended_Reach_1112_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/jmManufacturing/x1112/x1112.xml",
     "images": {
-      "FS 25": "img/JM_Manufacturing_X-Tended_Reach_1112_FS_25.png"
+      "FS 25": "img/JM_Manufacturing_X-Tended_Reach_1112_FS_25.webp"
     }
   },
   {
@@ -40349,10 +40349,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_C441R_FS_25.png",
+    "image": "img/John_Deere_C441R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/c441R/c441R.xml",
     "images": {
-      "FS 25": "img/John_Deere_C441R_FS_25.png"
+      "FS 25": "img/John_Deere_C441R_FS_25.webp"
     }
   },
   {
@@ -40371,10 +40371,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_980_FS_25.png",
+    "image": "img/John_Deere_980_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/cultivator980/cultivator980.xml",
     "images": {
-      "FS 25": "img/John_Deere_980_FS_25.png"
+      "FS 25": "img/John_Deere_980_FS_25.webp"
     }
   },
   {
@@ -40396,10 +40396,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_623R_FS_25.png",
+    "image": "img/John_Deere_623R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/frontloader600R/frontloader623R.xml",
     "images": {
-      "FS 25": "img/John_Deere_623R_FS_25.png"
+      "FS 25": "img/John_Deere_623R_FS_25.webp"
     }
   },
   {
@@ -40421,10 +40421,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_663R_FS_25.png",
+    "image": "img/John_Deere_663R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/frontloader600R/frontloader663R.xml",
     "images": {
-      "FS 25": "img/John_Deere_663R_FS_25.png"
+      "FS 25": "img/John_Deere_663R_FS_25.webp"
     }
   },
   {
@@ -40446,10 +40446,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_683R_FS_25.png",
+    "image": "img/John_Deere_683R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/frontloader600R/frontloader683R.xml",
     "images": {
-      "FS 25": "img/John_Deere_683R_FS_25.png"
+      "FS 25": "img/John_Deere_683R_FS_25.webp"
     }
   },
   {
@@ -40468,10 +40468,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_1270G_FS_25.png",
+    "image": "img/John_Deere_1270G_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/harvester1270G/harvester1270G.xml",
     "images": {
-      "FS 25": "img/John_Deere_1270G_FS_25.png"
+      "FS 25": "img/John_Deere_1270G_FS_25.webp"
     }
   },
   {
@@ -40490,10 +40490,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_RDF35_FS_25.png",
+    "image": "img/John_Deere_RDF35_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/headerRD35F/headerRD35F.xml",
     "images": {
-      "FS 25": "img/John_Deere_RDF35_FS_25.png"
+      "FS 25": "img/John_Deere_RDF35_FS_25.webp"
     }
   },
   {
@@ -40512,10 +40512,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_3650_FS_25.png",
+    "image": "img/John_Deere_3650_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series3650/series3650.xml",
     "images": {
-      "FS 25": "img/John_Deere_3650_FS_25.png"
+      "FS 25": "img/John_Deere_3650_FS_25.webp"
     }
   },
   {
@@ -40534,10 +40534,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series6M_FS_25.png",
+    "image": "img/John_Deere_series6M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series6M/series6M.xml",
     "images": {
-      "FS 25": "img/John_Deere_series6M_FS_25.png"
+      "FS 25": "img/John_Deere_series6M_FS_25.webp"
     }
   },
   {
@@ -40556,10 +40556,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series6RExtraLarge_FS_25.png",
+    "image": "img/John_Deere_series6RExtraLarge_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series6R/series6RExtraLarge.xml",
     "images": {
-      "FS 25": "img/John_Deere_series6RExtraLarge_FS_25.png"
+      "FS 25": "img/John_Deere_series6RExtraLarge_FS_25.webp"
     }
   },
   {
@@ -40578,10 +40578,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series6RLarge_FS_25.png",
+    "image": "img/John_Deere_series6RLarge_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series6R/series6RLarge.xml",
     "images": {
-      "FS 25": "img/John_Deere_series6RLarge_FS_25.png"
+      "FS 25": "img/John_Deere_series6RLarge_FS_25.webp"
     }
   },
   {
@@ -40600,10 +40600,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series7R_FS_25.png",
+    "image": "img/John_Deere_series7R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series7R/series7R.xml",
     "images": {
-      "FS 25": "img/John_Deere_series7R_FS_25.png"
+      "FS 25": "img/John_Deere_series7R_FS_25.webp"
     }
   },
   {
@@ -40622,10 +40622,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series8R_FS_25.png",
+    "image": "img/John_Deere_series8R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8R/series8R.xml",
     "images": {
-      "FS 25": "img/John_Deere_series8R_FS_25.png"
+      "FS 25": "img/John_Deere_series8R_FS_25.webp"
     }
   },
   {
@@ -40644,10 +40644,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series8RT_FS_25.png",
+    "image": "img/John_Deere_series8RT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8RT/series8RT.xml",
     "images": {
-      "FS 25": "img/John_Deere_series8RT_FS_25.png"
+      "FS 25": "img/John_Deere_series8RT_FS_25.webp"
     }
   },
   {
@@ -40666,10 +40666,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series8RX_FS_25.png",
+    "image": "img/John_Deere_series8RX_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series8RX/series8RX.xml",
     "images": {
-      "FS 25": "img/John_Deere_series8RX_FS_25.png"
+      "FS 25": "img/John_Deere_series8RX_FS_25.webp"
     }
   },
   {
@@ -40688,10 +40688,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_series9000_FS_25.png",
+    "image": "img/John_Deere_series9000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series9000/series9000.xml",
     "images": {
-      "FS 25": "img/John_Deere_series9000_FS_25.png"
+      "FS 25": "img/John_Deere_series9000_FS_25.webp"
     }
   },
   {
@@ -40710,10 +40710,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_9R_Series_440-640_FS_25.png",
+    "image": "img/John_Deere_9R_Series_440-640_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series9R/series9R.xml",
     "images": {
-      "FS 25": "img/John_Deere_9R_Series_440-640_FS_25.png"
+      "FS 25": "img/John_Deere_9R_Series_440-640_FS_25.webp"
     }
   },
   {
@@ -40732,10 +40732,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_9RX_Series_710-830_FS_25.png",
+    "image": "img/John_Deere_9RX_Series_710-830_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/series9RX830/series9RX830.xml",
     "images": {
-      "FS 25": "img/John_Deere_9RX_Series_710-830_FS_25.png"
+      "FS 25": "img/John_Deere_9RX_Series_710-830_FS_25.webp"
     }
   },
   {
@@ -40754,10 +40754,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_S7_FS_25.png",
+    "image": "img/John_Deere_S7_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/seriesS7/seriesS7.xml",
     "images": {
-      "FS 25": "img/John_Deere_S7_FS_25.png"
+      "FS 25": "img/John_Deere_S7_FS_25.webp"
     }
   },
   {
@@ -40776,10 +40776,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/John_Deere_V452R_FS_25.png",
+    "image": "img/John_Deere_V452R_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/johnDeere/v452R/v452R.xml",
     "images": {
-      "FS 25": "img/John_Deere_V452R_FS_25.png"
+      "FS 25": "img/John_Deere_V452R_FS_25.webp"
     }
   },
   {
@@ -40801,10 +40801,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kaweco_Profi_II_FS_25.png",
+    "image": "img/Kaweco_Profi_II_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kaweco/profi2/profi2.xml",
     "images": {
-      "FS 25": "img/Kaweco_Profi_II_FS_25.png"
+      "FS 25": "img/Kaweco_Profi_II_FS_25.webp"
     }
   },
   {
@@ -40823,10 +40823,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Knoche_CROSSMAX_300_FS_25.png",
+    "image": "img/Knoche_CROSSMAX_300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/knoche/crossmax300/crossmax300.xml",
     "images": {
-      "FS 25": "img/Knoche_CROSSMAX_300_FS_25.png"
+      "FS 25": "img/Knoche_CROSSMAX_300_FS_25.webp"
     }
   },
   {
@@ -40845,10 +40845,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Knoche_ECO-CULTIVATOR_300_FS_25.png",
+    "image": "img/Knoche_ECO-CULTIVATOR_300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/knoche/ecoCultivator300/ecoCultivator300.xml",
     "images": {
-      "FS 25": "img/Knoche_ECO-CULTIVATOR_300_FS_25.png"
+      "FS 25": "img/Knoche_ECO-CULTIVATOR_300_FS_25.webp"
     }
   },
   {
@@ -40867,10 +40867,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Knoche_SPEEDMAX_300_FS_25.png",
+    "image": "img/Knoche_SPEEDMAX_300_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/knoche/speedmax300/speedmax300.xml",
     "images": {
-      "FS 25": "img/Knoche_SPEEDMAX_300_FS_25.png"
+      "FS 25": "img/Knoche_SPEEDMAX_300_FS_25.webp"
     }
   },
   {
@@ -40889,10 +40889,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Köckerling_Ultima_800_FS_25.png",
+    "image": "img/Köckerling_Ultima_800_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/koeckerling/ultima800/ultima800.xml",
     "images": {
-      "FS 25": "img/Köckerling_Ultima_800_FS_25.png"
+      "FS 25": "img/Köckerling_Ultima_800_FS_25.webp"
     }
   },
   {
@@ -40911,10 +40911,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kramer_KT577_FS_25.png",
+    "image": "img/Kramer_KT577_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kramer/kt557/kt557.xml",
     "images": {
-      "FS 25": "img/Kramer_KT577_FS_25.png"
+      "FS 25": "img/Kramer_KT577_FS_25.webp"
     }
   },
   {
@@ -40933,10 +40933,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krampe_RamBody_AS_750_FS_25.png",
+    "image": "img/Krampe_RamBody_AS_750_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krampe/ramBodyAS750/ramBodyAS750.xml",
     "images": {
-      "FS 25": "img/Krampe_RamBody_AS_750_FS_25.png"
+      "FS 25": "img/Krampe_RamBody_AS_750_FS_25.webp"
     }
   },
   {
@@ -40955,10 +40955,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_GX_AgriLiner_520_FS_25.png",
+    "image": "img/Krone_GX_AgriLiner_520_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/agriliner520/agriliner520.xml",
     "images": {
-      "FS 25": "img/Krone_GX_AgriLiner_520_FS_25.png"
+      "FS 25": "img/Krone_GX_AgriLiner_520_FS_25.webp"
     }
   },
   {
@@ -40980,11 +40980,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Krone_Swadro_S_350_Highland_FS_25.png",
+    "image": "img/Krone_Swadro_S_350_Highland_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/swadroS350Highland/swadroS350Highland.xml",
     "images": {
-      "FS 22": "img/Krone_Swadro_S_350_Highland_FS_22.png",
-      "FS 25": "img/Krone_Swadro_S_350_Highland_FS_25.png"
+      "FS 22": "img/Krone_Swadro_S_350_Highland_FS_22.webp",
+      "FS 25": "img/Krone_Swadro_S_350_Highland_FS_25.webp"
     }
   },
   {
@@ -41003,10 +41003,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_VariPack_V_190_XC_Plus_FS_25.png",
+    "image": "img/Krone_VariPack_V_190_XC_Plus_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/varipackV190XC/varipackV190XC.xml",
     "images": {
-      "FS 25": "img/Krone_VariPack_V_190_XC_Plus_FS_25.png"
+      "FS 25": "img/Krone_VariPack_V_190_XC_Plus_FS_25.webp"
     }
   },
   {
@@ -41028,11 +41028,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Krone_Vendro_820_Highland_FS_25.png",
+    "image": "img/Krone_Vendro_820_Highland_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/vendroKW820Highland/vendroKW820Highland.xml",
     "images": {
-      "FS 22": "img/Krone_Vendro_820_Highland_FS_22.png",
-      "FS 25": "img/Krone_Vendro_820_Highland_FS_25.png"
+      "FS 22": "img/Krone_Vendro_820_Highland_FS_22.webp",
+      "FS 25": "img/Krone_Vendro_820_Highland_FS_25.webp"
     }
   },
   {
@@ -41057,11 +41057,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_M77_FS_25.png",
+    "image": "img/Kubota_M77_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/m77/m77.xml",
     "images": {
-      "FS 22": "img/Kubota_M77_FS_22.png",
-      "FS 25": "img/Kubota_M77_FS_25.png"
+      "FS 22": "img/Kubota_M77_FS_22.webp",
+      "FS 25": "img/Kubota_M77_FS_25.webp"
     }
   },
   {
@@ -41086,11 +41086,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_R640_FS_25.png",
+    "image": "img/Kubota_R640_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/r640/r640.xml",
     "images": {
-      "FS 22": "img/Kubota_R640_FS_22.png",
-      "FS 25": "img/Kubota_R640_FS_25.png"
+      "FS 22": "img/Kubota_R640_FS_22.webp",
+      "FS 25": "img/Kubota_R640_FS_25.webp"
     }
   },
   {
@@ -41112,11 +41112,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_RTV-X1140W-H_FS_25.png",
+    "image": "img/Kubota_RTV-X1140W-H_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/rtvx1140/rtvx1140.xml",
     "images": {
-      "FS 22": "img/Kubota_RTV-X1140W-H_FS_22.png",
-      "FS 25": "img/Kubota_RTV-X1140W-H_FS_25.png"
+      "FS 22": "img/Kubota_RTV-X1140W-H_FS_22.webp",
+      "FS 25": "img/Kubota_RTV-X1140W-H_FS_25.webp"
     }
   },
   {
@@ -41138,11 +41138,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_RTV-XG850_SIDEKICK_FS_25.png",
+    "image": "img/Kubota_RTV-XG850_SIDEKICK_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/rtvxG850/rtvxg850.xml",
     "images": {
-      "FS 22": "img/Kubota_RTV-XG850_SIDEKICK_FS_22.png",
-      "FS 25": "img/Kubota_RTV-XG850_SIDEKICK_FS_25.png"
+      "FS 22": "img/Kubota_RTV-XG850_SIDEKICK_FS_22.webp",
+      "FS 25": "img/Kubota_RTV-XG850_SIDEKICK_FS_25.webp"
     }
   },
   {
@@ -41161,10 +41161,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kubota_seriesM8_FS_25.png",
+    "image": "img/Kubota_seriesM8_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/seriesM8/seriesM8.xml",
     "images": {
-      "FS 25": "img/Kubota_seriesM8_FS_25.png"
+      "FS 25": "img/Kubota_seriesM8_FS_25.webp"
     }
   },
   {
@@ -41186,11 +41186,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_SVL_97-2_FS_25.png",
+    "image": "img/Kubota_SVL_97-2_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kubota/svl972/svl972.xml",
     "images": {
-      "FS 22": "img/Kubota_SVL_97-2_FS_22.png",
-      "FS 25": "img/Kubota_SVL_97-2_FS_25.png"
+      "FS 22": "img/Kubota_SVL_97-2_FS_22.webp",
+      "FS 25": "img/Kubota_SVL_97-2_FS_25.webp"
     }
   },
   {
@@ -41209,10 +41209,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kuhn_MAXIMA_3_TI_L_FS_25.png",
+    "image": "img/Kuhn_MAXIMA_3_TI_L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kuhn/maxima3TIL/maxima3TIL.xml",
     "images": {
-      "FS 25": "img/Kuhn_MAXIMA_3_TI_L_FS_25.png"
+      "FS 25": "img/Kuhn_MAXIMA_3_TI_L_FS_25.webp"
     }
   },
   {
@@ -41231,10 +41231,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lemken_Juwel_6_M_V_FS_25.png",
+    "image": "img/Lemken_Juwel_6_M_V_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lemken/juwel6/juwel6.xml",
     "images": {
-      "FS 25": "img/Lemken_Juwel_6_M_V_FS_25.png"
+      "FS 25": "img/Lemken_Juwel_6_M_V_FS_25.webp"
     }
   },
   {
@@ -41253,10 +41253,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lizard_Dragon_FS_25.png",
+    "image": "img/Lizard_Dragon_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lizard/multiPurposeTruck/multiPurposeTruck.xml",
     "images": {
-      "FS 25": "img/Lizard_Dragon_FS_25.png"
+      "FS 25": "img/Lizard_Dragon_FS_25.webp"
     }
   },
   {
@@ -41275,10 +41275,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lodeking_Prestige_Super-B_FS_25.png",
+    "image": "img/Lodeking_Prestige_Super-B_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/prestigeSuperBTrailer/prestigeSuperB.xml",
     "images": {
-      "FS 25": "img/Lodeking_Prestige_Super-B_FS_25.png"
+      "FS 25": "img/Lodeking_Prestige_Super-B_FS_25.webp"
     }
   },
   {
@@ -41297,10 +41297,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Lodeking_Prestige_Super-B_Pull_trailer_FS_25.png",
+    "image": "img/Lodeking_Prestige_Super-B_Pull_trailer_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/lodeKing/prestigeSuperBTrailer/prestigeSuperB_back.xml",
     "images": {
-      "FS 25": "img/Lodeking_Prestige_Super-B_Pull_trailer_FS_25.png"
+      "FS 25": "img/Lodeking_Prestige_Super-B_Pull_trailer_FS_25.webp"
     }
   },
   {
@@ -41319,10 +41319,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/MacDon_FD250_FlexDraper_FS_25.png",
+    "image": "img/MacDon_FD250_FlexDraper_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/macDon/fd250/fd250.xml",
     "images": {
-      "FS 25": "img/MacDon_FD250_FlexDraper_FS_25.png"
+      "FS 25": "img/MacDon_FD250_FlexDraper_FS_25.webp"
     }
   },
   {
@@ -41341,10 +41341,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Manitou_MLT_841-145_PS_FS_25.png",
+    "image": "img/Manitou_MLT_841-145_PS_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/manitou/mlt841/mlt841.xml",
     "images": {
-      "FS 25": "img/Manitou_MLT_841-145_PS_FS_25.png"
+      "FS 25": "img/Manitou_MLT_841-145_PS_FS_25.webp"
     }
   },
   {
@@ -41363,10 +41363,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_Beta_7360_AL4_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_Beta_7360_AL4_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/beta7360AL4/beta7360AL4.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_Beta_7360_AL4_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_Beta_7360_AL4_FS_25.webp"
     }
   },
   {
@@ -41385,10 +41385,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_FreeFlow_25FT_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_FreeFlow_25FT_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/freeFlow25FT/freeFlow25FT.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_FreeFlow_25FT_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_FreeFlow_25FT_FS_25.webp"
     }
   },
   {
@@ -41407,10 +41407,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_8570_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_8570_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/mf8570/mf8570.xml | Ścieżka: data/vehicles/masseyFerguson/mf8570Header/mf8570Header.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_8570_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_8570_FS_25.webp"
     }
   },
   {
@@ -41429,10 +41429,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_5700_S_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_5700_S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series5700S/series5700S.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_5700_S_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_5700_S_FS_25.webp"
     }
   },
   {
@@ -41451,10 +41451,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_9S_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_9S_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/series9S/series9S.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_9S_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_9S_FS_25.webp"
     }
   },
   {
@@ -41476,10 +41476,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Merlo_EW255-90_FS_25.png",
+    "image": "img/Merlo_EW255-90_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/merlo/ew25/ew25.xml",
     "images": {
-      "FS 25": "img/Merlo_EW255-90_FS_25.png"
+      "FS 25": "img/Merlo_EW255-90_FS_25.webp"
     }
   },
   {
@@ -41498,10 +41498,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Merlo_MF449CS-170-CVTRONIC_FS_25.png",
+    "image": "img/Merlo_MF449CS-170-CVTRONIC_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/merlo/multifarmer449/multifarmer449.xml",
     "images": {
-      "FS 25": "img/Merlo_MF449CS-170-CVTRONIC_FS_25.png"
+      "FS 25": "img/Merlo_MF449CS-170-CVTRONIC_FS_25.webp"
     }
   },
   {
@@ -41520,10 +41520,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Mzuri_PRO-TIL_4T_Xzact_FS_25.png",
+    "image": "img/Mzuri_PRO-TIL_4T_Xzact_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/mzuri/proTil4TX/proTil4TX.xml",
     "images": {
-      "FS 25": "img/Mzuri_PRO-TIL_4T_Xzact_FS_25.png"
+      "FS 25": "img/Mzuri_PRO-TIL_4T_Xzact_FS_25.webp"
     }
   },
   {
@@ -41542,10 +41542,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_CR11_FS_25.png",
+    "image": "img/New_Holland_CR11_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/cr11/cr11.xml",
     "images": {
-      "FS 25": "img/New_Holland_CR11_FS_25.png"
+      "FS 25": "img/New_Holland_CR11_FS_25.webp"
     }
   },
   {
@@ -41564,10 +41564,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_CR11_Gold_Edition_FS_25.png",
+    "image": "img/New_Holland_CR11_Gold_Edition_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/cr11/cr11GoldEdition.xml",
     "images": {
-      "FS 25": "img/New_Holland_CR11_Gold_Edition_FS_25.png"
+      "FS 25": "img/New_Holland_CR11_Gold_Edition_FS_25.webp"
     }
   },
   {
@@ -41586,10 +41586,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_FD250_FlexDraper_FS_25.png",
+    "image": "img/New_Holland_FD250_FlexDraper_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/fd250/fd250.xml",
     "images": {
-      "FS 25": "img/New_Holland_FD250_FlexDraper_FS_25.png"
+      "FS 25": "img/New_Holland_FD250_FlexDraper_FS_25.webp"
     }
   },
   {
@@ -41608,10 +41608,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_FD250_FlexDraper_Gold_Edition_FS_25.png",
+    "image": "img/New_Holland_FD250_FlexDraper_Gold_Edition_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/fd250/fd250GoldEdition.xml",
     "images": {
-      "FS 25": "img/New_Holland_FD250_FlexDraper_Gold_Edition_FS_25.png"
+      "FS 25": "img/New_Holland_FD250_FlexDraper_Gold_Edition_FS_25.webp"
     }
   },
   {
@@ -41630,10 +41630,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_Pro-Belt_165_FS_25.png",
+    "image": "img/New_Holland_Pro-Belt_165_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/proBelt165/proBelt165.xml",
     "images": {
-      "FS 25": "img/New_Holland_Pro-Belt_165_FS_25.png"
+      "FS 25": "img/New_Holland_Pro-Belt_165_FS_25.webp"
     }
   },
   {
@@ -41652,10 +41652,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_T7_LWB_PLMI_FS_25.png",
+    "image": "img/New_Holland_T7_LWB_PLMI_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/t7/t7.xml",
     "images": {
-      "FS 25": "img/New_Holland_T7_LWB_PLMI_FS_25.png"
+      "FS 25": "img/New_Holland_T7_LWB_PLMI_FS_25.webp"
     }
   },
   {
@@ -41674,10 +41674,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/New_Holland_1000_FS_25.png",
+    "image": "img/New_Holland_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/newHolland/weight1000/weight1000.xml",
     "images": {
-      "FS 25": "img/New_Holland_1000_FS_25.png"
+      "FS 25": "img/New_Holland_1000_FS_25.webp"
     }
   },
   {
@@ -41696,10 +41696,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Novag_T-ForcePlus_950_FS_25.png",
+    "image": "img/Novag_T-ForcePlus_950_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/novag/tForcePlus950/tForcePlus950.xml",
     "images": {
-      "FS 25": "img/Novag_T-ForcePlus_950_FS_25.png"
+      "FS 25": "img/Novag_T-ForcePlus_950_FS_25.webp"
     }
   },
   {
@@ -41722,7 +41722,7 @@ const machines = [
       "FS 22: OXBO",
       "FS 22: OXBO Pack"
     ],
-    "image": "img/Oxbo_AT5105_FS_25.png",
+    "image": "img/Oxbo_AT5105_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/oxbo/at5105/at5105.xml",
     "mass": 22035,
     "fillTypes": [
@@ -41734,8 +41734,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Oxbo_AT5105_FS_22.png",
-      "FS 25": "img/Oxbo_AT5105_FS_25.png"
+      "FS 22": "img/Oxbo_AT5105_FS_22.webp",
+      "FS 25": "img/Oxbo_AT5105_FS_25.webp"
     }
   },
   {
@@ -41754,10 +41754,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Oxbo_BP2140e_FS_25.png",
+    "image": "img/Oxbo_BP2140e_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/oxbo/bp2140e/bp2140e.xml",
     "images": {
-      "FS 25": "img/Oxbo_BP2140e_FS_25.png"
+      "FS 25": "img/Oxbo_BP2140e_FS_25.webp"
     }
   },
   {
@@ -41776,10 +41776,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Oxbo_EPD540e_FS_25.png",
+    "image": "img/Oxbo_EPD540e_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/oxbo/epd540E/epd540E.xml",
     "images": {
-      "FS 25": "img/Oxbo_EPD540e_FS_25.png"
+      "FS 25": "img/Oxbo_EPD540e_FS_25.webp"
     }
   },
   {
@@ -41798,10 +41798,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Oxbo_MKB-4TR_FS_25.png",
+    "image": "img/Oxbo_MKB-4TR_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/oxbo/mkb4TR/mkb4TR.xml",
     "images": {
-      "FS 25": "img/Oxbo_MKB-4TR_FS_25.png"
+      "FS 25": "img/Oxbo_MKB-4TR_FS_25.webp"
     }
   },
   {
@@ -41824,15 +41824,15 @@ const machines = [
       "FS 22: OXBO",
       "FS 22: OXBO Pack"
     ],
-    "image": "img/Oxbo_2340_FS_25.png",
+    "image": "img/Oxbo_2340_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/oxbo/windrower2340/windrower2340.xml",
     "mass": 7955,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Oxbo_2340_FS_22.png",
-      "FS 25": "img/Oxbo_2340_FS_25.png"
+      "FS 22": "img/Oxbo_2340_FS_22.webp",
+      "FS 25": "img/Oxbo_2340_FS_25.webp"
     }
   },
   {
@@ -41851,10 +41851,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Ape_50_FS_25.png",
+    "image": "img/Ape_50_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/piaggio/ape50/ape50.xml",
     "images": {
-      "FS 25": "img/Ape_50_FS_25.png"
+      "FS 25": "img/Ape_50_FS_25.webp"
     }
   },
   {
@@ -41873,10 +41873,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pitts_Trailers_LT40-8L_FS_25.png",
+    "image": "img/Pitts_Trailers_LT40-8L_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/pittsTrailers/lt408L/lt408L.xml",
     "images": {
-      "FS 25": "img/Pitts_Trailers_LT40-8L_FS_25.png"
+      "FS 25": "img/Pitts_Trailers_LT40-8L_FS_25.webp"
     }
   },
   {
@@ -41895,10 +41895,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_Aerosem_VT_5000_DD_FS_25.png",
+    "image": "img/Pöttinger_Aerosem_VT_5000_DD_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/aerosemVT5000DD/aerosemVT5000DD.xml",
     "images": {
-      "FS 25": "img/Pöttinger_Aerosem_VT_5000_DD_FS_25.png"
+      "FS 25": "img/Pöttinger_Aerosem_VT_5000_DD_FS_25.webp"
     }
   },
   {
@@ -41920,11 +41920,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Pöttinger_JUMBO_8450_DB_FS_25.png",
+    "image": "img/Pöttinger_JUMBO_8450_DB_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/jumbo8450DB/jumbo8450DB.xml",
     "images": {
-      "FS 22": "img/Pöttinger_JUMBO_8450_DB_FS_22.png",
-      "FS 25": "img/Pöttinger_JUMBO_8450_DB_FS_25.png"
+      "FS 22": "img/Pöttinger_JUMBO_8450_DB_FS_22.webp",
+      "FS 25": "img/Pöttinger_JUMBO_8450_DB_FS_25.webp"
     }
   },
   {
@@ -41943,10 +41943,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_ROTOCARE_V_12400_FS_25.png",
+    "image": "img/Pöttinger_ROTOCARE_V_12400_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/rotocareV12400/rotocareV12400.xml",
     "images": {
-      "FS 25": "img/Pöttinger_ROTOCARE_V_12400_FS_25.png"
+      "FS 25": "img/Pöttinger_ROTOCARE_V_12400_FS_25.webp"
     }
   },
   {
@@ -41965,10 +41965,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_SERVO_T_6000_P_FS_25.png",
+    "image": "img/Pöttinger_SERVO_T_6000_P_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/servoT6000Plus/servoT6000Plus.xml",
     "images": {
-      "FS 25": "img/Pöttinger_SERVO_T_6000_P_FS_25.png"
+      "FS 25": "img/Pöttinger_SERVO_T_6000_P_FS_25.webp"
     }
   },
   {
@@ -41987,10 +41987,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Pöttinger_TERRIA_6040_FS_25.png",
+    "image": "img/Pöttinger_TERRIA_6040_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/terria6040/terria6040.xml",
     "images": {
-      "FS 25": "img/Pöttinger_TERRIA_6040_FS_25.png"
+      "FS 25": "img/Pöttinger_TERRIA_6040_FS_25.webp"
     }
   },
   {
@@ -42012,11 +42012,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Pöttinger_TOP_1403_C_FS_25.png",
+    "image": "img/Pöttinger_TOP_1403_C_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/poettinger/top1403/top1403.xml",
     "images": {
-      "FS 22": "img/Pöttinger_TOP_1403_C_FS_22.png",
-      "FS 25": "img/Pöttinger_TOP_1403_C_FS_25.png"
+      "FS 22": "img/Pöttinger_TOP_1403_C_FS_22.webp",
+      "FS 25": "img/Pöttinger_TOP_1403_C_FS_25.webp"
     }
   },
   {
@@ -42038,11 +42038,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reiter_RESPIRO_R7_rd_FS_25.png",
+    "image": "img/Reiter_RESPIRO_R7_rd_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/reiter/r7Rd/r7Rd.xml",
     "images": {
-      "FS 22": "img/Reiter_RESPIRO_R7_rd_FS_22.png",
-      "FS 25": "img/Reiter_RESPIRO_R7_rd_FS_25.png"
+      "FS 22": "img/Reiter_RESPIRO_R7_rd_FS_22.webp",
+      "FS 25": "img/Reiter_RESPIRO_R7_rd_FS_25.webp"
     }
   },
   {
@@ -42061,10 +42061,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Riedler_FH16_RUL-HKR_FS_25.png",
+    "image": "img/Riedler_FH16_RUL-HKR_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/riedler/timberFrameFH16/timberFrameFH16.xml",
     "images": {
-      "FS 25": "img/Riedler_FH16_RUL-HKR_FS_25.png"
+      "FS 25": "img/Riedler_FH16_RUL-HKR_FS_25.webp"
     }
   },
   {
@@ -42083,10 +42083,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Riedler_RUH327_FS_25.png",
+    "image": "img/Riedler_RUH327_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/riedler/timberTrailer3A/timberTrailer3A.xml",
     "images": {
-      "FS 25": "img/Riedler_RUH327_FS_25.png"
+      "FS 25": "img/Riedler_RUH327_FS_25.webp"
     }
   },
   {
@@ -42108,11 +42108,11 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Rigitrac_SKH_60_FS_25.png",
+    "image": "img/Rigitrac_SKH_60_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/rigitrac/skh60/skh60.xml",
     "images": {
-      "FS 22": "img/Rigitrac_SKH_60_FS_22.png",
-      "FS 25": "img/Rigitrac_SKH_60_FS_25.png"
+      "FS 22": "img/Rigitrac_SKH_60_FS_22.webp",
+      "FS 25": "img/Rigitrac_SKH_60_FS_25.webp"
     }
   },
   {
@@ -42131,10 +42131,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_KEILER_2_RK22_FS_25.png",
+    "image": "img/Ropa_KEILER_2_RK22_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/ropa/keiler2/keiler2.xml",
     "images": {
-      "FS 25": "img/Ropa_KEILER_2_RK22_FS_25.png"
+      "FS 25": "img/Ropa_KEILER_2_RK22_FS_25.webp"
     }
   },
   {
@@ -42153,10 +42153,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Rudolph_DK_280_RP_FS_25.png",
+    "image": "img/Rudolph_DK_280_RP_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/rudolphSohn/dk280RP/dk280RP.xml",
     "images": {
-      "FS 25": "img/Rudolph_DK_280_RP_FS_25.png"
+      "FS 25": "img/Rudolph_DK_280_RP_FS_25.webp"
     }
   },
   {
@@ -42175,10 +42175,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Salek_RZK_300H_FS_25.png",
+    "image": "img/Salek_RZK_300H_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/salek/rzk300H/rzk300H.xml",
     "images": {
-      "FS 25": "img/Salek_RZK_300H_FS_25.png"
+      "FS 25": "img/Salek_RZK_300H_FS_25.webp"
     }
   },
   {
@@ -42197,10 +42197,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samasz_XT_390_FS_25.png",
+    "image": "img/Samasz_XT_390_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samasz/xt390/xt390.xml",
     "images": {
-      "FS 25": "img/Samasz_XT_390_FS_25.png"
+      "FS 25": "img/Samasz_XT_390_FS_25.webp"
     }
   },
   {
@@ -42219,10 +42219,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/SAME_Virtus_135_RVshift_FS_25.png",
+    "image": "img/SAME_Virtus_135_RVshift_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/same/virtus135RVShift/virtus135RVShift.xml",
     "images": {
-      "FS 25": "img/SAME_Virtus_135_RVshift_FS_25.png"
+      "FS 25": "img/SAME_Virtus_135_RVshift_FS_25.webp"
     }
   },
   {
@@ -42244,10 +42244,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Samson_Agro_PG_II_28_Genesis_FS_25.png",
+    "image": "img/Samson_Agro_PG_II_28_Genesis_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/samsonAgro/pgII28Genesis/pgII28Genesis.xml",
     "images": {
-      "FS 25": "img/Samson_Agro_PG_II_28_Genesis_FS_25.png"
+      "FS 25": "img/Samson_Agro_PG_II_28_Genesis_FS_25.webp"
     }
   },
   {
@@ -42266,10 +42266,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Sennebogen_340_G_FS_25.png",
+    "image": "img/Sennebogen_340_G_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/sennebogen/g340/g340.xml",
     "images": {
-      "FS 25": "img/Sennebogen_340_G_FS_25.png"
+      "FS 25": "img/Sennebogen_340_G_FS_25.webp"
     }
   },
   {
@@ -42288,10 +42288,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Sennebogen_835_G_Hybrid_FS_25.png",
+    "image": "img/Sennebogen_835_G_Hybrid_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/sennebogen/series835G/series835G.xml",
     "images": {
-      "FS 25": "img/Sennebogen_835_G_Hybrid_FS_25.png"
+      "FS 25": "img/Sennebogen_835_G_Hybrid_FS_25.webp"
     }
   },
   {
@@ -42313,10 +42313,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Siloking_TrailedLine_40_System_1000_FS_25.png",
+    "image": "img/Siloking_TrailedLine_40_System_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/siloking/trailedLine4System1000/trailedLine4System1000.xml",
     "images": {
-      "FS 25": "img/Siloking_TrailedLine_40_System_1000_FS_25.png"
+      "FS 25": "img/Siloking_TrailedLine_40_System_1000_FS_25.webp"
     }
   },
   {
@@ -42335,10 +42335,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Skoda_Enyaq_Coupé_RS_iV_FS_25.png",
+    "image": "img/Skoda_Enyaq_Coupé_RS_iV_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/skoda/enyaq/enyaq.xml",
     "images": {
-      "FS 25": "img/Skoda_Enyaq_Coupé_RS_iV_FS_25.png"
+      "FS 25": "img/Skoda_Enyaq_Coupé_RS_iV_FS_25.webp"
     }
   },
   {
@@ -42357,10 +42357,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Skoda_Fabia_FS_25.png",
+    "image": "img/Skoda_Fabia_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/skoda/fabia/fabia.xml",
     "images": {
-      "FS 25": "img/Skoda_Fabia_FS_25.png"
+      "FS 25": "img/Skoda_Fabia_FS_25.webp"
     }
   },
   {
@@ -42379,10 +42379,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Skoda_Kodiaq_FS_25.png",
+    "image": "img/Skoda_Kodiaq_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/skoda/kodiaq/kodiaq.xml",
     "images": {
-      "FS 25": "img/Skoda_Kodiaq_FS_25.png"
+      "FS 25": "img/Skoda_Kodiaq_FS_25.webp"
     }
   },
   {
@@ -42401,10 +42401,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Solà_AURA_2000_FS_25.png",
+    "image": "img/Solà_AURA_2000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/sola/aura/aura.xml",
     "images": {
-      "FS 25": "img/Solà_AURA_2000_FS_25.png"
+      "FS 25": "img/Solà_AURA_2000_FS_25.webp"
     }
   },
   {
@@ -42423,10 +42423,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Solà_Velox_300-12_FS_25.png",
+    "image": "img/Solà_Velox_300-12_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/sola/velox300_12/velox300_12.xml",
     "images": {
-      "FS 25": "img/Solà_Velox_300-12_FS_25.png"
+      "FS 25": "img/Solà_Velox_300-12_FS_25.webp"
     }
   },
   {
@@ -42445,10 +42445,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Stema_TRIUS_FS_25.png",
+    "image": "img/Stema_TRIUS_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/stema/trius/trius.xml",
     "images": {
-      "FS 25": "img/Stema_TRIUS_FS_25.png"
+      "FS 25": "img/Stema_TRIUS_FS_25.webp"
     }
   },
   {
@@ -42467,10 +42467,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_Absolut_FS_25.png",
+    "image": "img/Steyr_Absolut_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steyr/absolut/absolut.xml",
     "images": {
-      "FS 25": "img/Steyr_Absolut_FS_25.png"
+      "FS 25": "img/Steyr_Absolut_FS_25.webp"
     }
   },
   {
@@ -42489,10 +42489,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Steyr_1000_FS_25.png",
+    "image": "img/Steyr_1000_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/steyr/weight1000/weight1000.xml",
     "images": {
-      "FS 25": "img/Steyr_1000_FS_25.png"
+      "FS 25": "img/Steyr_1000_FS_25.webp"
     }
   },
   {
@@ -42511,10 +42511,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Streumaster_FW_212_TD_PROFI_FS_25.png",
+    "image": "img/Streumaster_FW_212_TD_PROFI_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/streumaster/fw212tdProfi/fw212tdProfi.xml",
     "images": {
-      "FS 25": "img/Streumaster_FW_212_TD_PROFI_FS_25.png"
+      "FS 25": "img/Streumaster_FW_212_TD_PROFI_FS_25.webp"
     }
   },
   {
@@ -42533,10 +42533,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Summers_Mfg_Superchisel_CP2050_FS_25.png",
+    "image": "img/Summers_Mfg_Superchisel_CP2050_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/summersMfg/superChisel/superChisel.xml",
     "images": {
-      "FS 25": "img/Summers_Mfg_Superchisel_CP2050_FS_25.png"
+      "FS 25": "img/Summers_Mfg_Superchisel_CP2050_FS_25.webp"
     }
   },
   {
@@ -42555,10 +42555,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_GUSSCOM_1250_FS_25.png",
+    "image": "img/Tenwinkel_GUSSCOM_1250_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/gusscom1250/gusscom1250.xml",
     "images": {
-      "FS 25": "img/Tenwinkel_GUSSCOM_1250_FS_25.png"
+      "FS 25": "img/Tenwinkel_GUSSCOM_1250_FS_25.webp"
     }
   },
   {
@@ -42577,10 +42577,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Tenwinkel_Top_450_FS_25.png",
+    "image": "img/Tenwinkel_Top_450_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tenwinkel/top450/top450.xml",
     "images": {
-      "FS 25": "img/Tenwinkel_Top_450_FS_25.png"
+      "FS 25": "img/Tenwinkel_Top_450_FS_25.webp"
     }
   },
   {
@@ -42599,10 +42599,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/TMC_Cancela_TFR_250_FS_25.png",
+    "image": "img/TMC_Cancela_TFR_250_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/tmcCancela/tfr250/tfr250.xml",
     "images": {
-      "FS 25": "img/TMC_Cancela_TFR_250_FS_25.png"
+      "FS 25": "img/TMC_Cancela_TFR_250_FS_25.webp"
     }
   },
   {
@@ -42621,10 +42621,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Treffler_TGA_560_FS_25.png",
+    "image": "img/Treffler_TGA_560_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/treffler/tga560/tga560.xml",
     "images": {
-      "FS 25": "img/Treffler_TGA_560_FS_25.png"
+      "FS 25": "img/Treffler_TGA_560_FS_25.webp"
     }
   },
   {
@@ -42643,10 +42643,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Unia_FENIX_3000-3_FS_25.png",
+    "image": "img/Unia_FENIX_3000-3_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/unia/fenix3000/fenix3000.xml",
     "images": {
-      "FS 25": "img/Unia_FENIX_3000-3_FS_25.png"
+      "FS 25": "img/Unia_FENIX_3000-3_FS_25.webp"
     }
   },
   {
@@ -42665,10 +42665,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Carrier_XL_625_FS_25.png",
+    "image": "img/Väderstad_Carrier_XL_625_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/carrierXL625/carrierXL625.xml",
     "images": {
-      "FS 25": "img/Väderstad_Carrier_XL_625_FS_25.png"
+      "FS 25": "img/Väderstad_Carrier_XL_625_FS_25.webp"
     }
   },
   {
@@ -42687,10 +42687,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_Rexius_1230_FS_25.png",
+    "image": "img/Väderstad_Rexius_1230_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/rexius1230/rexius1230.xml",
     "images": {
-      "FS 25": "img/Väderstad_Rexius_1230_FS_25.png"
+      "FS 25": "img/Väderstad_Rexius_1230_FS_25.webp"
     }
   },
   {
@@ -42709,10 +42709,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Väderstad_TopDown_600_FS_25.png",
+    "image": "img/Väderstad_TopDown_600_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vaderstad/topDown600/topDown600.xml",
     "images": {
-      "FS 25": "img/Väderstad_TopDown_600_FS_25.png"
+      "FS 25": "img/Väderstad_TopDown_600_FS_25.webp"
     }
   },
   {
@@ -42731,10 +42731,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Valtra_sSeries_FS_25.png",
+    "image": "img/Valtra_sSeries_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/valtra/sSeries/sSeries.xml",
     "images": {
-      "FS 25": "img/Valtra_sSeries_FS_25.png"
+      "FS 25": "img/Valtra_sSeries_FS_25.webp"
     }
   },
   {
@@ -42756,15 +42756,15 @@ const machines = [
     "dlcTags": [
       "FS 22: Vermeer"
     ],
-    "image": "img/Vermeer_TM_1410_FS_25.png",
+    "image": "img/Vermeer_TM_1410_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vermeer/tm1410/tm1410.xml",
     "mass": 2845,
     "attacherTypes": [
       "implement"
     ],
     "images": {
-      "FS 22": "img/Vermeer_TM_1410_FS_22.png",
-      "FS 25": "img/Vermeer_TM_1410_FS_25.png"
+      "FS 22": "img/Vermeer_TM_1410_FS_22.webp",
+      "FS 25": "img/Vermeer_TM_1410_FS_25.webp"
     }
   },
   {
@@ -42786,15 +42786,15 @@ const machines = [
     "dlcTags": [
       "FS 22: Vermeer"
     ],
-    "image": "img/Vermeer_ZR5-1200_FS_25.png",
+    "image": "img/Vermeer_ZR5-1200_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/vermeer/zr5/zr5.xml",
     "mass": 7939,
     "fillTypes": [
       "windrow"
     ],
     "images": {
-      "FS 22": "img/Vermeer_ZR5-1200_FS_22.png",
-      "FS 25": "img/Vermeer_ZR5-1200_FS_25.png"
+      "FS 22": "img/Vermeer_ZR5-1200_FS_22.webp",
+      "FS 25": "img/Vermeer_ZR5-1200_FS_25.webp"
     }
   },
   {
@@ -42813,10 +42813,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Volvo_FH_Electric_FS_25.png",
+    "image": "img/Volvo_FH_Electric_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/volvo/fhElectric/fhElectric.xml",
     "images": {
-      "FS 25": "img/Volvo_FH_Electric_FS_25.png"
+      "FS 25": "img/Volvo_FH_Electric_FS_25.webp"
     }
   },
   {
@@ -42835,10 +42835,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Volvo_L120H_Electric_Conversion_FS_25.png",
+    "image": "img/Volvo_L120H_Electric_Conversion_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/volvo/l120H/l120HElectric.xml",
     "images": {
-      "FS 25": "img/Volvo_L120H_Electric_Conversion_FS_25.png"
+      "FS 25": "img/Volvo_L120H_Electric_Conversion_FS_25.webp"
     }
   },
   {
@@ -42859,10 +42859,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Case_IH_Austoft_9900_FS_25.png",
+    "image": "img/Case_IH_Austoft_9900_FS_25.webp",
     "notes": "Ścieżka: vehicles/caseIH/a9900DualRow/a9900DualRow.xml",
     "images": {
-      "FS 25": "img/Case_IH_Austoft_9900_FS_25.png"
+      "FS 25": "img/Case_IH_Austoft_9900_FS_25.webp"
     }
   },
   {
@@ -42883,10 +42883,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Case_IH_Coffee_Express_200_Multi_FS_25.png",
+    "image": "img/Case_IH_Coffee_Express_200_Multi_FS_25.webp",
     "notes": "Ścieżka: vehicles/caseIH/coffeeExpress200/coffeeExpress200.xml",
     "images": {
-      "FS 25": "img/Case_IH_Coffee_Express_200_Multi_FS_25.png"
+      "FS 25": "img/Case_IH_Coffee_Express_200_Multi_FS_25.webp"
     }
   },
   {
@@ -42907,10 +42907,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Colombo_CTG_4500_FS_25.png",
+    "image": "img/Colombo_CTG_4500_FS_25.webp",
     "notes": "Ścieżka: vehicles/colombo/ctg4500/ctg4500.xml",
     "images": {
-      "FS 25": "img/Colombo_CTG_4500_FS_25.png"
+      "FS 25": "img/Colombo_CTG_4500_FS_25.webp"
     }
   },
   {
@@ -42931,10 +42931,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Ford_Ranger_FS_25.png",
+    "image": "img/Ford_Ranger_FS_25.webp",
     "notes": "Ścieżka: vehicles/ford/ranger/ranger.xml",
     "images": {
-      "FS 25": "img/Ford_Ranger_FS_25.png"
+      "FS 25": "img/Ford_Ranger_FS_25.webp"
     }
   },
   {
@@ -42955,10 +42955,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_CH950_FS_25.png",
+    "image": "img/John_Deere_CH950_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/ch950/ch950.xml",
     "images": {
-      "FS 25": "img/John_Deere_CH950_FS_25.png"
+      "FS 25": "img/John_Deere_CH950_FS_25.webp"
     }
   },
   {
@@ -42979,10 +42979,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_3131FT_FS_25.png",
+    "image": "img/John_Deere_3131FT_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/seeder3131FT/seeder3131FT.xml",
     "images": {
-      "FS 25": "img/John_Deere_3131FT_FS_25.png"
+      "FS 25": "img/John_Deere_3131FT_FS_25.webp"
     }
   },
   {
@@ -43003,10 +43003,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_series5G_FS_25.png",
+    "image": "img/John_Deere_series5G_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series5G/series5G.xml",
     "images": {
-      "FS 25": "img/John_Deere_series5G_FS_25.png"
+      "FS 25": "img/John_Deere_series5G_FS_25.webp"
     }
   },
   {
@@ -43027,10 +43027,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_series600R_FS_25.png",
+    "image": "img/John_Deere_series600R_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series600R/series600R.xml",
     "images": {
-      "FS 25": "img/John_Deere_series600R_FS_25.png"
+      "FS 25": "img/John_Deere_series600R_FS_25.webp"
     }
   },
   {
@@ -43051,10 +43051,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_8R_Series_440-540_FS_25.png",
+    "image": "img/John_Deere_8R_Series_440-540_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series8R540/series8R540.xml",
     "images": {
-      "FS 25": "img/John_Deere_8R_Series_440-540_FS_25.png"
+      "FS 25": "img/John_Deere_8R_Series_440-540_FS_25.webp"
     }
   },
   {
@@ -43075,10 +43075,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_s_8R_FS_25.png",
+    "image": "img/John_Deere_s_8R_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series8RWeight/series8RWeight.xml",
     "images": {
-      "FS 25": "img/John_Deere_s_8R_FS_25.png"
+      "FS 25": "img/John_Deere_s_8R_FS_25.webp"
     }
   },
   {
@@ -43099,10 +43099,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_8RX_Series_440-540_FS_25.png",
+    "image": "img/John_Deere_8RX_Series_440-540_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/series8RX540/series8RX540.xml",
     "images": {
-      "FS 25": "img/John_Deere_8RX_Series_440-540_FS_25.png"
+      "FS 25": "img/John_Deere_8RX_Series_440-540_FS_25.webp"
     }
   },
   {
@@ -43123,10 +43123,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/John_Deere_XUV_845_Series_FS_25.png",
+    "image": "img/John_Deere_XUV_845_Series_FS_25.webp",
     "notes": "Ścieżka: vehicles/johnDeere/xuv845/xuv845.xml",
     "images": {
-      "FS 25": "img/John_Deere_XUV_845_Series_FS_25.png"
+      "FS 25": "img/John_Deere_XUV_845_Series_FS_25.webp"
     }
   },
   {
@@ -43147,10 +43147,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Kuhn_ACCURA_1200_FS_25.png",
+    "image": "img/Kuhn_ACCURA_1200_FS_25.webp",
     "notes": "Ścieżka: vehicles/kuhn/accura1200/accura1200.xml",
     "images": {
-      "FS 25": "img/Kuhn_ACCURA_1200_FS_25.png"
+      "FS 25": "img/Kuhn_ACCURA_1200_FS_25.webp"
     }
   },
   {
@@ -43171,10 +43171,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Kuhn_AFS_600_FS_25.png",
+    "image": "img/Kuhn_AFS_600_FS_25.webp",
     "notes": "Ścieżka: vehicles/kuhn/afs600/afs600.xml",
     "images": {
-      "FS 25": "img/Kuhn_AFS_600_FS_25.png"
+      "FS 25": "img/Kuhn_AFS_600_FS_25.webp"
     }
   },
   {
@@ -43195,10 +43195,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Kuhn_BOXER_2000_H_FS_25.png",
+    "image": "img/Kuhn_BOXER_2000_H_FS_25.webp",
     "notes": "Ścieżka: vehicles/kuhn/boxer/boxer.xml",
     "images": {
-      "FS 25": "img/Kuhn_BOXER_2000_H_FS_25.png"
+      "FS 25": "img/Kuhn_BOXER_2000_H_FS_25.webp"
     }
   },
   {
@@ -43219,10 +43219,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Lizard_Cargo_Tricycle_FS_25.png",
+    "image": "img/Lizard_Cargo_Tricycle_FS_25.webp",
     "notes": "Ścieżka: vehicles/lizard/cargoTricycle/cargoTricycle.xml",
     "images": {
-      "FS 25": "img/Lizard_Cargo_Tricycle_FS_25.png"
+      "FS 25": "img/Lizard_Cargo_Tricycle_FS_25.webp"
     }
   },
   {
@@ -43243,10 +43243,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Lizard_weightBumper_FS_25.png",
+    "image": "img/Lizard_weightBumper_FS_25.webp",
     "notes": "Ścieżka: vehicles/lizard/weightBumper/weightBumper.xml",
     "images": {
-      "FS 25": "img/Lizard_weightBumper_FS_25.png"
+      "FS 25": "img/Lizard_weightBumper_FS_25.webp"
     }
   },
   {
@@ -43267,10 +43267,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Mercedes-Benz_Zetros_FS_25.png",
+    "image": "img/Mercedes-Benz_Zetros_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/zetros/zetros.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Zetros_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Zetros_FS_25.webp"
     }
   },
   {
@@ -43291,10 +43291,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/New_Holland_8030_FS_25.png",
+    "image": "img/New_Holland_8030_FS_25.webp",
     "notes": "Ścieżka: vehicles/newHolland/series30/series30.xml",
     "images": {
-      "FS 25": "img/New_Holland_8030_FS_25.png"
+      "FS 25": "img/New_Holland_8030_FS_25.webp"
     }
   },
   {
@@ -43315,10 +43315,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/New_Holland_s_sss_FS_25.png",
+    "image": "img/New_Holland_s_sss_FS_25.webp",
     "notes": "Ścieżka: vehicles/newHolland/seriesT8SA/seriesT8SA.xml",
     "images": {
-      "FS 25": "img/New_Holland_s_sss_FS_25.png"
+      "FS 25": "img/New_Holland_s_sss_FS_25.webp"
     }
   },
   {
@@ -43339,10 +43339,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Oxbo_9240_FS_25.png",
+    "image": "img/Oxbo_9240_FS_25.webp",
     "notes": "Ścieżka: vehicles/oxbo/harvester9240Plus/harvester9240Plus.xml",
     "images": {
-      "FS 25": "img/Oxbo_9240_FS_25.png"
+      "FS 25": "img/Oxbo_9240_FS_25.webp"
     }
   },
   {
@@ -43363,10 +43363,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Stara_Absoluta_61-56_FS_25.png",
+    "image": "img/Stara_Absoluta_61-56_FS_25.webp",
     "notes": "Ścieżka: vehicles/stara/absoluta61/absoluta61.xml",
     "images": {
-      "FS 25": "img/Stara_Absoluta_61-56_FS_25.png"
+      "FS 25": "img/Stara_Absoluta_61-56_FS_25.webp"
     }
   },
   {
@@ -43387,10 +43387,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Stara_Guapa_Supra_Winter_-_60_FS_25.png",
+    "image": "img/Stara_Guapa_Supra_Winter_-_60_FS_25.webp",
     "notes": "Ścieżka: vehicles/stara/guapaSupra/guapaSupra.xml",
     "images": {
-      "FS 25": "img/Stara_Guapa_Supra_Winter_-_60_FS_25.png"
+      "FS 25": "img/Stara_Guapa_Supra_Winter_-_60_FS_25.webp"
     }
   },
   {
@@ -43411,10 +43411,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Stara_Reboke_25000_Inox_FS_25.png",
+    "image": "img/Stara_Reboke_25000_Inox_FS_25.webp",
     "notes": "Ścieżka: vehicles/stara/rebokeInox25000/rebokeInox25000.xml",
     "images": {
-      "FS 25": "img/Stara_Reboke_25000_Inox_FS_25.png"
+      "FS 25": "img/Stara_Reboke_25000_Inox_FS_25.webp"
     }
   },
   {
@@ -43435,10 +43435,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/TT_Colossus_11500_FS_25.png",
+    "image": "img/TT_Colossus_11500_FS_25.webp",
     "notes": "Ścieżka: vehicles/tt/colossus11500/colossus11500.xml",
     "images": {
-      "FS 25": "img/TT_Colossus_11500_FS_25.png"
+      "FS 25": "img/TT_Colossus_11500_FS_25.webp"
     }
   },
   {
@@ -43459,10 +43459,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/TT_RTB_6000_FS_25.png",
+    "image": "img/TT_RTB_6000_FS_25.webp",
     "notes": "Ścieżka: vehicles/tt/rtb6000/rtb6000.xml",
     "images": {
-      "FS 25": "img/TT_RTB_6000_FS_25.png"
+      "FS 25": "img/TT_RTB_6000_FS_25.webp"
     }
   },
   {
@@ -43483,10 +43483,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/TT_X2_FS_25.png",
+    "image": "img/TT_X2_FS_25.webp",
     "notes": "Ścieżka: vehicles/tt/x2/x2.xml",
     "images": {
-      "FS 25": "img/TT_X2_FS_25.png"
+      "FS 25": "img/TT_X2_FS_25.webp"
     }
   },
   {
@@ -43507,10 +43507,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Beans&Alpacas"
     ],
-    "image": "img/Valtra_BH4_HiTech_Series_FS_25.png",
+    "image": "img/Valtra_BH4_HiTech_Series_FS_25.webp",
     "notes": "Ścieżka: vehicles/valtra/bhHiTech/bhHiTech.xml",
     "images": {
-      "FS 25": "img/Valtra_BH4_HiTech_Series_FS_25.png"
+      "FS 25": "img/Valtra_BH4_HiTech_Series_FS_25.webp"
     }
   },
   {
@@ -43531,10 +43531,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Fliegl_pushOffContainer6800_FS_25.png",
+    "image": "img/Fliegl_pushOffContainer6800_FS_25.webp",
     "notes": "Ścieżka: vehicles/fliegl/pushOffContainer6800/pushOffContainer6800.xml",
     "images": {
-      "FS 25": "img/Fliegl_pushOffContainer6800_FS_25.png"
+      "FS 25": "img/Fliegl_pushOffContainer6800_FS_25.webp"
     }
   },
   {
@@ -43555,10 +43555,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Heizomat_Heizotruck_V2_FS_25.png",
+    "image": "img/Heizomat_Heizotruck_V2_FS_25.webp",
     "notes": "Ścieżka: vehicles/heizomat/heizotruckV2/heizotruckV2.xml",
     "images": {
-      "FS 25": "img/Heizomat_Heizotruck_V2_FS_25.png"
+      "FS 25": "img/Heizomat_Heizotruck_V2_FS_25.webp"
     }
   },
   {
@@ -43579,10 +43579,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Actros_L_FS_25.png",
+    "image": "img/Mercedes-Benz_Actros_L_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/actrosL/actrosL.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Actros_L_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Actros_L_FS_25.webp"
     }
   },
   {
@@ -43603,10 +43603,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Actros_L__TECTRUM_RS21_FS_25.png",
+    "image": "img/Mercedes-Benz_Actros_L__TECTRUM_RS21_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/actrosL/actrosLHooklift.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Actros_L__TECTRUM_RS21_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Actros_L__TECTRUM_RS21_FS_25.webp"
     }
   },
   {
@@ -43627,10 +43627,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Arocs_FS_25.png",
+    "image": "img/Mercedes-Benz_Arocs_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/arocs/arocs.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Arocs_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Arocs_FS_25.webp"
     }
   },
   {
@@ -43651,10 +43651,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Arocs__TECTRUM_RS26_FS_25.png",
+    "image": "img/Mercedes-Benz_Arocs__TECTRUM_RS26_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/arocs/arocsHooklift.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Arocs__TECTRUM_RS26_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Arocs__TECTRUM_RS26_FS_25.webp"
     }
   },
   {
@@ -43675,10 +43675,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_bumper_FS_25.png",
+    "image": "img/Mercedes-Benz_bumper_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/bumper/bumper.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_bumper_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_bumper_FS_25.webp"
     }
   },
   {
@@ -43699,10 +43699,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_MB-trac_1000-1100_FS_25.png",
+    "image": "img/Mercedes-Benz_MB-trac_1000-1100_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/trac1100/trac1100.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_MB-trac_1000-1100_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_MB-trac_1000-1100_FS_25.webp"
     }
   },
   {
@@ -43723,10 +43723,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_MB-trac_1100-1500_FS_25.png",
+    "image": "img/Mercedes-Benz_MB-trac_1100-1500_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/trac1500/trac1500.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_MB-trac_1100-1500_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_MB-trac_1100-1500_FS_25.webp"
     }
   },
   {
@@ -43747,10 +43747,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_MB-trac_1300-1800_Turbo_FS_25.png",
+    "image": "img/Mercedes-Benz_MB-trac_1300-1800_Turbo_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/trac1800/trac1800.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_MB-trac_1300-1800_Turbo_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_MB-trac_1300-1800_Turbo_FS_25.webp"
     }
   },
   {
@@ -43771,10 +43771,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_MB-trac_700-900_FS_25.png",
+    "image": "img/Mercedes-Benz_MB-trac_700-900_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/trac900/trac900.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_MB-trac_700-900_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_MB-trac_700-900_FS_25.webp"
     }
   },
   {
@@ -43795,10 +43795,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Unimog_U_1800-2400_FS_25.png",
+    "image": "img/Mercedes-Benz_Unimog_U_1800-2400_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/u2400/u2400.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Unimog_U_1800-2400_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Unimog_U_1800-2400_FS_25.webp"
     }
   },
   {
@@ -43819,10 +43819,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Mercedes-Benz_Unimog_U_527-535_FS_25.png",
+    "image": "img/Mercedes-Benz_Unimog_U_527-535_FS_25.webp",
     "notes": "Ścieżka: vehicles/mercedesBenz/u535/u535.xml",
     "images": {
-      "FS 25": "img/Mercedes-Benz_Unimog_U_527-535_FS_25.png"
+      "FS 25": "img/Mercedes-Benz_Unimog_U_527-535_FS_25.webp"
     }
   },
   {
@@ -43843,10 +43843,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Sirch_AgroBox_FS_25.png",
+    "image": "img/Sirch_AgroBox_FS_25.webp",
     "notes": "Ścieżka: vehicles/sirch/agroBox/agroBox.xml",
     "images": {
-      "FS 25": "img/Sirch_AgroBox_FS_25.png"
+      "FS 25": "img/Sirch_AgroBox_FS_25.webp"
     }
   },
   {
@@ -43867,10 +43867,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Sirch_Halfpipe_FS_25.png",
+    "image": "img/Sirch_Halfpipe_FS_25.webp",
     "notes": "Ścieżka: vehicles/sirch/halfpipe/halfpipe.xml",
     "images": {
-      "FS 25": "img/Sirch_Halfpipe_FS_25.png"
+      "FS 25": "img/Sirch_Halfpipe_FS_25.webp"
     }
   },
   {
@@ -43891,10 +43891,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Sirch_UniBox_FS_25.png",
+    "image": "img/Sirch_UniBox_FS_25.webp",
     "notes": "Ścieżka: vehicles/sirch/uniBox/uniBox.xml",
     "images": {
-      "FS 25": "img/Sirch_UniBox_FS_25.png"
+      "FS 25": "img/Sirch_UniBox_FS_25.webp"
     }
   },
   {
@@ -43918,10 +43918,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Mercedes-Benz"
     ],
-    "image": "img/Stoll_ROBUST_30_HDPM_FS_25.png",
+    "image": "img/Stoll_ROBUST_30_HDPM_FS_25.webp",
     "notes": "Ścieżka: vehicles/stoll/robust30/robust30.xml",
     "images": {
-      "FS 25": "img/Stoll_ROBUST_30_HDPM_FS_25.png"
+      "FS 25": "img/Stoll_ROBUST_30_HDPM_FS_25.webp"
     }
   },
   {
@@ -43942,10 +43942,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Agri-Spread_AS2100_SCS_FS_25.png",
+    "image": "img/Agri-Spread_AS2100_SCS_FS_25.webp",
     "notes": "Ścieżka: vehicles/agriSpread/as2100/as2100.xml",
     "images": {
-      "FS 25": "img/Agri-Spread_AS2100_SCS_FS_25.png"
+      "FS 25": "img/Agri-Spread_AS2100_SCS_FS_25.webp"
     }
   },
   {
@@ -43966,10 +43966,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Can-Am_SSV_FS_25.png",
+    "image": "img/Can-Am_SSV_FS_25.webp",
     "notes": "Ścieżka: vehicles/canAm/defender/defender.xml",
     "images": {
-      "FS 25": "img/Can-Am_SSV_FS_25.png"
+      "FS 25": "img/Can-Am_SSV_FS_25.webp"
     }
   },
   {
@@ -43990,10 +43990,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Can-Am_Outlander_Max_XU_FS_25.png",
+    "image": "img/Can-Am_Outlander_Max_XU_FS_25.webp",
     "notes": "Ścieżka: vehicles/canAm/outlanderMax/outlanderMax.xml",
     "images": {
-      "FS 25": "img/Can-Am_Outlander_Max_XU_FS_25.png"
+      "FS 25": "img/Can-Am_Outlander_Max_XU_FS_25.webp"
     }
   },
   {
@@ -44014,10 +44014,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Can-Am_Outlander_Pro_XU_HD7_FS_25.png",
+    "image": "img/Can-Am_Outlander_Pro_XU_HD7_FS_25.webp",
     "notes": "Ścieżka: vehicles/canAm/outlanderPro/outlanderPro.xml",
     "images": {
-      "FS 25": "img/Can-Am_Outlander_Pro_XU_HD7_FS_25.png"
+      "FS 25": "img/Can-Am_Outlander_Pro_XU_HD7_FS_25.webp"
     }
   },
   {
@@ -44038,10 +44038,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Claas_ROLLANT_520_RC_FS_25.png",
+    "image": "img/Claas_ROLLANT_520_RC_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/rollant520RC/rollant520RC.xml",
     "images": {
-      "FS 25": "img/Claas_ROLLANT_520_RC_FS_25.png"
+      "FS 25": "img/Claas_ROLLANT_520_RC_FS_25.webp"
     }
   },
   {
@@ -44062,10 +44062,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Claas_ROLLANT_630_RC_UNIWRAP_FS_25.png",
+    "image": "img/Claas_ROLLANT_630_RC_UNIWRAP_FS_25.webp",
     "notes": "Ścieżka: vehicles/claas/rollant630Uniwrap/rollant630Uniwrap.xml",
     "images": {
-      "FS 25": "img/Claas_ROLLANT_630_RC_UNIWRAP_FS_25.png"
+      "FS 25": "img/Claas_ROLLANT_630_RC_UNIWRAP_FS_25.webp"
     }
   },
   {
@@ -44086,10 +44086,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Dammann_DT_2800H_S5_FS_25.png",
+    "image": "img/Dammann_DT_2800H_S5_FS_25.webp",
     "notes": "Ścieżka: vehicles/dammann/dt2800HS5/dt2800HS5.xml",
     "images": {
-      "FS 25": "img/Dammann_DT_2800H_S5_FS_25.png"
+      "FS 25": "img/Dammann_DT_2800H_S5_FS_25.webp"
     }
   },
   {
@@ -44110,10 +44110,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Dammann_Profi-Class_Tridem_FS_25.png",
+    "image": "img/Dammann_Profi-Class_Tridem_FS_25.webp",
     "notes": "Ścieżka: vehicles/dammann/profiClassTridem/profiClassTridem.xml",
     "images": {
-      "FS 25": "img/Dammann_Profi-Class_Tridem_FS_25.png"
+      "FS 25": "img/Dammann_Profi-Class_Tridem_FS_25.webp"
     }
   },
   {
@@ -44134,10 +44134,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Deutz-Fahr_Series_6230_TTV_FS_25.png",
+    "image": "img/Deutz-Fahr_Series_6230_TTV_FS_25.webp",
     "notes": "Ścieżka: vehicles/deutzFahr/series6230TTV/series6230TTV.xml",
     "images": {
-      "FS 25": "img/Deutz-Fahr_Series_6230_TTV_FS_25.png"
+      "FS 25": "img/Deutz-Fahr_Series_6230_TTV_FS_25.webp"
     }
   },
   {
@@ -44158,10 +44158,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Grimme_VARITRON_470_FS_25.png",
+    "image": "img/Grimme_VARITRON_470_FS_25.webp",
     "notes": "Ścieżka: vehicles/grimme/varitron470/varitron470.xml",
     "images": {
-      "FS 25": "img/Grimme_VARITRON_470_FS_25.png"
+      "FS 25": "img/Grimme_VARITRON_470_FS_25.webp"
     }
   },
   {
@@ -44182,10 +44182,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Bunning_Lowlander_Widebody_250_HBD_FS_25.png",
+    "image": "img/Bunning_Lowlander_Widebody_250_HBD_FS_25.webp",
     "notes": "Ścieżka: vehicles/gtBunning/lowlanderWidebodyHBD/lowlanderWidebodyHBD.xml",
     "images": {
-      "FS 25": "img/Bunning_Lowlander_Widebody_250_HBD_FS_25.png"
+      "FS 25": "img/Bunning_Lowlander_Widebody_250_HBD_FS_25.webp"
     }
   },
   {
@@ -44206,10 +44206,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Bunning_s_s_FS_25.png",
+    "image": "img/Bunning_s_s_FS_25.webp",
     "notes": "Ścieżka: vehicles/gtBunning/trailer140/trailer140.xml",
     "images": {
-      "FS 25": "img/Bunning_s_s_FS_25.png"
+      "FS 25": "img/Bunning_s_s_FS_25.webp"
     }
   },
   {
@@ -44230,10 +44230,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Holaras_UMR_300-FC_FS_25.png",
+    "image": "img/Holaras_UMR_300-FC_FS_25.webp",
     "notes": "Ścieżka: vehicles/holaras/umr300FC/umr300FC.xml",
     "images": {
-      "FS 25": "img/Holaras_UMR_300-FC_FS_25.png"
+      "FS 25": "img/Holaras_UMR_300-FC_FS_25.webp"
     }
   },
   {
@@ -44254,10 +44254,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Holaras_UR_205_FS_25.png",
+    "image": "img/Holaras_UR_205_FS_25.webp",
     "notes": "Ścieżka: vehicles/holaras/ur205/ur205.xml",
     "images": {
-      "FS 25": "img/Holaras_UR_205_FS_25.png"
+      "FS 25": "img/Holaras_UR_205_FS_25.webp"
     }
   },
   {
@@ -44278,10 +44278,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/JCB_fastrac2000_FS_25.png",
+    "image": "img/JCB_fastrac2000_FS_25.webp",
     "notes": "Ścieżka: vehicles/jcb/fastrac2000/fastrac2000.xml",
     "images": {
-      "FS 25": "img/JCB_fastrac2000_FS_25.png"
+      "FS 25": "img/JCB_fastrac2000_FS_25.webp"
     }
   },
   {
@@ -44302,10 +44302,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/JCB_fastracIcon4000_FS_25.png",
+    "image": "img/JCB_fastracIcon4000_FS_25.webp",
     "notes": "Ścieżka: vehicles/jcb/fastracIcon4000/fastracIcon4000.xml",
     "images": {
-      "FS 25": "img/JCB_fastracIcon4000_FS_25.png"
+      "FS 25": "img/JCB_fastracIcon4000_FS_25.webp"
     }
   },
   {
@@ -44326,10 +44326,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/JCB_fastracIcon8000_FS_25.png",
+    "image": "img/JCB_fastracIcon8000_FS_25.webp",
     "notes": "Ścieżka: vehicles/jcb/fastracIcon8000/fastracIcon8000.xml",
     "images": {
-      "FS 25": "img/JCB_fastracIcon8000_FS_25.png"
+      "FS 25": "img/JCB_fastracIcon8000_FS_25.webp"
     }
   },
   {
@@ -44350,10 +44350,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Monosem_DUO_FS_25.png",
+    "image": "img/Monosem_DUO_FS_25.webp",
     "notes": "Ścieżka: vehicles/monosem/frontTankFertilizer/frontTankFertilizer.xml",
     "images": {
-      "FS 25": "img/Monosem_DUO_FS_25.png"
+      "FS 25": "img/Monosem_DUO_FS_25.webp"
     }
   },
   {
@@ -44374,10 +44374,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Monosem_MS_Electron_FS_25.png",
+    "image": "img/Monosem_MS_Electron_FS_25.webp",
     "notes": "Ścieżka: vehicles/monosem/ms/ms.xml",
     "images": {
-      "FS 25": "img/Monosem_MS_Electron_FS_25.png"
+      "FS 25": "img/Monosem_MS_Electron_FS_25.webp"
     }
   },
   {
@@ -44398,10 +44398,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Monosem_VALOTERRA_TFC2_FS_25.png",
+    "image": "img/Monosem_VALOTERRA_TFC2_FS_25.webp",
     "notes": "Ścieżka: vehicles/monosem/valoTerraTFC2/valoTerraTFC2.xml",
     "images": {
-      "FS 25": "img/Monosem_VALOTERRA_TFC2_FS_25.png"
+      "FS 25": "img/Monosem_VALOTERRA_TFC2_FS_25.webp"
     }
   },
   {
@@ -44422,10 +44422,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Monosem_WingFold_ValoTerra_Ultimate_FS_25.png",
+    "image": "img/Monosem_WingFold_ValoTerra_Ultimate_FS_25.webp",
     "notes": "Ścieżka: vehicles/monosem/valoTerraWingFold2/valoTerraWingFold2.xml",
     "images": {
-      "FS 25": "img/Monosem_WingFold_ValoTerra_Ultimate_FS_25.png"
+      "FS 25": "img/Monosem_WingFold_ValoTerra_Ultimate_FS_25.webp"
     }
   },
   {
@@ -44446,10 +44446,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/New_Holland_seriesT8000_FS_25.png",
+    "image": "img/New_Holland_seriesT8000_FS_25.webp",
     "notes": "Ścieżka: vehicles/newHolland/seriesT8000/seriesT8000.xml",
     "images": {
-      "FS 25": "img/New_Holland_seriesT8000_FS_25.png"
+      "FS 25": "img/New_Holland_seriesT8000_FS_25.webp"
     }
   },
   {
@@ -44470,10 +44470,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/John_Deere_Keiler_2_Onion_FS_25.png",
+    "image": "img/John_Deere_Keiler_2_Onion_FS_25.webp",
     "notes": "Ścieżka: vehicles/ropa/keiler2/keiler2Onion.xml",
     "images": {
-      "FS 25": "img/John_Deere_Keiler_2_Onion_FS_25.png"
+      "FS 25": "img/John_Deere_Keiler_2_Onion_FS_25.webp"
     }
   },
   {
@@ -44494,10 +44494,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Skoda_Octavia_FS_25.png",
+    "image": "img/Skoda_Octavia_FS_25.webp",
     "notes": "Ścieżka: vehicles/skoda/octavia/octavia.xml",
     "images": {
-      "FS 25": "img/Skoda_Octavia_FS_25.png"
+      "FS 25": "img/Skoda_Octavia_FS_25.webp"
     }
   },
   {
@@ -44518,10 +44518,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Highlands Fishing"
     ],
-    "image": "img/Väderstad_Proceed_V_24_FS_25.png",
+    "image": "img/Väderstad_Proceed_V_24_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaderstad/proceedV/proceedV.xml",
     "images": {
-      "FS 25": "img/Väderstad_Proceed_V_24_FS_25.png"
+      "FS 25": "img/Väderstad_Proceed_V_24_FS_25.webp"
     }
   },
   {
@@ -44542,10 +44542,10 @@ const machines = [
     "dlcTags": [
       "FS 25: MacDon"
     ],
-    "image": "img/MacDon_D_140_XL_FS_25.png",
+    "image": "img/MacDon_D_140_XL_FS_25.webp",
     "notes": "Ścieżka: vehicles/macDon/d140XL/d140XL.xml",
     "images": {
-      "FS 25": "img/MacDon_D_140_XL_FS_25.png"
+      "FS 25": "img/MacDon_D_140_XL_FS_25.webp"
     }
   },
   {
@@ -44566,10 +44566,10 @@ const machines = [
     "dlcTags": [
       "FS 25: MacDon"
     ],
-    "image": "img/MacDon_FD140_FlexDraper_FS_25.png",
+    "image": "img/MacDon_FD140_FlexDraper_FS_25.webp",
     "notes": "Ścieżka: vehicles/macDon/fd140/fd140.xml",
     "images": {
-      "FS 25": "img/MacDon_FD140_FlexDraper_FS_25.png"
+      "FS 25": "img/MacDon_FD140_FlexDraper_FS_25.webp"
     }
   },
   {
@@ -44590,10 +44590,10 @@ const machines = [
     "dlcTags": [
       "FS 25: MacDon"
     ],
-    "image": "img/MacDon_M1240_FS_25.png",
+    "image": "img/MacDon_M1240_FS_25.webp",
     "notes": "Ścieżka: vehicles/macDon/m1240/m1240.xml",
     "images": {
-      "FS 25": "img/MacDon_M1240_FS_25.png"
+      "FS 25": "img/MacDon_M1240_FS_25.webp"
     }
   },
   {
@@ -44614,10 +44614,10 @@ const machines = [
     "dlcTags": [
       "FS 25: MacDon"
     ],
-    "image": "img/MacDon_PW_8_FS_25.png",
+    "image": "img/MacDon_PW_8_FS_25.webp",
     "notes": "Ścieżka: vehicles/macDon/pw8/pw8.xml",
     "images": {
-      "FS 25": "img/MacDon_PW_8_FS_25.png"
+      "FS 25": "img/MacDon_PW_8_FS_25.webp"
     }
   },
   {
@@ -44638,10 +44638,10 @@ const machines = [
     "dlcTags": [
       "FS 25: MacDon"
     ],
-    "image": "img/MacDon_R216_SP_FS_25.png",
+    "image": "img/MacDon_R216_SP_FS_25.webp",
     "notes": "Ścieżka: vehicles/macDon/r216SP/r216SP.xml",
     "images": {
-      "FS 25": "img/MacDon_R216_SP_FS_25.png"
+      "FS 25": "img/MacDon_R216_SP_FS_25.webp"
     }
   },
   {
@@ -44662,10 +44662,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Dammann_SFP22056_-_PROFI-CLASS_FS_25.png",
+    "image": "img/Dammann_SFP22056_-_PROFI-CLASS_FS_25.webp",
     "notes": "Ścieżka: vehicles/dammann/sprayerModule/sprayerModule.xml",
     "images": {
-      "FS 25": "img/Dammann_SFP22056_-_PROFI-CLASS_FS_25.png"
+      "FS 25": "img/Dammann_SFP22056_-_PROFI-CLASS_FS_25.webp"
     }
   },
   {
@@ -44686,10 +44686,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Einböck_CHOPSTAR-MAX_FS_25.png",
+    "image": "img/Einböck_CHOPSTAR-MAX_FS_25.webp",
     "notes": "Ścieżka: vehicles/einboeck/chopstarMax/chopstarMax.xml",
     "images": {
-      "FS 25": "img/Einböck_CHOPSTAR-MAX_FS_25.png"
+      "FS 25": "img/Einböck_CHOPSTAR-MAX_FS_25.webp"
     }
   },
   {
@@ -44710,10 +44710,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Evers_Agro_Toric_NX_1400_FS_25.png",
+    "image": "img/Evers_Agro_Toric_NX_1400_FS_25.webp",
     "notes": "Ścieżka: vehicles/eversAgro/toricNX1400/toricNX1400.xml",
     "images": {
-      "FS 25": "img/Evers_Agro_Toric_NX_1400_FS_25.png"
+      "FS 25": "img/Evers_Agro_Toric_NX_1400_FS_25.webp"
     }
   },
   {
@@ -44734,10 +44734,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Geringhoff_Patriot_RotaDisc_2030B_FS_25.png",
+    "image": "img/Geringhoff_Patriot_RotaDisc_2030B_FS_25.webp",
     "notes": "Ścieżka: vehicles/geringhoff/rotaDisc2030B/rotaDisc2030B.xml",
     "images": {
-      "FS 25": "img/Geringhoff_Patriot_RotaDisc_2030B_FS_25.png"
+      "FS 25": "img/Geringhoff_Patriot_RotaDisc_2030B_FS_25.webp"
     }
   },
   {
@@ -44758,10 +44758,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Geringhoff_XtremeFlex_Razor_50FT_FS_25.png",
+    "image": "img/Geringhoff_XtremeFlex_Razor_50FT_FS_25.webp",
     "notes": "Ścieżka: vehicles/geringhoff/truFlexRazor50FT/truFlexRazor50FT.xml",
     "images": {
-      "FS 25": "img/Geringhoff_XtremeFlex_Razor_50FT_FS_25.png"
+      "FS 25": "img/Geringhoff_XtremeFlex_Razor_50FT_FS_25.webp"
     }
   },
   {
@@ -44782,10 +44782,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Nexat_NEXCO_FS_25.png",
+    "image": "img/Nexat_NEXCO_FS_25.webp",
     "notes": "Ścieżka: vehicles/nexat/nexco/nexco.xml",
     "images": {
-      "FS 25": "img/Nexat_NEXCO_FS_25.png"
+      "FS 25": "img/Nexat_NEXCO_FS_25.webp"
     }
   },
   {
@@ -44806,10 +44806,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Nexat_NEXAT_FS_25.png",
+    "image": "img/Nexat_NEXAT_FS_25.webp",
     "notes": "Ścieżka: vehicles/nexat/widespanVehicle/widespanVehicle.xml",
     "images": {
-      "FS 25": "img/Nexat_NEXAT_FS_25.png"
+      "FS 25": "img/Nexat_NEXAT_FS_25.webp"
     }
   },
   {
@@ -44830,10 +44830,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Väderstad_Carrier_NX_FS_25.png",
+    "image": "img/Väderstad_Carrier_NX_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaederstad/carrier/carrier.xml",
     "images": {
-      "FS 25": "img/Väderstad_Carrier_NX_FS_25.png"
+      "FS 25": "img/Väderstad_Carrier_NX_FS_25.webp"
     }
   },
   {
@@ -44854,10 +44854,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Väderstad_Inspire_NX_FS_25.png",
+    "image": "img/Väderstad_Inspire_NX_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaederstad/inspire/inspire.xml",
     "images": {
-      "FS 25": "img/Väderstad_Inspire_NX_FS_25.png"
+      "FS 25": "img/Väderstad_Inspire_NX_FS_25.webp"
     }
   },
   {
@@ -44878,10 +44878,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Nexat_Seedhopper_FS_25.png",
+    "image": "img/Nexat_Seedhopper_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaederstad/seedHopper/seedHopper.xml",
     "images": {
-      "FS 25": "img/Nexat_Seedhopper_FS_25.png"
+      "FS 25": "img/Nexat_Seedhopper_FS_25.webp"
     }
   },
   {
@@ -44902,10 +44902,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Väderstad_Tempo_NX27_FS_25.png",
+    "image": "img/Väderstad_Tempo_NX27_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaederstad/tempo/tempo.xml",
     "images": {
-      "FS 25": "img/Väderstad_Tempo_NX27_FS_25.png"
+      "FS 25": "img/Väderstad_Tempo_NX27_FS_25.webp"
     }
   },
   {
@@ -44926,10 +44926,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Nexat"
     ],
-    "image": "img/Wienhoff_slurryModule_FS_25.png",
+    "image": "img/Wienhoff_slurryModule_FS_25.webp",
     "notes": "Ścieżka: vehicles/wienhoff/slurryModule/slurryModule.xml",
     "images": {
-      "FS 25": "img/Wienhoff_slurryModule_FS_25.png"
+      "FS 25": "img/Wienhoff_slurryModule_FS_25.webp"
     }
   },
   {
@@ -44950,10 +44950,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Brandt_2500_DXT_FS_25.png",
+    "image": "img/Brandt_2500_DXT_FS_25.webp",
     "notes": "Ścieżka: vehicles/brandt/dxt2500/dxt2500.xml",
     "images": {
-      "FS 25": "img/Brandt_2500_DXT_FS_25.png"
+      "FS 25": "img/Brandt_2500_DXT_FS_25.webp"
     }
   },
   {
@@ -44974,10 +44974,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Fendt_Rogator_900_FS_25.png",
+    "image": "img/Fendt_Rogator_900_FS_25.webp",
     "notes": "Ścieżka: vehicles/fendt/rogator900/rogator900.xml",
     "images": {
-      "FS 25": "img/Fendt_Rogator_900_FS_25.png"
+      "FS 25": "img/Fendt_Rogator_900_FS_25.webp"
     }
   },
   {
@@ -44998,10 +44998,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Ford_1156_Versatile_FS_25.png",
+    "image": "img/Ford_1156_Versatile_FS_25.webp",
     "notes": "Ścieżka: vehicles/ford/versatile1156/versatile1156.xml",
     "images": {
-      "FS 25": "img/Ford_1156_Versatile_FS_25.png"
+      "FS 25": "img/Ford_1156_Versatile_FS_25.webp"
     }
   },
   {
@@ -45022,10 +45022,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Ford_976_Versatile_FS_25.png",
+    "image": "img/Ford_976_Versatile_FS_25.webp",
     "notes": "Ścieżka: vehicles/ford/versatile976/versatile976.xml",
     "images": {
-      "FS 25": "img/Ford_976_Versatile_FS_25.png"
+      "FS 25": "img/Ford_976_Versatile_FS_25.webp"
     }
   },
   {
@@ -45049,10 +45049,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/GEA_EL48-6D-4800_FS_25.png",
+    "image": "img/GEA_EL48-6D-4800_FS_25.webp",
     "notes": "Ścieżka: vehicles/gea/el486D4800/el486D4800.xml",
     "images": {
-      "FS 25": "img/GEA_EL48-6D-4800_FS_25.png"
+      "FS 25": "img/GEA_EL48-6D-4800_FS_25.webp"
     }
   },
   {
@@ -45076,10 +45076,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/GEA_EL48-8D-7900_FS_25.png",
+    "image": "img/GEA_EL48-8D-7900_FS_25.webp",
     "notes": "Ścieżka: vehicles/gea/el488D7900/el488D7900.xml",
     "images": {
-      "FS 25": "img/GEA_EL48-8D-7900_FS_25.png"
+      "FS 25": "img/GEA_EL48-8D-7900_FS_25.webp"
     }
   },
   {
@@ -45100,10 +45100,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/GEA_STR-447_FS_25.png",
+    "image": "img/GEA_STR-447_FS_25.webp",
     "notes": "Ścieżka: vehicles/gea/str447/str447.xml",
     "images": {
-      "FS 25": "img/GEA_STR-447_FS_25.png"
+      "FS 25": "img/GEA_STR-447_FS_25.webp"
     }
   },
   {
@@ -45124,10 +45124,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/International_LT_Series_FS_25.png",
+    "image": "img/International_LT_Series_FS_25.webp",
     "notes": "Ścieżka: vehicles/international/ltSeries/ltSeries.xml",
     "images": {
-      "FS 25": "img/International_LT_Series_FS_25.png"
+      "FS 25": "img/International_LT_Series_FS_25.webp"
     }
   },
   {
@@ -45148,10 +45148,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Salford_Independent_Series_1260_FS_25.png",
+    "image": "img/Salford_Independent_Series_1260_FS_25.webp",
     "notes": "Ścieżka: vehicles/salford/independent1260/independent1260.xml",
     "images": {
-      "FS 25": "img/Salford_Independent_Series_1260_FS_25.png"
+      "FS 25": "img/Salford_Independent_Series_1260_FS_25.webp"
     }
   },
   {
@@ -45172,10 +45172,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Salford_9620_Air_Boom_Applicator_FS_25.png",
+    "image": "img/Salford_9620_Air_Boom_Applicator_FS_25.webp",
     "notes": "Ścieżka: vehicles/salford/valmar9620/valmar9620.xml",
     "images": {
-      "FS 25": "img/Salford_9620_Air_Boom_Applicator_FS_25.png"
+      "FS 25": "img/Salford_9620_Air_Boom_Applicator_FS_25.webp"
     }
   },
   {
@@ -45196,10 +45196,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Trout_River_Live_Bottom_Rear_Lift_FS_25.png",
+    "image": "img/Trout_River_Live_Bottom_Rear_Lift_FS_25.webp",
     "notes": "Ścieżka: vehicles/troutRiverIndustries/liveBottomTrailer/liveBottomTrailer.xml",
     "images": {
-      "FS 25": "img/Trout_River_Live_Bottom_Rear_Lift_FS_25.png"
+      "FS 25": "img/Trout_River_Live_Bottom_Rear_Lift_FS_25.webp"
     }
   },
   {
@@ -45220,10 +45220,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Väderstad_PD_1000_FS_25.png",
+    "image": "img/Väderstad_PD_1000_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaderstad/aircartPD1000/aircartPD1000.xml",
     "images": {
-      "FS 25": "img/Väderstad_PD_1000_FS_25.png"
+      "FS 25": "img/Väderstad_PD_1000_FS_25.webp"
     }
   },
   {
@@ -45244,10 +45244,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Väderstad_Tempo_K_24_FS_25.png",
+    "image": "img/Väderstad_Tempo_K_24_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaderstad/tempoK24/tempoK24.xml",
     "images": {
-      "FS 25": "img/Väderstad_Tempo_K_24_FS_25.png"
+      "FS 25": "img/Väderstad_Tempo_K_24_FS_25.webp"
     }
   },
   {
@@ -45268,10 +45268,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Väderstad_Seed_Hawk_84_FS_25.png",
+    "image": "img/Väderstad_Seed_Hawk_84_FS_25.webp",
     "notes": "Ścieżka: vehicles/vaderstad/toolbarXL84/toolbarXL84.xml",
     "images": {
-      "FS 25": "img/Väderstad_Seed_Hawk_84_FS_25.png"
+      "FS 25": "img/Väderstad_Seed_Hawk_84_FS_25.webp"
     }
   },
   {
@@ -45292,10 +45292,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_1080_Big_Roy_FS_25.png",
+    "image": "img/Versatile_1080_Big_Roy_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/bigRoy1080/bigRoy1080.xml",
     "images": {
-      "FS 25": "img/Versatile_1080_Big_Roy_FS_25.png"
+      "FS 25": "img/Versatile_1080_Big_Roy_FS_25.webp"
     }
   },
   {
@@ -45316,10 +45316,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_DeltaTrack_FS_25.png",
+    "image": "img/Versatile_DeltaTrack_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/deltaTrack/deltaTrack.xml",
     "images": {
-      "FS 25": "img/Versatile_DeltaTrack_FS_25.png"
+      "FS 25": "img/Versatile_DeltaTrack_FS_25.webp"
     }
   },
   {
@@ -45340,10 +45340,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_MFWD_FS_25.png",
+    "image": "img/Versatile_MFWD_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/mfwd/mfwd.xml",
     "images": {
-      "FS 25": "img/Versatile_MFWD_FS_25.png"
+      "FS 25": "img/Versatile_MFWD_FS_25.webp"
     }
   },
   {
@@ -45364,10 +45364,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_Nemesis_FS_25.png",
+    "image": "img/Versatile_Nemesis_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/nemesis/nemesis.xml",
     "images": {
-      "FS 25": "img/Versatile_Nemesis_FS_25.png"
+      "FS 25": "img/Versatile_Nemesis_FS_25.webp"
     }
   },
   {
@@ -45388,10 +45388,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_1156_FS_25.png",
+    "image": "img/Versatile_1156_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/series1156/series1156.xml",
     "images": {
-      "FS 25": "img/Versatile_1156_FS_25.png"
+      "FS 25": "img/Versatile_1156_FS_25.webp"
     }
   },
   {
@@ -45412,10 +45412,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_976_FS_25.png",
+    "image": "img/Versatile_976_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/series900/series900.xml",
     "images": {
-      "FS 25": "img/Versatile_976_FS_25.png"
+      "FS 25": "img/Versatile_976_FS_25.webp"
     }
   },
   {
@@ -45439,10 +45439,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Plains & Prairies"
     ],
-    "image": "img/Versatile_V7_FS_25.png",
+    "image": "img/Versatile_V7_FS_25.webp",
     "notes": "Ścieżka: vehicles/versatile/v7/v7.xml",
     "images": {
-      "FS 25": "img/Versatile_V7_FS_25.png"
+      "FS 25": "img/Versatile_V7_FS_25.webp"
     }
   },
   {
@@ -45463,10 +45463,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Easydrill_P250_FS_25.png",
+    "image": "img/SKY_Agriculture_Easydrill_P250_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/easydrillW6020/easydrillW6020.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Easydrill_P250_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Easydrill_P250_FS_25.webp"
     }
   },
   {
@@ -45487,10 +45487,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Falcon_T240_FS_25.png",
+    "image": "img/SKY_Agriculture_Falcon_T240_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/falconT240/falconT240.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Falcon_T240_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Falcon_T240_FS_25.webp"
     }
   },
   {
@@ -45511,10 +45511,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HR_300_3M_FS_25.png",
+    "image": "img/SKY_Agriculture_HR_300_3M_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/hr3000_30/hr3000_30.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HR_300_3M_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HR_300_3M_FS_25.webp"
     }
   },
   {
@@ -45535,10 +45535,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HR_300_4M_FS_25.png",
+    "image": "img/SKY_Agriculture_HR_300_4M_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/hr4000_30/hr4000_30.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HR_300_4M_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HR_300_4M_FS_25.webp"
     }
   },
   {
@@ -45559,10 +45559,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HRW_600036_FS_25.png",
+    "image": "img/SKY_Agriculture_HRW_600036_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/hrw6000_36/hrw6000_36.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HRW_600036_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HRW_600036_FS_25.webp"
     }
   },
   {
@@ -45583,10 +45583,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HRW_600036__P100_FS_25.png",
+    "image": "img/SKY_Agriculture_HRW_600036__P100_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/hrw6000_36/hrw6000_36Bundle.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HRW_600036__P100_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HRW_600036__P100_FS_25.webp"
     }
   },
   {
@@ -45607,10 +45607,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_P100_FS_25.png",
+    "image": "img/SKY_Agriculture_P100_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/lsP120/lsP120.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_P100_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_P100_FS_25.webp"
     }
   },
   {
@@ -45631,10 +45631,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Methys_HDS_FS_25.png",
+    "image": "img/SKY_Agriculture_Methys_HDS_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/methysHDSTW12000/methysHDSTW12000.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Methys_HDS_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Methys_HDS_FS_25.webp"
     }
   },
   {
@@ -45655,10 +45655,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Progress_P100_FS_25.png",
+    "image": "img/SKY_Agriculture_Progress_P100_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/progressP100/progressP100.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Progress_P100_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Progress_P100_FS_25.webp"
     }
   },
   {
@@ -45679,10 +45679,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HR_300_4M__Progress_P100_FS_25.png",
+    "image": "img/SKY_Agriculture_HR_300_4M__Progress_P100_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/progressP100/progressP100Bundle.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HR_300_4M__Progress_P100_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HR_300_4M__Progress_P100_FS_25.webp"
     }
   },
   {
@@ -45703,10 +45703,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Progress_P50_FS_25.png",
+    "image": "img/SKY_Agriculture_Progress_P50_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/progressP50/progressP50.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Progress_P50_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Progress_P50_FS_25.webp"
     }
   },
   {
@@ -45727,10 +45727,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_HR_300_3M__Progress_P50_FS_25.png",
+    "image": "img/SKY_Agriculture_HR_300_3M__Progress_P50_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/progressP50/progressP50Bundle.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_HR_300_3M__Progress_P50_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_HR_300_3M__Progress_P50_FS_25.webp"
     }
   },
   {
@@ -45751,10 +45751,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Sonic_PPF_300-12_FS_25.png",
+    "image": "img/SKY_Agriculture_Sonic_PPF_300-12_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/sonic300_12/sonic300_12.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Sonic_PPF_300-12_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Sonic_PPF_300-12_FS_25.webp"
     }
   },
   {
@@ -45775,10 +45775,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_Progress_TF_FS_25.png",
+    "image": "img/SKY_Agriculture_Progress_TF_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/tf2200/tf2200.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_Progress_TF_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_Progress_TF_FS_25.webp"
     }
   },
   {
@@ -45799,10 +45799,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Sky Agriculture"
     ],
-    "image": "img/SKY_Agriculture_X50_Econov_FS_25.png",
+    "image": "img/SKY_Agriculture_X50_Econov_FS_25.webp",
     "notes": "Ścieżka: vehicles/skyAgriculture/x50Plus/x50Plus.xml",
     "images": {
-      "FS 25": "img/SKY_Agriculture_X50_Econov_FS_25.png"
+      "FS 25": "img/SKY_Agriculture_X50_Econov_FS_25.webp"
     }
   },
   {
@@ -45823,10 +45823,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Evers_Agro_Toric_48-672_FS_25.png",
+    "image": "img/Evers_Agro_Toric_48-672_FS_25.webp",
     "notes": "Ścieżka: vehicles/eversAgro/toric48/toric48.xml",
     "images": {
-      "FS 25": "img/Evers_Agro_Toric_48-672_FS_25.png"
+      "FS 25": "img/Evers_Agro_Toric_48-672_FS_25.webp"
     }
   },
   {
@@ -45847,10 +45847,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_DZ5_Agri_290_FS_25.png",
+    "image": "img/Vredo_DZ5_Agri_290_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/agri290/agri290.xml",
     "images": {
-      "FS 25": "img/Vredo_DZ5_Agri_290_FS_25.png"
+      "FS 25": "img/Vredo_DZ5_Agri_290_FS_25.webp"
     }
   },
   {
@@ -45871,10 +45871,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_DZ5_Agri_Air_290_FS_25.png",
+    "image": "img/Vredo_DZ5_Agri_Air_290_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/agriAir290/agriAir290.xml",
     "images": {
-      "FS 25": "img/Vredo_DZ5_Agri_Air_290_FS_25.png"
+      "FS 25": "img/Vredo_DZ5_Agri_Air_290_FS_25.webp"
     }
   },
   {
@@ -45895,10 +45895,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_DZ5_Agri_Twin_580_FS_25.png",
+    "image": "img/Vredo_DZ5_Agri_Twin_580_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/agriTwin580/agriTwin580.xml",
     "images": {
-      "FS 25": "img/Vredo_DZ5_Agri_Twin_580_FS_25.png"
+      "FS 25": "img/Vredo_DZ5_Agri_Twin_580_FS_25.webp"
     }
   },
   {
@@ -45919,10 +45919,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_Profi_12_FS_25.png",
+    "image": "img/Vredo_Profi_12_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/profi12/profi12.xml",
     "images": {
-      "FS 25": "img/Vredo_Profi_12_FS_25.png"
+      "FS 25": "img/Vredo_Profi_12_FS_25.webp"
     }
   },
   {
@@ -45943,10 +45943,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_Profi_9_FS_25.png",
+    "image": "img/Vredo_Profi_9_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/profi9/profi9.xml",
     "images": {
-      "FS 25": "img/Vredo_Profi_9_FS_25.png"
+      "FS 25": "img/Vredo_Profi_9_FS_25.webp"
     }
   },
   {
@@ -45967,10 +45967,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_Profi_Eco_60_FS_25.png",
+    "image": "img/Vredo_Profi_Eco_60_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/profiEco6/profiEco6.xml",
     "images": {
-      "FS 25": "img/Vredo_Profi_Eco_60_FS_25.png"
+      "FS 25": "img/Vredo_Profi_Eco_60_FS_25.webp"
     }
   },
   {
@@ -45991,10 +45991,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_Profi_Eco_75_FS_25.png",
+    "image": "img/Vredo_Profi_Eco_75_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/profiEco75/profiEco75.xml",
     "images": {
-      "FS 25": "img/Vredo_Profi_Eco_75_FS_25.png"
+      "FS 25": "img/Vredo_Profi_Eco_75_FS_25.webp"
     }
   },
   {
@@ -46015,10 +46015,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_Profi_XL_18_FS_25.png",
+    "image": "img/Vredo_Profi_XL_18_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/profiXL/profiXL.xml",
     "images": {
-      "FS 25": "img/Vredo_Profi_XL_18_FS_25.png"
+      "FS 25": "img/Vredo_Profi_XL_18_FS_25.webp"
     }
   },
   {
@@ -46039,10 +46039,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_VT4556_FS_25.png",
+    "image": "img/Vredo_VT4556_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/vt4556/vt4556.xml",
     "images": {
-      "FS 25": "img/Vredo_VT4556_FS_25.png"
+      "FS 25": "img/Vredo_VT4556_FS_25.webp"
     }
   },
   {
@@ -46063,10 +46063,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_VT5536_FS_25.png",
+    "image": "img/Vredo_VT5536_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/vt5536/vt5536.xml",
     "images": {
-      "FS 25": "img/Vredo_VT5536_FS_25.png"
+      "FS 25": "img/Vredo_VT5536_FS_25.webp"
     }
   },
   {
@@ -46087,10 +46087,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Vredo"
     ],
-    "image": "img/Vredo_VT7138_FS_25.png",
+    "image": "img/Vredo_VT7138_FS_25.webp",
     "notes": "Ścieżka: vehicles/vredo/vt7138/vt7138.xml",
     "images": {
-      "FS 25": "img/Vredo_VT7138_FS_25.png"
+      "FS 25": "img/Vredo_VT7138_FS_25.webp"
     }
   },
   {
@@ -46111,10 +46111,10 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Massey_Ferguson_DynaFlex_9255_40FT_FS_25.png",
+    "image": "img/Massey_Ferguson_DynaFlex_9255_40FT_FS_25.webp",
     "notes": "ZIP: FS25_agcoIdealPack.zip -> vehicles/masseyFerguson/dynaFlex9255/dynaFlex9255.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_DynaFlex_9255_40FT_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_DynaFlex_9255_40FT_FS_25.webp"
     }
   },
   {
@@ -46135,10 +46135,10 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Massey_Ferguson_IDEAL_FS_25.png",
+    "image": "img/Massey_Ferguson_IDEAL_FS_25.webp",
     "notes": "ZIP: FS25_agcoIdealPack.zip -> vehicles/masseyFerguson/ideal/ideal.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_IDEAL_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_IDEAL_FS_25.webp"
     }
   },
   {
@@ -46159,10 +46159,10 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Massey_Ferguson_IDEAL_ParaLevel_FS_25.png",
+    "image": "img/Massey_Ferguson_IDEAL_ParaLevel_FS_25.webp",
     "notes": "ZIP: FS25_agcoIdealPack.zip -> vehicles/masseyFerguson/ideal/idealPL.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_IDEAL_ParaLevel_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_IDEAL_ParaLevel_FS_25.webp"
     }
   },
   {
@@ -46183,10 +46183,10 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO IDEAL Pack"
     ],
-    "image": "img/Massey_Ferguson_PowerFlow_40FT_FS_25.png",
+    "image": "img/Massey_Ferguson_PowerFlow_40FT_FS_25.webp",
     "notes": "ZIP: FS25_agcoIdealPack.zip -> vehicles/masseyFerguson/powerFlow/powerFlow.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_PowerFlow_40FT_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_PowerFlow_40FT_FS_25.webp"
     }
   },
   {
@@ -46207,10 +46207,10 @@ const machines = [
     "dlcTags": [
       "FS 25: AGCO Allis Series 9700"
     ],
-    "image": "img/Agco_AGCO_ALLIS_FS_25.png",
+    "image": "img/Agco_AGCO_ALLIS_FS_25.webp",
     "notes": "ZIP: FS25_agcoSeries9700.zip -> series9700.xml",
     "images": {
-      "FS 25": "img/Agco_AGCO_ALLIS_FS_25.png"
+      "FS 25": "img/Agco_AGCO_ALLIS_FS_25.webp"
     }
   },
   {
@@ -46233,11 +46233,11 @@ const machines = [
       "FS 22: Kubota",
       "FS 25: Kubota M7"
     ],
-    "image": "img/Kubota_M7_SERIES_FS_25.png",
+    "image": "img/Kubota_M7_SERIES_FS_25.webp",
     "notes": "ZIP: FS25_kubotaSeriesM7.zip -> seriesM7.xml",
     "images": {
-      "FS 22": "img/Kubota_M7_SERIES_FS_22.png",
-      "FS 25": "img/Kubota_M7_SERIES_FS_25.png"
+      "FS 22": "img/Kubota_M7_SERIES_FS_22.webp",
+      "FS 25": "img/Kubota_M7_SERIES_FS_25.webp"
     }
   },
   {
@@ -46258,10 +46258,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Kverneland Qualidisc Pro 6001T"
     ],
-    "image": "img/Kverneland_Qualidisc_Pro_6001T_FS_25.png",
+    "image": "img/Kverneland_Qualidisc_Pro_6001T_FS_25.webp",
     "notes": "ZIP: FS25_kvernelandQualidiscPro.zip -> qualidiscPro.xml",
     "images": {
-      "FS 25": "img/Kverneland_Qualidisc_Pro_6001T_FS_25.png"
+      "FS 25": "img/Kverneland_Qualidisc_Pro_6001T_FS_25.webp"
     }
   },
   {
@@ -46282,10 +46282,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Lindner Geotrac 134 EP"
     ],
-    "image": "img/Lindner_Geotrac_134_ep_FS_25.png",
+    "image": "img/Lindner_Geotrac_134_ep_FS_25.webp",
     "notes": "ZIP: FS25_lindnerGeotrac134EP.zip -> geotrac134EP.xml",
     "images": {
-      "FS 25": "img/Lindner_Geotrac_134_ep_FS_25.png"
+      "FS 25": "img/Lindner_Geotrac_134_ep_FS_25.webp"
     }
   },
   {
@@ -46309,7 +46309,7 @@ const machines = [
       "FS 22: OXBO Pack",
       "FS 25: OXBO 6030"
     ],
-    "image": "img/Oxbo_6030_FS_25.png",
+    "image": "img/Oxbo_6030_FS_25.webp",
     "notes": "ZIP: FS25_oxboSeries6030.zip -> series6030.xml",
     "mass": 10320,
     "fillTypes": [
@@ -46317,8 +46317,8 @@ const machines = [
       "sprayer"
     ],
     "images": {
-      "FS 22": "img/Oxbo_6030_FS_22.png",
-      "FS 25": "img/Oxbo_6030_FS_25.png"
+      "FS 22": "img/Oxbo_6030_FS_22.webp",
+      "FS 25": "img/Oxbo_6030_FS_25.webp"
     }
   },
   {
@@ -46339,10 +46339,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Poettinger Impress 3190 VC PRO"
     ],
-    "image": "img/Pöttinger_IMPRESS_3190VC_PRO_FS_25.png",
+    "image": "img/Pöttinger_IMPRESS_3190VC_PRO_FS_25.webp",
     "notes": "ZIP: FS25_poettingerImpress3190VCPro.zip -> impress3190VCPro.xml",
     "images": {
-      "FS 25": "img/Pöttinger_IMPRESS_3190VC_PRO_FS_25.png"
+      "FS 25": "img/Pöttinger_IMPRESS_3190VC_PRO_FS_25.webp"
     }
   },
   {
@@ -46363,10 +46363,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Precision Farming"
     ],
-    "image": "img/Hawe_WPS_24_TT_FS_25.png",
+    "image": "img/Hawe_WPS_24_TT_FS_25.webp",
     "notes": "ZIP: FS25_precisionFarming.zip -> vehicles/hawe/wps24TT/wps24TT.xml",
     "images": {
-      "FS 25": "img/Hawe_WPS_24_TT_FS_25.png"
+      "FS 25": "img/Hawe_WPS_24_TT_FS_25.webp"
     }
   },
   {
@@ -46387,10 +46387,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Precision Farming"
     ],
-    "image": "img/John_Deere_R975i_PowrSpray_FS_25.png",
+    "image": "img/John_Deere_R975i_PowrSpray_FS_25.webp",
     "notes": "ZIP: FS25_precisionFarming.zip -> vehicles/johnDeere/r975i/r975i.xml",
     "images": {
-      "FS 25": "img/John_Deere_R975i_PowrSpray_FS_25.png"
+      "FS 25": "img/John_Deere_R975i_PowrSpray_FS_25.webp"
     }
   },
   {
@@ -46414,10 +46414,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Precision Farming"
     ],
-    "image": "img/Wienhoff_WPS_TA_25_Profi_Line_FS_25.png",
+    "image": "img/Wienhoff_WPS_TA_25_Profi_Line_FS_25.webp",
     "notes": "ZIP: FS25_precisionFarming.zip -> vehicles/wienhoff/ta25ProfiLine/ta25ProfiLine.xml",
     "images": {
-      "FS 25": "img/Wienhoff_WPS_TA_25_Profi_Line_FS_25.png"
+      "FS 25": "img/Wienhoff_WPS_TA_25_Profi_Line_FS_25.webp"
     }
   },
   {
@@ -46440,11 +46440,11 @@ const machines = [
       "FS 22: Hay & Forage",
       "FS 25: Reiter RESPIRO R9 profi"
     ],
-    "image": "img/Reiter_RESPIRO_R9_profi_FS_25.png",
+    "image": "img/Reiter_RESPIRO_R9_profi_FS_25.webp",
     "notes": "ZIP: FS25_reiterR9Profi.zip -> r9Profi.xml",
     "images": {
-      "FS 22": "img/Reiter_RESPIRO_R9_profi_FS_22.png",
-      "FS 25": "img/Reiter_RESPIRO_R9_profi_FS_25.png"
+      "FS 22": "img/Reiter_RESPIRO_R9_profi_FS_22.webp",
+      "FS 25": "img/Reiter_RESPIRO_R9_profi_FS_25.webp"
     }
   },
   {
@@ -46467,7 +46467,7 @@ const machines = [
       "FS 22: Vermeer",
       "FS 25: Vermeer BPX 9010"
     ],
-    "image": "img/Vermeer_BPX9010_FS_25.png",
+    "image": "img/Vermeer_BPX9010_FS_25.webp",
     "notes": "ZIP: FS25_vermeerBPX9010.zip -> bpx9010.xml",
     "mass": 2298,
     "fillTypes": [
@@ -46480,8 +46480,8 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Vermeer_BPX9010_FS_22.png",
-      "FS 25": "img/Vermeer_BPX9010_FS_25.png"
+      "FS 22": "img/Vermeer_BPX9010_FS_22.webp",
+      "FS 25": "img/Vermeer_BPX9010_FS_25.webp"
     }
   },
   {
@@ -46502,10 +46502,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Volvo L90 Pack"
     ],
-    "image": "img/Volvo_L90H_FS_25.png",
+    "image": "img/Volvo_L90H_FS_25.webp",
     "notes": "ZIP: FS25_volvoL90.zip -> vehicles/volvo/l90/l90.xml",
     "images": {
-      "FS 25": "img/Volvo_L90H_FS_25.png"
+      "FS 25": "img/Volvo_L90H_FS_25.webp"
     }
   },
   {
@@ -46526,10 +46526,10 @@ const machines = [
     "dlcTags": [
       "FS 25: Volvo L90 Pack"
     ],
-    "image": "img/Volvo_L90_Electric_FS_25.png",
+    "image": "img/Volvo_L90_Electric_FS_25.webp",
     "notes": "ZIP: FS25_volvoL90.zip -> vehicles/volvo/l90Electric/l90Electric.xml",
     "images": {
-      "FS 25": "img/Volvo_L90_Electric_FS_25.png"
+      "FS 25": "img/Volvo_L90_Electric_FS_25.webp"
     }
   },
   {
@@ -46550,10 +46550,10 @@ const machines = [
     "dlcTags": [
       "FS 22: AGI"
     ],
-    "image": "img/AGI_Batco_BCX³_1549_FS_22.png",
+    "image": "img/AGI_Batco_BCX³_1549_FS_22.webp",
     "notes": "Ścieżka: vehicles/agiBatco/bcx3/bcx3.xml",
     "images": {
-      "FS 22": "img/AGI_Batco_BCX³_1549_FS_22.png"
+      "FS 22": "img/AGI_Batco_BCX³_1549_FS_22.webp"
     }
   },
   {
@@ -46574,10 +46574,10 @@ const machines = [
     "dlcTags": [
       "FS 22: AGI"
     ],
-    "image": "img/AGI_Westfield_MKX_13-94_FS_22.png",
+    "image": "img/AGI_Westfield_MKX_13-94_FS_22.webp",
     "notes": "Ścieżka: vehicles/agiWestfield/mkx13/mkx13.xml",
     "images": {
-      "FS 22": "img/AGI_Westfield_MKX_13-94_FS_22.png"
+      "FS 22": "img/AGI_Westfield_MKX_13-94_FS_22.webp"
     }
   },
   {
@@ -46598,10 +46598,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Brielmaier_Brielmaier_29_EFI_FS_22.png",
+    "image": "img/Brielmaier_Brielmaier_29_EFI_FS_22.webp",
     "notes": "Ścieżka: vehicles/brielmaier/motorMower29EFI/motorMower29EFI.xml",
     "images": {
-      "FS 22": "img/Brielmaier_Brielmaier_29_EFI_FS_22.png"
+      "FS 22": "img/Brielmaier_Brielmaier_29_EFI_FS_22.webp"
     }
   },
   {
@@ -46622,10 +46622,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Krone_EasyCut_F_320_Highland_FS_22.png",
+    "image": "img/Krone_EasyCut_F_320_Highland_FS_22.webp",
     "notes": "Ścieżka: vehicles/krone/easyCutF320Highland/easyCutF320Highland.xml",
     "images": {
-      "FS 22": "img/Krone_EasyCut_F_320_Highland_FS_22.png"
+      "FS 22": "img/Krone_EasyCut_F_320_Highland_FS_22.webp"
     }
   },
   {
@@ -46646,10 +46646,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reform_METRAC_H75_FS_22.png",
+    "image": "img/Reform_METRAC_H75_FS_22.webp",
     "notes": "Ścieżka: vehicles/reform/metracH75/metracH75.xml",
     "images": {
-      "FS 22": "img/Reform_METRAC_H75_FS_22.png"
+      "FS 22": "img/Reform_METRAC_H75_FS_22.webp"
     }
   },
   {
@@ -46670,10 +46670,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reform_Mounty_110V_FS_22.png",
+    "image": "img/Reform_Mounty_110V_FS_22.webp",
     "notes": "Ścieżka: vehicles/reform/mounty110V/mounty110V.xml",
     "images": {
-      "FS 22": "img/Reform_Mounty_110V_FS_22.png"
+      "FS 22": "img/Reform_Mounty_110V_FS_22.webp"
     }
   },
   {
@@ -46694,10 +46694,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reform_Muli_T8X_FS_22.png",
+    "image": "img/Reform_Muli_T8X_FS_22.webp",
     "notes": "Ścieżka: vehicles/reform/muliT8X/muliT8X.xml",
     "images": {
-      "FS 22": "img/Reform_Muli_T8X_FS_22.png"
+      "FS 22": "img/Reform_Muli_T8X_FS_22.webp"
     }
   },
   {
@@ -46718,10 +46718,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reform_PrimAlpin_FS_22.png",
+    "image": "img/Reform_PrimAlpin_FS_22.webp",
     "notes": "Ścieżka: vehicles/reform/primAlpin/primAlpin.xml",
     "images": {
-      "FS 22": "img/Reform_PrimAlpin_FS_22.png"
+      "FS 22": "img/Reform_PrimAlpin_FS_22.webp"
     }
   },
   {
@@ -46742,10 +46742,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reform_tipperUnit_FS_22.png",
+    "image": "img/Reform_tipperUnit_FS_22.webp",
     "notes": "Ścieżka: vehicles/reform/tipperUnit/tipperUnit.xml",
     "images": {
-      "FS 22": "img/Reform_tipperUnit_FS_22.png"
+      "FS 22": "img/Reform_tipperUnit_FS_22.webp"
     }
   },
   {
@@ -46766,10 +46766,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Reiter_RESPIRO_R3_compact_FS_22.png",
+    "image": "img/Reiter_RESPIRO_R3_compact_FS_22.webp",
     "notes": "Ścieżka: vehicles/reiter/r3Compact700/r3Compact700.xml",
     "images": {
-      "FS 22": "img/Reiter_RESPIRO_R3_compact_FS_22.png"
+      "FS 22": "img/Reiter_RESPIRO_R3_compact_FS_22.webp"
     }
   },
   {
@@ -46790,10 +46790,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Sepp_Knüsel_Tornado_306_FS_22.png",
+    "image": "img/Sepp_Knüsel_Tornado_306_FS_22.webp",
     "notes": "Ścieżka: vehicles/seppKnusel/tornado/tornado.xml",
     "images": {
-      "FS 22": "img/Sepp_Knüsel_Tornado_306_FS_22.png"
+      "FS 22": "img/Sepp_Knüsel_Tornado_306_FS_22.webp"
     }
   },
   {
@@ -46814,10 +46814,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Hay & Forage"
     ],
-    "image": "img/Sepp_Knüsel_Tornado_306_Plus_FS_22.png",
+    "image": "img/Sepp_Knüsel_Tornado_306_Plus_FS_22.webp",
     "notes": "Ścieżka: vehicles/seppKnusel/tornadoPlus/tornadoPlus.xml",
     "images": {
-      "FS 22": "img/Sepp_Knüsel_Tornado_306_Plus_FS_22.png"
+      "FS 22": "img/Sepp_Knüsel_Tornado_306_Plus_FS_22.webp"
     }
   },
   {
@@ -46841,10 +46841,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_LA_2255_FS_22.png",
+    "image": "img/Kubota_LA_2255_FS_22.webp",
     "notes": "Ścieżka: vehicles/kubota/la2255/la2255.xml",
     "images": {
-      "FS 22": "img/Kubota_LA_2255_FS_22.png"
+      "FS 22": "img/Kubota_LA_2255_FS_22.webp"
     }
   },
   {
@@ -46865,10 +46865,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_M5_SERIES_FS_22.png",
+    "image": "img/Kubota_M5_SERIES_FS_22.webp",
     "notes": "Ścieżka: vehicles/kubota/seriesM5/seriesM5.xml",
     "images": {
-      "FS 22": "img/Kubota_M5_SERIES_FS_22.png"
+      "FS 22": "img/Kubota_M5_SERIES_FS_22.webp"
     }
   },
   {
@@ -46889,10 +46889,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_M6_SERIES_FS_22.png",
+    "image": "img/Kubota_M6_SERIES_FS_22.webp",
     "notes": "Ścieżka: vehicles/kubota/seriesM6/seriesM6.xml",
     "images": {
-      "FS 22": "img/Kubota_M6_SERIES_FS_22.png"
+      "FS 22": "img/Kubota_M6_SERIES_FS_22.webp"
     }
   },
   {
@@ -46913,10 +46913,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_M8_SERIES_FS_22.png",
+    "image": "img/Kubota_M8_SERIES_FS_22.webp",
     "notes": "Ścieżka: vehicles/kubota/seriesM8/seriesM8.xml",
     "images": {
-      "FS 22": "img/Kubota_M8_SERIES_FS_22.png"
+      "FS 22": "img/Kubota_M8_SERIES_FS_22.webp"
     }
   },
   {
@@ -46937,10 +46937,10 @@ const machines = [
     "dlcTags": [
       "FS 22: Kubota"
     ],
-    "image": "img/Kubota_SSV_75_FS_22.png",
+    "image": "img/Kubota_SSV_75_FS_22.webp",
     "notes": "Ścieżka: vehicles/kubota/ssv75/ssv75.xml",
     "images": {
-      "FS 22": "img/Kubota_SSV_75_FS_22.png"
+      "FS 22": "img/Kubota_SSV_75_FS_22.webp"
     }
   },
   {
@@ -46962,7 +46962,7 @@ const machines = [
       "FS 22: OXBO",
       "FS 22: OXBO Pack"
     ],
-    "image": "img/Oxbo_AT4103_FS_22.png",
+    "image": "img/Oxbo_AT4103_FS_22.webp",
     "notes": "Ścieżka: vehicles/oxbo/at4103/at4103.xml",
     "mass": 15940,
     "fillTypes": [
@@ -46974,7 +46974,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Oxbo_AT4103_FS_22.png"
+      "FS 22": "img/Oxbo_AT4103_FS_22.webp"
     }
   },
   {
@@ -46995,7 +46995,7 @@ const machines = [
     "dlcTags": [
       "FS 22: Vermeer"
     ],
-    "image": "img/Vermeer_605N_FS_22.png",
+    "image": "img/Vermeer_605N_FS_22.webp",
     "notes": "Ścieżka: vehicles/vermeer/baler605N/baler605N.xml",
     "mass": 3810,
     "fillTypes": [
@@ -47005,7 +47005,7 @@ const machines = [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Vermeer_605N_FS_22.png"
+      "FS 22": "img/Vermeer_605N_FS_22.webp"
     }
   },
   {
@@ -47026,14 +47026,14 @@ const machines = [
     "dlcTags": [
       "FS 22: Vermeer"
     ],
-    "image": "img/Vermeer_R2800_FS_22.png",
+    "image": "img/Vermeer_R2800_FS_22.webp",
     "notes": "Ścieżka: vehicles/vermeer/r2800/r2800.xml",
     "mass": 1730,
     "attacherTypes": [
       "trailerLow"
     ],
     "images": {
-      "FS 22": "img/Vermeer_R2800_FS_22.png"
+      "FS 22": "img/Vermeer_R2800_FS_22.webp"
     }
   },
   {
@@ -47057,10 +47057,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Claas_CORIO_1275_C_l10n_storeItem_headerTrailer_FS_22.png",
+    "image": "img/Claas_CORIO_1275_C_l10n_storeItem_headerTrailer_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/claas/corio1275CTrailer/corio1275CTrailer.xml",
     "images": {
-      "FS 22": "img/Claas_CORIO_1275_C_l10n_storeItem_headerTrailer_FS_22.png"
+      "FS 22": "img/Claas_CORIO_1275_C_l10n_storeItem_headerTrailer_FS_22.webp"
     }
   },
   {
@@ -47084,10 +47084,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Claas_DIRECT_DISC_500_l10n_storeItem_headerTrailer_FS_22.png",
+    "image": "img/Claas_DIRECT_DISC_500_l10n_storeItem_headerTrailer_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/claas/directDisc500Trailer/directDisc500Trailer.xml",
     "images": {
-      "FS 22": "img/Claas_DIRECT_DISC_500_l10n_storeItem_headerTrailer_FS_22.png"
+      "FS 22": "img/Claas_DIRECT_DISC_500_l10n_storeItem_headerTrailer_FS_22.webp"
     }
   },
   {
@@ -47113,10 +47113,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_header_FS_22.png",
+    "image": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_header_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/header4090/header4090.xml",
     "images": {
-      "FS 22": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_header_FS_22.png"
+      "FS 22": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_header_FS_22.webp"
     }
   },
   {
@@ -47140,10 +47140,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_headerTrailer_FS_22.png",
+    "image": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_headerTrailer_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/deutzFahr/header4090Trailer/header4090Trailer.xml",
     "images": {
-      "FS 22": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_headerTrailer_FS_22.png"
+      "FS 22": "img/Deutz-Fahr_Topliner_4090_l10n_storeItem_headerTrailer_FS_22.webp"
     }
   },
   {
@@ -47167,10 +47167,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Krone_XDisc_620_l10n_storeItem_headerTrailer_FS_22.png",
+    "image": "img/Krone_XDisc_620_l10n_storeItem_headerTrailer_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/krone/xDisc620Trailer/xDisc620Trailer.xml",
     "images": {
-      "FS 22": "img/Krone_XDisc_620_l10n_storeItem_headerTrailer_FS_22.png"
+      "FS 22": "img/Krone_XDisc_620_l10n_storeItem_headerTrailer_FS_22.webp"
     }
   },
   {
@@ -47194,10 +47194,10 @@ const machines = [
       "FS 22"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_RR-XL_9x45_l10n_storeItem_headerTrailer_FS_22.png",
+    "image": "img/Ropa_RR-XL_9x45_l10n_storeItem_headerTrailer_FS_22.webp",
     "notes": "Ścieżka: data/vehicles/ropa/rrXLTrailer/rrXLTrailer.xml",
     "images": {
-      "FS 22": "img/Ropa_RR-XL_9x45_l10n_storeItem_headerTrailer_FS_22.png"
+      "FS 22": "img/Ropa_RR-XL_9x45_l10n_storeItem_headerTrailer_FS_22.webp"
     }
   },
   {
@@ -47216,10 +47216,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Claas_DIRECT_DISC_500_s_FS_25.png",
+    "image": "img/Claas_DIRECT_DISC_500_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/claas/directDisc500Trailer/directDisc500Trailer.xml",
     "images": {
-      "FS 25": "img/Claas_DIRECT_DISC_500_s_FS_25.png"
+      "FS 25": "img/Claas_DIRECT_DISC_500_s_FS_25.webp"
     }
   },
   {
@@ -47241,10 +47241,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/JM_Manufacturing_LC_390_FS_25.png",
+    "image": "img/JM_Manufacturing_LC_390_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/jmManufacturing/lc390/lc390.xml",
     "images": {
-      "FS 25": "img/JM_Manufacturing_LC_390_FS_25.png"
+      "FS 25": "img/JM_Manufacturing_LC_390_FS_25.webp"
     }
   },
   {
@@ -47263,10 +47263,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kärcher_HDS_9-18-4_M_FS_25.png",
+    "image": "img/Kärcher_HDS_9-18-4_M_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kaercher/hds9184M/hds9184M.xml",
     "images": {
-      "FS 25": "img/Kärcher_HDS_9-18-4_M_FS_25.png"
+      "FS 25": "img/Kärcher_HDS_9-18-4_M_FS_25.webp"
     }
   },
   {
@@ -47285,10 +47285,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Krone_XDisc_620_s_FS_25.png",
+    "image": "img/Krone_XDisc_620_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/krone/xDisc620Trailer/xDisc620Trailer.xml",
     "images": {
-      "FS 25": "img/Krone_XDisc_620_s_FS_25.png"
+      "FS 25": "img/Krone_XDisc_620_s_FS_25.webp"
     }
   },
   {
@@ -47307,10 +47307,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Kverneland_Miniair_Nova_s_FS_25.png",
+    "image": "img/Kverneland_Miniair_Nova_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/kverneland/miniairNova3m/miniairNova3m.xml",
     "images": {
-      "FS 25": "img/Kverneland_Miniair_Nova_s_FS_25.png"
+      "FS 25": "img/Kverneland_Miniair_Nova_s_FS_25.webp"
     }
   },
   {
@@ -47329,10 +47329,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Massey_Ferguson_MF_8570_s_FS_25.png",
+    "image": "img/Massey_Ferguson_MF_8570_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/masseyFerguson/mf8570Header/mf8570Header.xml",
     "images": {
-      "FS 25": "img/Massey_Ferguson_MF_8570_s_FS_25.png"
+      "FS 25": "img/Massey_Ferguson_MF_8570_s_FS_25.webp"
     }
   },
   {
@@ -47351,10 +47351,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Ropa_RR-XL_9x45_s_FS_25.png",
+    "image": "img/Ropa_RR-XL_9x45_s_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/ropa/rrXLTrailer/rrXLTrailer.xml",
     "images": {
-      "FS 25": "img/Ropa_RR-XL_9x45_s_FS_25.png"
+      "FS 25": "img/Ropa_RR-XL_9x45_s_FS_25.webp"
     }
   },
   {
@@ -47373,10 +47373,10 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Schwarzmüller_s_4A_FS_25.png",
+    "image": "img/Schwarzmüller_s_4A_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/schwarzmueller/lowloader4A/lowloader4A.xml",
     "images": {
-      "FS 25": "img/Schwarzmüller_s_4A_FS_25.png"
+      "FS 25": "img/Schwarzmüller_s_4A_FS_25.webp"
     }
   },
   {
@@ -47395,262 +47395,262 @@ const machines = [
       "FS 25"
     ],
     "dlcTags": [],
-    "image": "img/Summers_Mfg_Super_Coulter_Samurai_FS_25.png",
+    "image": "img/Summers_Mfg_Super_Coulter_Samurai_FS_25.webp",
     "notes": "Ścieżka: data/vehicles/summersMfg/samurai/samurai.xml",
     "images": {
-      "FS 25": "img/Summers_Mfg_Super_Coulter_Samurai_FS_25.png"
+      "FS 25": "img/Summers_Mfg_Super_Coulter_Samurai_FS_25.webp"
     }
   }
 ];
 const brandLogos = {
-  "Amazone": "img/brands/brand_amazone.png",
-  "Arcusin": "img/brands/brand_arcusin.png",
-  "Beehive": "img/brands/brand_beehive.png",
-  "Bergmann": "img/brands/brand_bergmann.png",
-  "Brantner": "img/brands/brand_brantner.png",
-  "Bührer": "img/brands/brand_buhrer.png",
-  "Capello": "img/brands/brand_capello.png",
-  "Case IH": "img/brands/brand_caseih.png",
-  "Damcon": "img/brands/brand_damcon.png",
-  "Deutz-Fahr": "img/brands/brand_deutzfahr.png",
-  "FSI": "img/brands/brand_fsi.png",
-  "Fliegl": "img/brands/brand_fliegl.png",
-  "Kotte": "img/brands/brand_kotte.png",
-  "Greenhouses": "img/brands/brand_greenhouses.png",
-  "Grimme": "img/brands/brand_grimme.png",
-  "Horsch": "img/brands/brand_horsch.png",
-  "Husqvarna": "img/brands/brand_husqvarna.png",
-  "Hürlimann": "img/brands/brand_hurlimann.png",
-  "Jenz": "img/brands/brand_jenz.png",
-  "Jonsered": "img/brands/brand_jonsered.png",
-  "Krampe": "img/brands/brand_krampe.png",
-  "Krone": "img/brands/brand_krone.png",
-  "Kröger": "img/brands/brand_kroger.png",
-  "Kuhn": "img/brands/brand_kuhn.png",
-  "Kärcher": "img/brands/brand_karcher.png",
-  "Köckerling": "img/brands/brand_kockerling.png",
-  "Lamborghini": "img/brands/brand_lamborghini.png",
-  "Lemken": "img/brands/brand_lemken.png",
-  "Liebherr": "img/brands/brand_liebherr.png",
-  "Lindner": "img/brands/brand_lindner.png",
-  "Lizard": "img/brands/brand_lizard.png",
-  "MAN": "img/brands/brand_man.png",
-  "Marshall": "img/brands/brand_marshall.png",
-  "Mc Culloch": "img/brands/brand_mcculloch.png",
-  "New Holland": "img/brands/brand_newholland.png",
-  "Ponsse": "img/brands/brand_ponsse.png",
-  "Pöttinger": "img/brands/brand_pottinger.png",
-  "SAME": "img/brands/brand_same.png",
-  "Sampo Rosenlew": "img/brands/brand_samporosenlew.png",
-  "Solar Collector": "img/brands/brand_solarcollector.png",
-  "Stepa": "img/brands/brand_stepa.png",
-  "Steyr": "img/brands/brand_steyr.png",
-  "Stoll": "img/brands/brand_stoll.png",
-  "Strautmann": "img/brands/brand_strautmann.png",
-  "Suer": "img/brands/brand_suer.png",
-  "Thüringer Agrar": "img/brands/brand_thuringeragrar.png",
-  "Ursus": "img/brands/brand_ursus.png",
-  "Vogel & Noot": "img/brands/brand_vogelnoot.png",
-  "Väderstad": "img/brands/brand_vaderstad.png",
-  "Wind Turbine": "img/brands/brand_windturbine.png",
-  "Zunhammer": "img/brands/brand_zunhammer.png",
-  "Farmtech": "img/brands/brand_farmtech.png",
-  "Kverneland": "img/brands/brand_kverneland.png",
-  "Rostselmash": "img/brands/brand_rostselmash.png",
-  "Tatra": "img/brands/brand_tatra.png",
-  "Zetor": "img/brands/brand_zetor.png",
-  "Holmer": "img/brands/brand_holmer.png",
-  "IT Runner": "img/brands/brand_itrunner.png",
-  "JCB": "img/brands/brand_jcb.png",
-  "Kemper": "img/brands/brand_kemper.png",
-  "Agco": "img/brands/brand_agco.png",
-  "Bredal": "img/brands/brand_bredal.png",
-  "Caruelle Nicolas": "img/brands/brand_caruellenicolas.png",
-  "Challenger": "img/brands/brand_challenger.png",
-  "DFM": "img/brands/brand_dfm.png",
-  "Fendt": "img/brands/brand_fendt.png",
-  "Goldhofer": "img/brands/brand_goldhofer.png",
-  "Great Plains": "img/brands/brand_greatplains.png",
-  "Heizomat": "img/brands/brand_heizomat.png",
-  "Holaras": "img/brands/brand_holaras.png",
-  "Joskin": "img/brands/brand_joskin.png",
-  "Kramer": "img/brands/brand_kramer.png",
-  "Lely": "img/brands/brand_lely.png",
-  "Magsi": "img/brands/brand_magsi.png",
-  "Manitou": "img/brands/brand_manitou.png",
-  "Massey Ferguson": "img/brands/brand_masseyferguson.png",
-  "Metaltech": "img/brands/brand_metaltech.png",
-  "Michieletto": "img/brands/brand_michieletto.png",
-  "Salford": "img/brands/brand_salford.png",
-  "Siloking": "img/brands/brand_siloking.png",
-  "Stark Industries": "img/brands/brand_starkindustries.png",
-  "Thunder Creek": "img/brands/brand_thundercreek.png",
-  "Valtra": "img/brands/brand_valtra.png",
-  "Veenhuis": "img/brands/brand_veenhuis.png",
-  "Vicon": "img/brands/brand_vicon.png",
-  "Agrisem": "img/brands/brand_agrisem.png",
-  "Bednar": "img/brands/brand_bednar.png",
-  "Big Bud": "img/brands/brand_bigbud.png",
-  "Brent": "img/brands/brand_brent.png",
-  "Brochard": "img/brands/brand_brochard.png",
-  "Flexi-Coil": "img/brands/brand_flexicoil.png",
-  "Grégoire-Besson": "img/brands/brand_gregoirebesson.png",
-  "Hatzenbichler": "img/brands/brand_hatzenbichler.png",
-  "Seed Hawk": "img/brands/brand_seedhawk.png",
-  "FMŻ": "img/brands/brand_fmz.png",
-  "Gessner": "img/brands/brand_gessner.png",
-  "Randon": "img/brands/brand_randon.png",
-  "Stara": "img/brands/brand_stara.png",
-  "TT": "img/brands/brand_tt.png",
-  "Ropa": "img/brands/brand_ropa.png",
-  "Agro-Masz": "img/brands/brand_agromasz.png",
-  "Annaburger": "img/brands/brand_annaburger.png",
-  "Armatrac": "img/brands/brand_armatrac.png",
-  "Elmer's Mfg": "img/brands/brand_elmersmfg.png",
-  "Fiat": "img/brands/brand_fiat.png",
-  "Fortschritt": "img/brands/brand_fortschritt.png",
-  "Hardi": "img/brands/brand_hardi.png",
-  "John Deere": "img/brands/brand_johndeere.png",
-  "Kinze": "img/brands/brand_kinze.png",
-  "Komatsu": "img/brands/brand_komatsu.png",
-  "Lodeking": "img/brands/brand_lodeking.png",
-  "Paladin": "img/brands/brand_paladin.png",
-  "Rabe": "img/brands/brand_rabe.png",
-  "Rau": "img/brands/brand_rau.png",
-  "Samson Agro": "img/brands/brand_samsonagro.png",
-  "Schuitemaker": "img/brands/brand_schuitemaker.png",
-  "Treffler": "img/brands/brand_treffler.png",
-  "Unverferth": "img/brands/brand_unverferth.png",
-  "Warzee": "img/brands/brand_warzee.png",
-  "Wilson": "img/brands/brand_wilson.png",
-  "Ziegler": "img/brands/brand_ziegler.png",
-  "Briri": "img/brands/brand_briri.png",
-  "Claas": "img/brands/brand_claas.png",
-  "Fortuna": "img/brands/brand_fortuna.png",
-  "Hauer": "img/brands/brand_hauer.png",
-  "ISARIA": "img/brands/brand_isaria.png",
-  "Schlüter": "img/brands/brand_schluter.png",
-  "Aebi": "img/brands/brand_aebi.png",
-  "Agrar": "img/brands/brand_agrar.png",
-  "Lüönd": "img/brands/brand_luond.png",
-  "Rigitrac": "img/brands/brand_rigitrac.png",
-  "SIP": "img/brands/brand_sip.png",
-  "Sepp Knüsel": "img/brands/brand_seppknusel.png",
-  "Stöckl": "img/brands/brand_stockl.png",
-  "Anderson Group": "img/brands/brand_andersongroup.png",
-  "Bourgault": "img/brands/brand_bourgault.png",
-  "McCormack": "img/brands/brand_mccormack.png",
-  "Rottne": "img/brands/brand_rottne.png",
-  "ABI": "img/brands/brand_abi.png",
-  "APV": "img/brands/brand_apv.png",
-  "Albutt": "img/brands/brand_albutt.png",
-  "Alpego": "img/brands/brand_alpego.png",
-  "Berthoud": "img/brands/brand_berthoud.png",
-  "Bomech": "img/brands/brand_bomech.png",
-  "Bremer": "img/brands/brand_bremer.png",
-  "Conveyall": "img/brands/brand_conveyall.png",
-  "Dalbo": "img/brands/brand_dalbo.png",
-  "Degelman": "img/brands/brand_degelman.png",
-  "Demco": "img/brands/brand_demco.png",
-  "Elho": "img/brands/brand_elho.png",
-  "Faresin": "img/brands/brand_faresin.png",
-  "Farmax": "img/brands/brand_farmax.png",
-  "Farmet": "img/brands/brand_farmet.png",
-  "Fuhrmann": "img/brands/brand_fuhrmann.png",
-  "Hawe": "img/brands/brand_hawe.png",
-  "Iseki": "img/brands/brand_iseki.png",
-  "Jungheinrich": "img/brands/brand_jungheinrich.png",
-  "Kaweco": "img/brands/brand_kaweco.png",
-  "Kesla": "img/brands/brand_kesla.png",
-  "Kingston": "img/brands/brand_kingston.png",
-  "Knoche": "img/brands/brand_knoche.png",
-  "Kongskilde": "img/brands/brand_kongskilde.png",
-  "Kronetrailer": "img/brands/brand_kronetrailer.png",
-  "Lacotec": "img/brands/brand_lacotec.png",
-  "Landini": "img/brands/brand_landini.png",
-  "Mack": "img/brands/brand_mack.png",
-  "Mahindra": "img/brands/brand_mahindra.png",
-  "McCormick": "img/brands/brand_mccormick.png",
-  "Meridian": "img/brands/brand_meridian.png",
-  "Nardi": "img/brands/brand_nardi.png",
-  "Nordsten": "img/brands/brand_nordsten.png",
-  "Oxbo": "img/brands/brand_oxbo.png",
-  "Porsche-Diesel": "img/brands/brand_porschediesel.png",
-  "Prinoth": "img/brands/brand_prinoth.png",
-  "Provitis": "img/brands/brand_provitis.png",
-  "Quicke": "img/brands/brand_quicke.png",
-  "Rudolph": "img/brands/brand_rudolph.png",
-  "Salek": "img/brands/brand_salek.png",
-  "Samasz": "img/brands/brand_samasz.png",
-  "Schouten": "img/brands/brand_schouten.png",
-  "TMC Cancela": "img/brands/brand_tmccancela.png",
-  "Tenwinkel": "img/brands/brand_tenwinkel.png",
-  "Versatile": "img/brands/brand_versatile.png",
-  "Vervaet": "img/brands/brand_vervaet.png",
-  "Volvo": "img/brands/brand_volvo.png",
-  "Walkabout": "img/brands/brand_walkabout.png",
-  "Weber MT": "img/brands/brand_webermt.png",
-  "Welger": "img/brands/brand_welger.png",
-  "Antonio Carraro": "img/brands/brand_antoniocarraro.png",
-  "AGI Batco": "img/brands/brand_agibatco.png",
-  "AGI Storm": "img/brands/brand_agistorm.png",
-  "AGI Westfield": "img/brands/brand_agiwestfield.png",
-  "Agrifac": "img/brands/brand_agrifac.png",
-  "Agrio": "img/brands/brand_agrio.png",
-  "Ape": "img/brands/brand_ape.png",
-  "Aprilia": "img/brands/brand_aprilia.png",
-  "Brandt": "img/brands/brand_brandt.png",
-  "Brielmaier": "img/brands/brand_brielmaier.png",
-  "Dewulf": "img/brands/brand_dewulf.png",
-  "ERO": "img/brands/brand_ero.png",
-  "Geringhoff": "img/brands/brand_geringhoff.png",
-  "Gorenc": "img/brands/brand_gorenc.png",
-  "Grégoire": "img/brands/brand_gregoire.png",
-  "Impex": "img/brands/brand_impex.png",
-  "International": "img/brands/brand_international.png",
-  "J&M Manufacturing": "img/brands/brand_jmmanufacturing.png",
-  "Koller": "img/brands/brand_koller.png",
-  "Kotschenreuther": "img/brands/brand_kotschenreuther.png",
-  "Kubota": "img/brands/brand_kubota.png",
-  "MacDon": "img/brands/brand_macdon.png",
-  "Merlo": "img/brands/brand_merlo.png",
-  "Mzuri": "img/brands/brand_mzuri.png",
-  "Novag": "img/brands/brand_novag.png",
-  "Pfanzelt": "img/brands/brand_pfanzelt.png",
-  "Pitts Trailers": "img/brands/brand_pittstrailers.png",
-  "Reiter": "img/brands/brand_reiter.png",
-  "Riedler": "img/brands/brand_riedler.png",
-  "Risutec": "img/brands/brand_risutec.png",
-  "Sennebogen": "img/brands/brand_sennebogen.png",
-  "Skoda": "img/brands/brand_skoda.png",
-  "Solà": "img/brands/brand_sola.png",
-  "Stema": "img/brands/brand_stema.png",
-  "Streumaster": "img/brands/brand_streumaster.png",
-  "Summers Mfg": "img/brands/brand_summersmfg.png",
-  "Tajfun": "img/brands/brand_tajfun.png",
-  "Unia": "img/brands/brand_unia.png",
-  "Vermeer": "img/brands/brand_vermeer.png",
-  "Westtech": "img/brands/brand_westtech.png",
-  "Wifo": "img/brands/brand_wifo.png",
-  "Agri-Spread": "img/brands/brand_agrispread.png",
-  "Bunning": "img/brands/brand_bunning.png",
-  "Can-Am": "img/brands/brand_canam.png",
-  "Colombo": "img/brands/brand_colombo.png",
-  "Dammann": "img/brands/brand_dammann.png",
-  "Evers Agro": "img/brands/brand_eversagro.png",
-  "Ford": "img/brands/brand_ford.png",
-  "GEA": "img/brands/brand_gea.png",
-  "Mercedes-Benz": "img/brands/brand_mercedesbenz.png",
-  "Monosem": "img/brands/brand_monosem.png",
-  "Nexat": "img/brands/brand_nexat.png",
-  "Inne": "img/brands/brand_none.png",
-  "SKY Agriculture": "img/brands/brand_skyagriculture.png",
-  "Sirch": "img/brands/brand_sirch.png",
-  "Trout River": "img/brands/brand_troutriver.png",
-  "Vredo": "img/brands/brand_vredo.png",
-  "Wienhoff": "img/brands/brand_wienhoff.png",
-  "Boliunder Munktell": "img/brands/brand_boliundermunktell.png",
-  "Reform": "img/brands/brand_reform.png"
+  "Amazone": "img/brands/brand_amazone.webp",
+  "Arcusin": "img/brands/brand_arcusin.webp",
+  "Beehive": "img/brands/brand_beehive.webp",
+  "Bergmann": "img/brands/brand_bergmann.webp",
+  "Brantner": "img/brands/brand_brantner.webp",
+  "Bührer": "img/brands/brand_buhrer.webp",
+  "Capello": "img/brands/brand_capello.webp",
+  "Case IH": "img/brands/brand_caseih.webp",
+  "Damcon": "img/brands/brand_damcon.webp",
+  "Deutz-Fahr": "img/brands/brand_deutzfahr.webp",
+  "FSI": "img/brands/brand_fsi.webp",
+  "Fliegl": "img/brands/brand_fliegl.webp",
+  "Kotte": "img/brands/brand_kotte.webp",
+  "Greenhouses": "img/brands/brand_greenhouses.webp",
+  "Grimme": "img/brands/brand_grimme.webp",
+  "Horsch": "img/brands/brand_horsch.webp",
+  "Husqvarna": "img/brands/brand_husqvarna.webp",
+  "Hürlimann": "img/brands/brand_hurlimann.webp",
+  "Jenz": "img/brands/brand_jenz.webp",
+  "Jonsered": "img/brands/brand_jonsered.webp",
+  "Krampe": "img/brands/brand_krampe.webp",
+  "Krone": "img/brands/brand_krone.webp",
+  "Kröger": "img/brands/brand_kroger.webp",
+  "Kuhn": "img/brands/brand_kuhn.webp",
+  "Kärcher": "img/brands/brand_karcher.webp",
+  "Köckerling": "img/brands/brand_kockerling.webp",
+  "Lamborghini": "img/brands/brand_lamborghini.webp",
+  "Lemken": "img/brands/brand_lemken.webp",
+  "Liebherr": "img/brands/brand_liebherr.webp",
+  "Lindner": "img/brands/brand_lindner.webp",
+  "Lizard": "img/brands/brand_lizard.webp",
+  "MAN": "img/brands/brand_man.webp",
+  "Marshall": "img/brands/brand_marshall.webp",
+  "Mc Culloch": "img/brands/brand_mcculloch.webp",
+  "New Holland": "img/brands/brand_newholland.webp",
+  "Ponsse": "img/brands/brand_ponsse.webp",
+  "Pöttinger": "img/brands/brand_pottinger.webp",
+  "SAME": "img/brands/brand_same.webp",
+  "Sampo Rosenlew": "img/brands/brand_samporosenlew.webp",
+  "Solar Collector": "img/brands/brand_solarcollector.webp",
+  "Stepa": "img/brands/brand_stepa.webp",
+  "Steyr": "img/brands/brand_steyr.webp",
+  "Stoll": "img/brands/brand_stoll.webp",
+  "Strautmann": "img/brands/brand_strautmann.webp",
+  "Suer": "img/brands/brand_suer.webp",
+  "Thüringer Agrar": "img/brands/brand_thuringeragrar.webp",
+  "Ursus": "img/brands/brand_ursus.webp",
+  "Vogel & Noot": "img/brands/brand_vogelnoot.webp",
+  "Väderstad": "img/brands/brand_vaderstad.webp",
+  "Wind Turbine": "img/brands/brand_windturbine.webp",
+  "Zunhammer": "img/brands/brand_zunhammer.webp",
+  "Farmtech": "img/brands/brand_farmtech.webp",
+  "Kverneland": "img/brands/brand_kverneland.webp",
+  "Rostselmash": "img/brands/brand_rostselmash.webp",
+  "Tatra": "img/brands/brand_tatra.webp",
+  "Zetor": "img/brands/brand_zetor.webp",
+  "Holmer": "img/brands/brand_holmer.webp",
+  "IT Runner": "img/brands/brand_itrunner.webp",
+  "JCB": "img/brands/brand_jcb.webp",
+  "Kemper": "img/brands/brand_kemper.webp",
+  "Agco": "img/brands/brand_agco.webp",
+  "Bredal": "img/brands/brand_bredal.webp",
+  "Caruelle Nicolas": "img/brands/brand_caruellenicolas.webp",
+  "Challenger": "img/brands/brand_challenger.webp",
+  "DFM": "img/brands/brand_dfm.webp",
+  "Fendt": "img/brands/brand_fendt.webp",
+  "Goldhofer": "img/brands/brand_goldhofer.webp",
+  "Great Plains": "img/brands/brand_greatplains.webp",
+  "Heizomat": "img/brands/brand_heizomat.webp",
+  "Holaras": "img/brands/brand_holaras.webp",
+  "Joskin": "img/brands/brand_joskin.webp",
+  "Kramer": "img/brands/brand_kramer.webp",
+  "Lely": "img/brands/brand_lely.webp",
+  "Magsi": "img/brands/brand_magsi.webp",
+  "Manitou": "img/brands/brand_manitou.webp",
+  "Massey Ferguson": "img/brands/brand_masseyferguson.webp",
+  "Metaltech": "img/brands/brand_metaltech.webp",
+  "Michieletto": "img/brands/brand_michieletto.webp",
+  "Salford": "img/brands/brand_salford.webp",
+  "Siloking": "img/brands/brand_siloking.webp",
+  "Stark Industries": "img/brands/brand_starkindustries.webp",
+  "Thunder Creek": "img/brands/brand_thundercreek.webp",
+  "Valtra": "img/brands/brand_valtra.webp",
+  "Veenhuis": "img/brands/brand_veenhuis.webp",
+  "Vicon": "img/brands/brand_vicon.webp",
+  "Agrisem": "img/brands/brand_agrisem.webp",
+  "Bednar": "img/brands/brand_bednar.webp",
+  "Big Bud": "img/brands/brand_bigbud.webp",
+  "Brent": "img/brands/brand_brent.webp",
+  "Brochard": "img/brands/brand_brochard.webp",
+  "Flexi-Coil": "img/brands/brand_flexicoil.webp",
+  "Grégoire-Besson": "img/brands/brand_gregoirebesson.webp",
+  "Hatzenbichler": "img/brands/brand_hatzenbichler.webp",
+  "Seed Hawk": "img/brands/brand_seedhawk.webp",
+  "FMŻ": "img/brands/brand_fmz.webp",
+  "Gessner": "img/brands/brand_gessner.webp",
+  "Randon": "img/brands/brand_randon.webp",
+  "Stara": "img/brands/brand_stara.webp",
+  "TT": "img/brands/brand_tt.webp",
+  "Ropa": "img/brands/brand_ropa.webp",
+  "Agro-Masz": "img/brands/brand_agromasz.webp",
+  "Annaburger": "img/brands/brand_annaburger.webp",
+  "Armatrac": "img/brands/brand_armatrac.webp",
+  "Elmer's Mfg": "img/brands/brand_elmersmfg.webp",
+  "Fiat": "img/brands/brand_fiat.webp",
+  "Fortschritt": "img/brands/brand_fortschritt.webp",
+  "Hardi": "img/brands/brand_hardi.webp",
+  "John Deere": "img/brands/brand_johndeere.webp",
+  "Kinze": "img/brands/brand_kinze.webp",
+  "Komatsu": "img/brands/brand_komatsu.webp",
+  "Lodeking": "img/brands/brand_lodeking.webp",
+  "Paladin": "img/brands/brand_paladin.webp",
+  "Rabe": "img/brands/brand_rabe.webp",
+  "Rau": "img/brands/brand_rau.webp",
+  "Samson Agro": "img/brands/brand_samsonagro.webp",
+  "Schuitemaker": "img/brands/brand_schuitemaker.webp",
+  "Treffler": "img/brands/brand_treffler.webp",
+  "Unverferth": "img/brands/brand_unverferth.webp",
+  "Warzee": "img/brands/brand_warzee.webp",
+  "Wilson": "img/brands/brand_wilson.webp",
+  "Ziegler": "img/brands/brand_ziegler.webp",
+  "Briri": "img/brands/brand_briri.webp",
+  "Claas": "img/brands/brand_claas.webp",
+  "Fortuna": "img/brands/brand_fortuna.webp",
+  "Hauer": "img/brands/brand_hauer.webp",
+  "ISARIA": "img/brands/brand_isaria.webp",
+  "Schlüter": "img/brands/brand_schluter.webp",
+  "Aebi": "img/brands/brand_aebi.webp",
+  "Agrar": "img/brands/brand_agrar.webp",
+  "Lüönd": "img/brands/brand_luond.webp",
+  "Rigitrac": "img/brands/brand_rigitrac.webp",
+  "SIP": "img/brands/brand_sip.webp",
+  "Sepp Knüsel": "img/brands/brand_seppknusel.webp",
+  "Stöckl": "img/brands/brand_stockl.webp",
+  "Anderson Group": "img/brands/brand_andersongroup.webp",
+  "Bourgault": "img/brands/brand_bourgault.webp",
+  "McCormack": "img/brands/brand_mccormack.webp",
+  "Rottne": "img/brands/brand_rottne.webp",
+  "ABI": "img/brands/brand_abi.webp",
+  "APV": "img/brands/brand_apv.webp",
+  "Albutt": "img/brands/brand_albutt.webp",
+  "Alpego": "img/brands/brand_alpego.webp",
+  "Berthoud": "img/brands/brand_berthoud.webp",
+  "Bomech": "img/brands/brand_bomech.webp",
+  "Bremer": "img/brands/brand_bremer.webp",
+  "Conveyall": "img/brands/brand_conveyall.webp",
+  "Dalbo": "img/brands/brand_dalbo.webp",
+  "Degelman": "img/brands/brand_degelman.webp",
+  "Demco": "img/brands/brand_demco.webp",
+  "Elho": "img/brands/brand_elho.webp",
+  "Faresin": "img/brands/brand_faresin.webp",
+  "Farmax": "img/brands/brand_farmax.webp",
+  "Farmet": "img/brands/brand_farmet.webp",
+  "Fuhrmann": "img/brands/brand_fuhrmann.webp",
+  "Hawe": "img/brands/brand_hawe.webp",
+  "Iseki": "img/brands/brand_iseki.webp",
+  "Jungheinrich": "img/brands/brand_jungheinrich.webp",
+  "Kaweco": "img/brands/brand_kaweco.webp",
+  "Kesla": "img/brands/brand_kesla.webp",
+  "Kingston": "img/brands/brand_kingston.webp",
+  "Knoche": "img/brands/brand_knoche.webp",
+  "Kongskilde": "img/brands/brand_kongskilde.webp",
+  "Kronetrailer": "img/brands/brand_kronetrailer.webp",
+  "Lacotec": "img/brands/brand_lacotec.webp",
+  "Landini": "img/brands/brand_landini.webp",
+  "Mack": "img/brands/brand_mack.webp",
+  "Mahindra": "img/brands/brand_mahindra.webp",
+  "McCormick": "img/brands/brand_mccormick.webp",
+  "Meridian": "img/brands/brand_meridian.webp",
+  "Nardi": "img/brands/brand_nardi.webp",
+  "Nordsten": "img/brands/brand_nordsten.webp",
+  "Oxbo": "img/brands/brand_oxbo.webp",
+  "Porsche-Diesel": "img/brands/brand_porschediesel.webp",
+  "Prinoth": "img/brands/brand_prinoth.webp",
+  "Provitis": "img/brands/brand_provitis.webp",
+  "Quicke": "img/brands/brand_quicke.webp",
+  "Rudolph": "img/brands/brand_rudolph.webp",
+  "Salek": "img/brands/brand_salek.webp",
+  "Samasz": "img/brands/brand_samasz.webp",
+  "Schouten": "img/brands/brand_schouten.webp",
+  "TMC Cancela": "img/brands/brand_tmccancela.webp",
+  "Tenwinkel": "img/brands/brand_tenwinkel.webp",
+  "Versatile": "img/brands/brand_versatile.webp",
+  "Vervaet": "img/brands/brand_vervaet.webp",
+  "Volvo": "img/brands/brand_volvo.webp",
+  "Walkabout": "img/brands/brand_walkabout.webp",
+  "Weber MT": "img/brands/brand_webermt.webp",
+  "Welger": "img/brands/brand_welger.webp",
+  "Antonio Carraro": "img/brands/brand_antoniocarraro.webp",
+  "AGI Batco": "img/brands/brand_agibatco.webp",
+  "AGI Storm": "img/brands/brand_agistorm.webp",
+  "AGI Westfield": "img/brands/brand_agiwestfield.webp",
+  "Agrifac": "img/brands/brand_agrifac.webp",
+  "Agrio": "img/brands/brand_agrio.webp",
+  "Ape": "img/brands/brand_ape.webp",
+  "Aprilia": "img/brands/brand_aprilia.webp",
+  "Brandt": "img/brands/brand_brandt.webp",
+  "Brielmaier": "img/brands/brand_brielmaier.webp",
+  "Dewulf": "img/brands/brand_dewulf.webp",
+  "ERO": "img/brands/brand_ero.webp",
+  "Geringhoff": "img/brands/brand_geringhoff.webp",
+  "Gorenc": "img/brands/brand_gorenc.webp",
+  "Grégoire": "img/brands/brand_gregoire.webp",
+  "Impex": "img/brands/brand_impex.webp",
+  "International": "img/brands/brand_international.webp",
+  "J&M Manufacturing": "img/brands/brand_jmmanufacturing.webp",
+  "Koller": "img/brands/brand_koller.webp",
+  "Kotschenreuther": "img/brands/brand_kotschenreuther.webp",
+  "Kubota": "img/brands/brand_kubota.webp",
+  "MacDon": "img/brands/brand_macdon.webp",
+  "Merlo": "img/brands/brand_merlo.webp",
+  "Mzuri": "img/brands/brand_mzuri.webp",
+  "Novag": "img/brands/brand_novag.webp",
+  "Pfanzelt": "img/brands/brand_pfanzelt.webp",
+  "Pitts Trailers": "img/brands/brand_pittstrailers.webp",
+  "Reiter": "img/brands/brand_reiter.webp",
+  "Riedler": "img/brands/brand_riedler.webp",
+  "Risutec": "img/brands/brand_risutec.webp",
+  "Sennebogen": "img/brands/brand_sennebogen.webp",
+  "Skoda": "img/brands/brand_skoda.webp",
+  "Solà": "img/brands/brand_sola.webp",
+  "Stema": "img/brands/brand_stema.webp",
+  "Streumaster": "img/brands/brand_streumaster.webp",
+  "Summers Mfg": "img/brands/brand_summersmfg.webp",
+  "Tajfun": "img/brands/brand_tajfun.webp",
+  "Unia": "img/brands/brand_unia.webp",
+  "Vermeer": "img/brands/brand_vermeer.webp",
+  "Westtech": "img/brands/brand_westtech.webp",
+  "Wifo": "img/brands/brand_wifo.webp",
+  "Agri-Spread": "img/brands/brand_agrispread.webp",
+  "Bunning": "img/brands/brand_bunning.webp",
+  "Can-Am": "img/brands/brand_canam.webp",
+  "Colombo": "img/brands/brand_colombo.webp",
+  "Dammann": "img/brands/brand_dammann.webp",
+  "Evers Agro": "img/brands/brand_eversagro.webp",
+  "Ford": "img/brands/brand_ford.webp",
+  "GEA": "img/brands/brand_gea.webp",
+  "Mercedes-Benz": "img/brands/brand_mercedesbenz.webp",
+  "Monosem": "img/brands/brand_monosem.webp",
+  "Nexat": "img/brands/brand_nexat.webp",
+  "Inne": "img/brands/brand_none.webp",
+  "SKY Agriculture": "img/brands/brand_skyagriculture.webp",
+  "Sirch": "img/brands/brand_sirch.webp",
+  "Trout River": "img/brands/brand_troutriver.webp",
+  "Vredo": "img/brands/brand_vredo.webp",
+  "Wienhoff": "img/brands/brand_wienhoff.webp",
+  "Boliunder Munktell": "img/brands/brand_boliundermunktell.webp",
+  "Reform": "img/brands/brand_reform.webp"
 };
 const customCategories = {
   "custom_wozy_paszowe_samojezdne": {
